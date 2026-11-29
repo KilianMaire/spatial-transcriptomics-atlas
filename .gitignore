@@ -1,0 +1,16 @@
+# Base SQLite et corpus (trop lourds pour GitHub, résumés d'articles)
+data/*.db
+data/*.db.bak*
+data/*.csv
+!data/atlas_ids.csv
+data/*.log
+data/new_*.json
+data/preprints/
+data/agents*/in/
+data/agents*/tmp/
+# Données du pilote poumon (~41 Go) : seuls les scripts sont suivis
+pilot_lung/*
+!pilot_lung/scripts/
+.wrangler/
+__pycache__/
+.DS_Store

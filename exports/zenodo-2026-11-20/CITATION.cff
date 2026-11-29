@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this atlas, its API or its MCP server, please cite it as below (CC BY 4.0 attribution)."
+type: dataset
+title: "Spatial Transcriptomics Data Atlas"
+authors:
+  - family-names: Maire
+    given-names: Kilian
+doi: 10.5281/zenodo.24391974
+url: "https://spatial.kilianmaire.com"
+license: CC-BY-4.0
+year: 2026

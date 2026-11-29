@@ -1,0 +1,388 @@
+tissue,platform,downloadable_studies
+adipose,Visium,4
+adipose,Xenium,2
+adipose,Stereo-seq,1
+adrenal,Visium,8
+adrenal,"Visium HD",3
+adrenal,Xenium,1
+adrenal,Stereo-seq,1
+adrenal,GeoMx,1
+airway,Visium,3
+airway,GeoMx,3
+airway,autre:Slide-tags,1
+airway,autre:SCRINSHOT,1
+airway,Xenium,1
+airway,Stereo-seq,1
+airway,Slide-seq,1
+airway,MERFISH,1
+airway,ISS/CARTANA,1
+bladder,Xenium,5
+bladder,Visium,4
+bladder,"Visium HD",2
+bladder,GeoMx,1
+blood,Visium,1
+blood_vessel,Visium,9
+blood_vessel,GeoMx,7
+blood_vessel,Xenium,6
+blood_vessel,Stereo-seq,2
+blood_vessel,MERFISH,2
+blood_vessel,CosMx,2
+blood_vessel,autre:Seq-Scope,1
+blood_vessel,"Molecular Cartography",1
+blood_vessel,"Curio Seeker",1
+bone,Visium,25
+bone,"Visium HD",5
+bone,GeoMx,3
+bone,Xenium,1
+bone,ISS/CARTANA,1
+bone_marrow,Visium,5
+bone_marrow,GeoMx,4
+bone_marrow,Xenium,3
+brain,Visium,170
+brain,MERFISH,55
+brain,Xenium,47
+brain,GeoMx,39
+brain,Stereo-seq,20
+brain,CosMx,20
+brain,Slide-seq,19
+brain,DBiT-seq,9
+brain,"Visium HD",7
+brain,seqFISH,3
+brain,autre:Slide-tags,3
+brain,STARmap,3
+brain,"Curio Seeker",3
+brain,autre:Nova-ST,2
+brain,autre:IRISeq,2
+brain,ST,2
+brain,ISS/CARTANA,2
+brain,"autre:multiplex smFISH (RNAscope)",1
+brain,"autre:in-house bead array",1
+brain,"autre:double-barcoded spatial epigenomics (Tn5 CUT&Tag arrays)",1
+brain,"autre:double-barcoded DNA-array spatial transcriptomics",1
+brain,autre:Trekker,1
+brain,"autre:Spatial Hi-C-RNA",1
+brain,autre:Slide-DNA-seq,1
+brain,"autre:RNAscope HiPlex mFISH",1
+brain,autre:Pixel-seq,1
+brain,autre:PBHL-seq,1
+brain,"autre:MiP-seq (SPIDER-seq)",1
+brain,autre:MALDI-MSI,1
+brain,autre:IISS,1
+brain,autre:EASI-FISH,1
+brain,autre:DART-FISH,1
+brain,autre:BARseq,1
+brain,autre:Array-seq,1
+brain,HDST,1
+breast,Visium,37
+breast,Xenium,10
+breast,GeoMx,9
+breast,MERFISH,4
+breast,seqFISH,3
+breast,ST,3
+breast,"Visium HD",2
+breast,Slide-seq,2
+breast,CosMx,2
+breast,"autre:spatial ATAC-seq",1
+breast,autre:ZipSeq,1
+breast,"autre:HCR RNA-FISH",1
+breast,Stereo-seq,1
+breast,HDST,1
+cartilage,Visium,4
+cartilage,"Visium HD",1
+cervix,Visium,4
+cervix,ISS/CARTANA,1
+cervix,GeoMx,1
+colon,Visium,32
+colon,GeoMx,18
+colon,Xenium,13
+colon,CosMx,8
+colon,Stereo-seq,6
+colon,"Visium HD",5
+colon,MERFISH,5
+colon,autre:Seq-Scope,1
+colon,autre:MOSAICA,1
+colon,autre:CyCIF,1
+colon,ST,1
+colon,"Molecular Cartography",1
+colon,DBiT-seq,1
+ear,Stereo-seq,1
+ear,GeoMx,1
+embryo_whole,Visium,13
+embryo_whole,Stereo-seq,7
+embryo_whole,Slide-seq,7
+embryo_whole,DBiT-seq,5
+embryo_whole,seqFISH,3
+embryo_whole,MERFISH,2
+embryo_whole,GeoMx,2
+embryo_whole,other:TATTOO-seq,1
+embryo_whole,"autre:volumetric DNA microscopy",1
+embryo_whole,"autre:spatial ATAC-seq",1
+embryo_whole,"autre:double-barcoded spatial epigenomics (Tn5 CUT&Tag arrays)",1
+embryo_whole,"autre:Spatial Hi-C-RNA",1
+embryo_whole,autre:Slide-tags,1
+embryo_whole,autre:PCL-seq,1
+embryo_whole,autre:PBHL-seq,1
+embryo_whole,autre:Geo-seq,1
+embryo_whole,"Visium HD",1
+embryo_whole,STARmap,1
+embryo_whole,CosMx,1
+esophagus,Visium,3
+esophagus,Xenium,2
+esophagus,seqFISH,1
+esophagus,GeoMx,1
+eye,Visium,10
+eye,GeoMx,5
+eye,Stereo-seq,4
+eye,MERFISH,3
+eye,autre:SeekSpace,1
+eye,Xenium,1
+gallbladder,Visium,1
+gallbladder,GeoMx,1
+head_neck,Visium,17
+head_neck,GeoMx,12
+head_neck,CosMx,7
+head_neck,Xenium,6
+head_neck,"Visium HD",2
+head_neck,Stereo-seq,1
+head_neck,MERFISH,1
+heart,Visium,47
+heart,GeoMx,9
+heart,Stereo-seq,7
+heart,Xenium,5
+heart,MERFISH,5
+heart,Slide-seq,3
+heart,seqFISH,2
+heart,"Molecular Cartography",2
+heart,ISS/CARTANA,2
+heart,CosMx,2
+heart,STARmap,1
+heart,ST,1
+heart,DBiT-seq,1
+heart,"Curio Seeker",1
+joint,Xenium,5
+joint,Visium,4
+joint,GeoMx,2
+joint,"autre:double-barcoded spatial epigenomics (Tn5 CUT&Tag arrays)",1
+joint,ST,1
+joint,ISS/CARTANA,1
+kidney,Visium,41
+kidney,Xenium,16
+kidney,GeoMx,16
+kidney,CosMx,5
+kidney,"Visium HD",4
+kidney,Slide-seq,2
+kidney,MERFISH,2
+kidney,DBiT-seq,2
+kidney,seqFISH,1
+kidney,autre:DART-FISH,1
+kidney,autre:Array-seq,1
+kidney,Stereo-seq,1
+kidney,STARmap,1
+kidney,ST,1
+liver,Visium,55
+liver,GeoMx,22
+liver,Xenium,12
+liver,CosMx,11
+liver,MERFISH,9
+liver,Stereo-seq,5
+liver,"Visium HD",4
+liver,"Molecular Cartography",3
+liver,Slide-seq,2
+liver,autre:Slide-DNA-seq,1
+liver,autre:Seq-Scope,1
+liver,ST,1
+liver,DBiT-seq,1
+lung,Visium,70
+lung,GeoMx,44
+lung,Xenium,28
+lung,Stereo-seq,7
+lung,CosMx,7
+lung,MERFISH,6
+lung,"Visium HD",4
+lung,Slide-seq,4
+lung,ISS/CARTANA,2
+lung,DBiT-seq,2
+lung,autre:SCRINSHOT,1
+lymph_node,Visium,18
+lymph_node,GeoMx,12
+lymph_node,Xenium,9
+lymph_node,CosMx,6
+lymph_node,"Visium HD",3
+lymph_node,Slide-seq,3
+lymph_node,Stereo-seq,2
+lymph_node,MERFISH,2
+lymph_node,seqFISH,1
+lymph_node,autre:ZipSeq,1
+lymph_node,autre:Slide-tags,1
+lymph_node,STARmap,1
+lymph_node,HDST,1
+lymph_node,DBiT-seq,1
+lymph_node,"Curio Seeker",1
+multi_organ,Visium,32
+multi_organ,GeoMx,8
+multi_organ,Xenium,6
+multi_organ,Stereo-seq,5
+multi_organ,DBiT-seq,5
+multi_organ,Slide-seq,2
+multi_organ,MERFISH,2
+multi_organ,ISS/CARTANA,2
+multi_organ,CosMx,2
+multi_organ,seqFISH,1
+multi_organ,"autre:double-barcoded spatial epigenomics (Tn5 CUT&Tag arrays)",1
+multi_organ,"autre:Spatial Hi-C-RNA",1
+multi_organ,autre:Seq-Scope,1
+multi_organ,autre:PBHL-seq,1
+multi_organ,autre:DART-FISH,1
+multi_organ,autre:Array-seq,1
+multi_organ,"Molecular Cartography",1
+none,seqFISH,3
+none,autre:TEMPOmap,1
+none,autre:SEER-FISH,1
+none,autre:FUNseq,1
+none,Xenium,1
+none,"Visium HD",1
+none,STARmap,1
+oral_cavity,Visium,16
+oral_cavity,Xenium,3
+oral_cavity,GeoMx,3
+oral_cavity,"Visium HD",1
+other,Visium,17
+other,Xenium,6
+other,Stereo-seq,4
+other,MERFISH,2
+other,GeoMx,2
+other,seqFISH,1
+other,autre:LIFT-seq,1
+other,Slide-seq,1
+other,"Curio Seeker",1
+other,CosMx,1
+ovary,Visium,23
+ovary,GeoMx,9
+ovary,Xenium,6
+ovary,CosMx,4
+ovary,Stereo-seq,3
+ovary,"Visium HD",2
+ovary,"autre:BMKMANU S1000",1
+ovary,Slide-seq,1
+ovary,MERFISH,1
+ovary,ISS/CARTANA,1
+ovary,"Curio Seeker",1
+pancreas,Visium,28
+pancreas,GeoMx,16
+pancreas,Xenium,9
+pancreas,CosMx,4
+pancreas,"Visium HD",2
+pancreas,MERFISH,1
+pancreas,ISS/CARTANA,1
+peripheral_nerve,Visium,7
+peripheral_nerve,Xenium,4
+peripheral_nerve,GeoMx,2
+peripheral_nerve,Slide-seq,1
+peripheral_nerve,"Molecular Cartography",1
+peripheral_nerve,MERFISH,1
+peripheral_nerve,"Curio Seeker",1
+placenta,Visium,9
+placenta,autre:Slide-tags,1
+placenta,Xenium,1
+placenta,Stereo-seq,1
+placenta,STARmap,1
+placenta,MERFISH,1
+placenta,GeoMx,1
+plant,Visium,11
+plant,Stereo-seq,5
+plant,"autre:BMKMANU S1000",4
+plant,MERFISH,4
+plant,"Molecular Cartography",2
+plant,seqFISH,1
+plant,autre:PHYTOMap,1
+plant,"autre:HCR RNA-FISH",1
+prostate,Visium,16
+prostate,GeoMx,5
+prostate,autre:SPOTS,1
+prostate,autre:MISAR-seq,1
+prostate,Xenium,1
+prostate,"Visium HD",1
+prostate,Stereo-seq,1
+prostate,ISS/CARTANA,1
+salivary_gland,Visium,2
+salivary_gland,Xenium,1
+salivary_gland,GeoMx,1
+skeletal_muscle,Visium,18
+skeletal_muscle,GeoMx,6
+skeletal_muscle,Xenium,2
+skeletal_muscle,MERFISH,2
+skeletal_muscle,autre:Slide-tags,1
+skeletal_muscle,autre:Seq-Scope,1
+skeletal_muscle,Slide-seq,1
+skeletal_muscle,"Curio Seeker",1
+skeletal_muscle,CosMx,1
+skin,Visium,60
+skin,GeoMx,25
+skin,Xenium,22
+skin,CosMx,9
+skin,Slide-seq,6
+skin,MERFISH,5
+skin,Stereo-seq,4
+skin,DBiT-seq,3
+skin,seqFISH,2
+skin,autre:Slide-tags,2
+skin,"autre:Spatial Hi-C-RNA",1
+skin,autre:MOSAICA,1
+skin,"Visium HD",1
+skin,ST,1
+skin,HDST,1
+skin,"Curio Seeker",1
+small_intestine,Visium,17
+small_intestine,Xenium,10
+small_intestine,GeoMx,4
+small_intestine,"Visium HD",3
+small_intestine,Stereo-seq,3
+small_intestine,MERFISH,2
+small_intestine,Slide-seq,1
+small_intestine,DBiT-seq,1
+spinal_cord,Visium,10
+spinal_cord,Xenium,7
+spinal_cord,MERFISH,2
+spinal_cord,seqFISH,1
+spinal_cord,Slide-seq,1
+spinal_cord,STARmap,1
+spinal_cord,"Molecular Cartography",1
+spinal_cord,GeoMx,1
+spleen,Visium,5
+spleen,Stereo-seq,4
+spleen,Xenium,3
+spleen,GeoMx,2
+spleen,DBiT-seq,2
+spleen,Slide-seq,1
+stomach,Visium,7
+stomach,Xenium,2
+stomach,GeoMx,2
+stomach,seqFISH,1
+testis,Stereo-seq,3
+testis,Slide-seq,2
+testis,seqFISH,1
+testis,autre:Salus-STS,1
+testis,Visium,1
+testis,MERFISH,1
+testis,GeoMx,1
+testis,CosMx,1
+thymus,Visium,8
+thymus,Stereo-seq,3
+thymus,"Visium HD",1
+thymus,GeoMx,1
+thymus,DBiT-seq,1
+thyroid,Visium,3
+thyroid,GeoMx,2
+tonsil,Visium,3
+tonsil,GeoMx,3
+tonsil,CosMx,3
+tonsil,MERFISH,2
+tonsil,DBiT-seq,2
+tonsil,autre:Slide-tags,1
+tonsil,Slide-seq,1
+uterus,Visium,12
+uterus,GeoMx,8
+uterus,autre:Slide-seqV2,1
+uterus,Stereo-seq,1
+uterus,ISS/CARTANA,1
+uterus,CosMx,1
