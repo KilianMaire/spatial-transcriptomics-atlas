@@ -77,3 +77,12 @@ Cloudflare Pages : répertoire de sortie `site`, aucune commande de build.
   dépôt https://zenodo.org/records/24391975 avec les fichiers de `exports/zenodo-<date>/` (le DOI cité ne change pas).
 - Identifiants atlas `STA-nnnnn` : table `atlas_ids` (clé de papier -> identifiant), remplie par `export_site.py`. Ne jamais vider
   cette table : les identifiants sont publics et cités. Une étude regroupée garde le plus petit identifiant de ses membres.
+- Identifiant retiré par une fusion : table `atlas_aliases` (ancien -> nouveau), remplie par `export_site.py` et publiée dans
+  `atlas.json` (`aliases`). L'API répond 301, le MCP et la recherche du site résolvent l'ancien identifiant. Une page `/study/…` dont
+  l'adresse change se redirige à la main dans `site/_redirects`.
+
+## Mise à jour du 2026-12-10 (lots data/agents9)
+- `scripts/add_dois.py data/spatial.db dois.json` : ajoute les articles repérés par DOI (réseaux sociaux).
+- `scripts/prefilter.py data/spatial.db data/agents9/jats keys.json…` : parmi les nouveaux papiers, ne garde pour lecture que ceux
+  qui nomment une plateforme ou citent un dépôt. Consigne des agents : `scripts/agent_prompt_lot9.md`.
+- bioRxiv/medRxiv renvoie désormais une vérification anti-robot (403) sur la plupart des JATS : ne pas la contourner, résumé seul.

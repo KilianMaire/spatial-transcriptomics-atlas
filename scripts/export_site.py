@@ -19,7 +19,10 @@ db.execute("CREATE TABLE IF NOT EXISTS atlas_ids (key TEXT PRIMARY KEY, sta TEXT
 known = dict(db.execute("SELECT key, sta FROM atlas_ids"))
 members = {}
 for k, sid in db.execute("SELECT key, study_id FROM atlas_papers"): members.setdefault(sid, []).append(k)
-nxt = max([int(v[4:]) for v in known.values()] or [0]) + 1
+# identifiants retirés par une fusion : gardés pour rediriger les anciennes citations, jamais réattribués
+db.execute("CREATE TABLE IF NOT EXISTS atlas_aliases (old TEXT PRIMARY KEY, new TEXT NOT NULL)")
+retired = [o for o, in db.execute("SELECT old FROM atlas_aliases")]
+nxt = max([int(v[4:]) for v in [*known.values(), *retired]] or [0]) + 1
 sta, used = {}, set()
 for r in sorted(rows, key=lambda r: r["key"]):
     # étude séparée d'un ancien regroupement : l'identifiant reste à la première étude (ordre des clés), les autres en reçoivent un neuf
@@ -29,6 +32,12 @@ for r in sorted(rows, key=lambda r: r["key"]):
     used.add(sta[r["key"]])
     for k in members.get(r["key"], [r["key"]]):
         db.execute("INSERT OR REPLACE INTO atlas_ids VALUES (?, ?)", (k, sta[r["key"]]))
+current = dict(db.execute("SELECT key, sta FROM atlas_ids"))
+for k, v in known.items():
+    if v not in used and current[k] in used:
+        db.execute("UPDATE atlas_aliases SET new = ? WHERE new = ?", (current[k], v))
+        db.execute("INSERT OR REPLACE INTO atlas_aliases VALUES (?, ?)", (v, current[k]))
+aliases = {o: n for o, n in db.execute("SELECT old, new FROM atlas_aliases ORDER BY old") if o not in used and n in used}
 db.commit()
 out = []
 for r in rows:
@@ -46,6 +55,6 @@ for r in rows:
         "s": status(r), "cf": r["confidence"], "no": r["notes"], "l": ls,
     })
 CITATION = "Maire, K. (2026). Spatial Transcriptomics Data Atlas [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24391974"
-json.dump({"generated": sys.argv[3], "license": "CC BY 4.0", "citation": CITATION, "studies": out}, open(sys.argv[2], "w"), ensure_ascii=False, separators=(",", ":"))
+json.dump({"generated": sys.argv[3], "license": "CC BY 4.0", "citation": CITATION, "aliases": aliases, "studies": out}, open(sys.argv[2], "w"), ensure_ascii=False, separators=(",", ":"))
 from collections import Counter
 print(len(out), "études", Counter(o["s"] for o in out))

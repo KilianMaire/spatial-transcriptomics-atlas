@@ -109,10 +109,10 @@ async function handle(m, env, url) {
     case "ping": return ok({});
     case "tools/list": return ok({ tools: TOOLS });
     case "tools/call": {
-      const studies = (await load(env, url)).studies, a = m.params?.arguments || {};
+      const { studies, aliases = {} } = await load(env, url), a = m.params?.arguments || {};
       let data;
       if (m.params?.name === "search_studies") data = search(studies, a);
-      else if (m.params?.name === "get_study") data = getStudy(studies, a.id) ?? { error: `No study matches ${a.id}` };
+      else if (m.params?.name === "get_study") data = getStudy(studies, aliases[String(a.id).toUpperCase()] ?? a.id) ?? { error: `No study matches ${a.id}` };
       else if (m.params?.name === "list_facets") data = facets(studies);
       else return { jsonrpc: "2.0", id: m.id, error: { code: -32602, message: `Unknown tool ${m.params?.name}` } };
       return ok({ content: [{ type: "text", text: JSON.stringify(data) },
@@ -133,7 +133,7 @@ export default {
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
     if (path === "/mcp") return mcp(req, env);
     if (req.method !== "GET") return json({ error: "GET only" }, 405);
-    const { studies, generated } = await load(env, req.url);
+    const { studies, generated, aliases = {} } = await load(env, req.url);
     const p = Object.fromEntries(url.searchParams);
     if (path === "/api" || path === "/api/") return json({
       name: "Spatial Transcriptomics Data Atlas API", version: "1.0.0", license: "CC BY 4.0", generated, no_key_required: true, citation: CITATION,
@@ -142,7 +142,10 @@ export default {
     if (path === "/api/studies") return json({ ...search(studies, p), citation: CITATION.text });
     if (path === "/api/facets") return json({ ...facets(studies), citation: CITATION.text });
     if (path.startsWith("/api/studies/")) {
-      const s = getStudy(studies, decodeURIComponent(path.slice("/api/studies/".length)));
+      const id = decodeURIComponent(path.slice("/api/studies/".length)), to = aliases[id.toUpperCase()];
+      // identifiant retiré (preprint fusionné avec sa version publiée)
+      if (to) return new Response(null, { status: 301, headers: { Location: `/api/studies/${to}`, ...CORS } });
+      const s = getStudy(studies, id);
       return s ? json({ ...s, citation: recordCitation(s) }) : json({ error: "not found" }, 404);
     }
     return json({ error: "not found" }, 404);

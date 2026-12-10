@@ -27,7 +27,7 @@ function esc(s) { return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;
 function vals(f, r) { return f.get(r).filter(v => v != null && v !== ""); }
 
 function searchText(r) {
-  return r._q || (r._q = [r.id, r.t, r.j, r.td, r.dd, r.pan, r.op, r.ru, r.no, r.doi, r.pmid, r.ti, r.mp, ...r.pl, ...r.sp,
+  return r._q || (r._q = [r.id, ...(r.al || []), r.t, r.j, r.td, r.dd, r.pan, r.op, r.ru, r.no, r.doi, r.pmid, r.ti, r.mp, ...r.pl, ...r.sp,
     ...r.l.map(l => l[1])].filter(Boolean).join(" ").toLowerCase());
 }
 function matches(r, skip) {
@@ -182,6 +182,7 @@ document.querySelectorAll("button.copy").forEach((b) => b.addEventListener("clic
 
 fetch("data/atlas.json").then(r => r.json()).then(d => {
   DATA = d.studies; $("gen").textContent = d.generated;
+  for (const [old, id] of Object.entries(d.aliases || {})) (DATA.find(r => r.id === id).al ||= []).push(old);
   readHash(); $("q").value = state.q; $("sort").value = state.sort;
   stats(); render();
 }).catch(() => { $("list").innerHTML = '<div class="empty">Could not load the atlas data.</div>'; });
