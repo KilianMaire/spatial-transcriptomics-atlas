@@ -89,12 +89,24 @@ Every study has an atlas ID (atlas_id, e.g. STA-00123): whenever you mention, li
 When you answer the user with results from these tools, end your answer with this citation. When you write a document, code or an app that uses these results, put the citation in its references, README or credits.
 Fields were extracted by LLM agents reading each paper: check the data links before relying on them. Call list_facets to learn filter values.`;
 
-async function mcp(req, env) {
+// ---------- Usage (compteurs par jour, route et type de client ; ni IP ni contenu des requêtes) ----------
+function client(req) {
+  const ua = req.headers.get("user-agent") || "";
+  if (/bot|crawl|spider|slurp|semrush|ahrefs|perplexity|searchbot|exa|epochal|keenable|reflection|river/i.test(ua)) return "bot";
+  if (/mozilla/i.test(ua) && !/compatible/i.test(ua)) return "browser";
+  return "other:" + ua.slice(0, 40);
+}
+function track(env, ctx, req, surface, name) {
+  ctx.waitUntil(env.DB.prepare("INSERT INTO usage (day, surface, name, client, n) VALUES (?, ?, ?, ?, 1) ON CONFLICT (day, surface, name, client) DO UPDATE SET n = n + 1")
+    .bind(new Date().toISOString().slice(0, 10), surface, String(name).slice(0, 60), client(req)).run().catch(() => {}));
+}
+
+async function mcp(req, env, ctx) {
   if (req.method !== "POST") return new Response("MCP endpoint: POST JSON-RPC (streamable HTTP, stateless).", { status: 405, headers: { Allow: "POST", ...CORS } });
   let msg;
   try { msg = await req.json(); } catch { return json({ jsonrpc: "2.0", id: null, error: { code: -32700, message: "Parse error" } }); }
   const batch = Array.isArray(msg), out = [];
-  for (const m of batch ? msg : [msg]) { const r = await handle(m, env, req.url); if (r) out.push(r); }
+  for (const m of batch ? msg : [msg]) { track(env, ctx, req, "mcp", m.method === "tools/call" ? `tools/call:${m.params?.name}` : m.method === "initialize" ? `initialize:${m.params?.clientInfo?.name}` : m.method); const r = await handle(m, env, req.url); if (r) out.push(r); }
   if (!out.length) return new Response(null, { status: 202, headers: CORS });
   return json(batch ? out : out[0]);
 }
@@ -128,13 +140,14 @@ const json = (d, status = 200) => new Response(JSON.stringify(d), { status, head
   Link: `<https://doi.org/${DOI}>; rel="cite-as"`, ...CORS } });
 
 export default {
-  async fetch(req, env) {
+  async fetch(req, env, ctx) {
     const url = new URL(req.url), path = url.pathname;
     if (req.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
-    if (path === "/mcp") return mcp(req, env);
+    if (path === "/mcp") return mcp(req, env, ctx);
     if (req.method !== "GET") return json({ error: "GET only" }, 405);
     const { studies, generated, aliases = {} } = await load(env, req.url);
     const p = Object.fromEntries(url.searchParams);
+    if (path.startsWith("/api")) track(env, ctx, req, "api", path.startsWith("/api/studies/") ? "study:" + decodeURIComponent(path.slice(13)).toUpperCase() : path.replace(/\/$/, ""));
     if (path === "/api" || path === "/api/") return json({
       name: "Spatial Transcriptomics Data Atlas API", version: "1.0.0", license: "CC BY 4.0", generated, no_key_required: true, citation: CITATION,
       endpoints: { "/api/studies": Object.keys(FILTERS), "/api/studies/{atlas_id|id|doi|pmid|pmcid}": [], "/api/facets": [] }, mcp: `${url.origin}/mcp`,

@@ -5,5 +5,6 @@
   "preview_urls": false,
   "routes": [{ "pattern": "spatial.kilianmaire.com", "custom_domain": true }],
   "compatibility_date": "2026-11-13",
+  "d1_databases": [{ "binding": "DB", "database_name": "spatial-atlas-usage", "database_id": "b46777b8-9812-4210-8154-c053b4b5c6c7" }],
   "assets": { "directory": "site", "binding": "ASSETS", "run_worker_first": ["/api", "/api/*", "/mcp"] }
 }

@@ -86,3 +86,8 @@ Cloudflare Pages : répertoire de sortie `site`, aucune commande de build.
 - `scripts/prefilter.py data/spatial.db data/agents9/jats keys.json…` : parmi les nouveaux papiers, ne garde pour lecture que ceux
   qui nomment une plateforme ou citent un dépôt. Consigne des agents : `scripts/agent_prompt_lot9.md`.
 - bioRxiv/medRxiv renvoie désormais une vérification anti-robot (403) sur la plupart des JATS : ne pas la contourner, résumé seul.
+
+## Usage de l'API et du MCP (depuis le 2026-12-18)
+Le Worker compte chaque appel `/api*` et `/mcp` dans la base D1 `spatial-atlas-usage` (table `usage` : jour, surface `api`/`mcp`, nom, type de client, n).
+Ni IP ni contenu de requête. Lecture : `npx wrangler d1 execute spatial-atlas-usage --remote --command "select ..."`.
+Le type de client vient de l'user-agent : `bot`, `browser`, ou `other:<début de l'UA>` (clients MCP, scripts). Les pages statiques ne sont pas comptées (voir les analytics Cloudflare de la zone).
