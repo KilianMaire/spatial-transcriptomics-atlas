@@ -16,3 +16,5 @@ __pycache__/
 .DS_Store
 data/agents*/*.json
 data/agents*/*.log
+# textes intégraux lus par les agents : jamais dans le dépôt public
+data/agents*/jats/

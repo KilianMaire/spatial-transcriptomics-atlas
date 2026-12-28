@@ -73,13 +73,24 @@ def find(x):
     while parent.setdefault(x, x) != x: x = parent[x]
     return x
 def union(a, b): parent[find(a)] = find(b)
+# regroupements déjà publiés (même identifiant STA) : conservés tels quels
+if db.execute("SELECT 1 FROM sqlite_master WHERE name = 'atlas_ids'").fetchone():
+    published = {}
+    for key, sta in db.execute("SELECT i.key, i.sta FROM atlas_ids i JOIN atlas_papers USING (key)"):
+        union(key, published.setdefault(sta, key))
 first = {}
+preprint = dict(db.execute("SELECT key, is_preprint FROM papers"))
 for key, title in db.execute("SELECT a.key, p.title FROM atlas_papers a JOIN papers p USING (key)"):
     find(key)
     t = re.sub(r"[^a-z0-9]", "", (title or "").lower())[:120]
     if t: union(key, first.setdefault("t:" + t, key))
-for key, acc in db.execute("SELECT key, accession FROM atlas_data_links WHERE accession IS NOT NULL AND content LIKE 'spatial%'"):
-    union(key, first.setdefault("a:" + acc.strip().upper(), key))
+# accession partagée : seulement entre études qui déclarent des données propres, et pour relier un preprint à sa version
+# (un article qui réutilise le dépôt d'un autre ne doit pas être fondu avec lui)
+for key, acc in db.execute("""SELECT l.key, l.accession FROM atlas_data_links l JOIN atlas_papers a USING (key) JOIN papers p USING (key)
+        WHERE l.accession IS NOT NULL AND l.content LIKE 'spatial%' AND a.spatial_data_origin IN ('own','both')
+        ORDER BY p.is_preprint, l.key"""):
+    other = first.setdefault("a:" + acc.strip().upper(), key)
+    if preprint.get(key) or preprint.get(other): union(key, other)
 # preprint -> version publiée signalée par bioRxiv/medRxiv (scripts/preprints.py), même si le titre a changé
 if db.execute("SELECT 1 FROM sqlite_master WHERE name = 'preprint_status'").fetchone():
     for pre_key, pub_key in db.execute("""SELECT s.key, p.key FROM preprint_status s

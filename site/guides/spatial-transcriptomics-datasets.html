@@ -25,11 +25,11 @@
 <header class="top"><div class="wrap">
 <p class="crumb"><a href="/"><img class="logo" src="/icon-512.png" alt="" width="20" height="20">Spatial Transcriptomics Data Atlas</a> · <a href="/guides/">Guides</a> · <a href="/#api">API &amp; MCP</a></p>
 <h1>Public spatial transcriptomics datasets: where to find and download them</h1>
-<p class="lede">By <a href="https://kilianmaire.com">Kilian Maire</a> · atlas data as of 2026-12-18</p>
+<p class="lede">By <a href="https://kilianmaire.com">Kilian Maire</a> · atlas data as of 2026-12-28</p>
 </div></header>
 <main class="wrap page article">
 
-<p>1,816 studies in this atlas deposited their own spatial transcriptomics data, 1,402 of them with raw instrument level files. This page explains how to find the one you need and download it.</p>
+<p>1,960 studies in this atlas deposited their own spatial transcriptomics data, 1,526 of them with raw instrument level files. This page explains how to find the one you need and download it.</p>
 <h2>Search the atlas</h2>
 <ol>
 <li>Open the <a href="/">interactive atlas</a> and filter by tissue, platform, species and condition.</li>
@@ -38,9 +38,9 @@
 </ol>
 <p>The same filters work in the <a href="/#api">API</a>: <code>/api/studies?tissue=lung&amp;platform=Xenium&amp;status=raw,processed</code>.</p>
 <h2>Where authors deposit spatial data</h2>
-<div class="scroll"><table><thead><tr><th>Repository</th><th>Studies with data</th></tr></thead><tbody><tr><td>GEO</td><td>1,331</td></tr><tr><td>Zenodo</td><td>219</td></tr><tr><td>SRA</td><td>46</td></tr><tr><td>ArrayExpress</td><td>44</td></tr><tr><td>figshare</td><td>41</td></tr><tr><td>Mendeley Data</td><td>25</td></tr><tr><td>Dryad</td><td>23</td></tr><tr><td>GSA</td><td>14</td></tr></tbody></table></div>
+<div class="scroll"><table><thead><tr><th>Repository</th><th>Studies with data</th></tr></thead><tbody><tr><td>GEO</td><td>1,451</td></tr><tr><td>Zenodo</td><td>240</td></tr><tr><td>SRA</td><td>48</td></tr><tr><td>figshare</td><td>44</td></tr><tr><td>ArrayExpress</td><td>44</td></tr><tr><td>Mendeley Data</td><td>26</td></tr><tr><td>Dryad</td><td>26</td></tr><tr><td>Figshare</td><td>14</td></tr></tbody></table></div>
 <h2>Tissues with the most downloadable studies</h2>
-<div class="scroll"><table><thead><tr><th>Tissue</th><th>Studies</th></tr></thead><tbody><tr><td><a href="/tissue/brain">Brain</a></td><td>462</td></tr><tr><td><a href="/tissue/lung">Lung</a></td><td>177</td></tr><tr><td><a href="/tissue/skin">Skin</a></td><td>152</td></tr><tr><td><a href="/tissue/liver">Liver</a></td><td>143</td></tr><tr><td><a href="/tissue/colon">Colon</a></td><td>102</td></tr><tr><td><a href="/tissue/kidney">Kidney</a></td><td>93</td></tr><tr><td><a href="/tissue/heart">Heart</a></td><td>90</td></tr><tr><td><a href="/tissue/breast">Breast</a></td><td>73</td></tr><tr><td><a href="/tissue/pancreas">Pancreas</a></td><td>67</td></tr><tr><td><a href="/tissue/lymph-node">Lymph node</a></td><td>53</td></tr><tr><td><a href="/tissue/embryo-whole">Whole embryo</a></td><td>50</td></tr><tr><td><a href="/tissue/ovary">Ovary</a></td><td>48</td></tr></tbody></table></div>
+<div class="scroll"><table><thead><tr><th>Tissue</th><th>Studies</th></tr></thead><tbody><tr><td><a href="/tissue/brain">Brain</a></td><td>508</td></tr><tr><td><a href="/tissue/lung">Lung</a></td><td>190</td></tr><tr><td><a href="/tissue/skin">Skin</a></td><td>167</td></tr><tr><td><a href="/tissue/liver">Liver</a></td><td>160</td></tr><tr><td><a href="/tissue/colon">Colon</a></td><td>118</td></tr><tr><td><a href="/tissue/kidney">Kidney</a></td><td>101</td></tr><tr><td><a href="/tissue/heart">Heart</a></td><td>101</td></tr><tr><td><a href="/tissue/breast">Breast</a></td><td>86</td></tr><tr><td><a href="/tissue/pancreas">Pancreas</a></td><td>75</td></tr><tr><td><a href="/tissue/lymph-node">Lymph node</a></td><td>62</td></tr><tr><td><a href="/tissue/embryo-whole">Whole embryo</a></td><td>54</td></tr><tr><td><a href="/tissue/ovary">Ovary</a></td><td>52</td></tr></tbody></table></div>
 <h2>Downloading from GEO</h2>
 <p>A GEO series (GSE accession) lists supplementary files at the bottom of its page. Count matrices alone are not enough for spatial analysis: look for spot or cell coordinates, the tissue image and its scale factors, and for imaging platforms the transcript table.</p>
 <h2>Other resources</h2>
@@ -58,7 +58,7 @@
 </main>
 <footer class="wrap foot">
   <p>Built by <a href="https://kilianmaire.com"><strong>Kilian Maire</strong></a>. Studies were found in Europe PMC full text and NCBI GEO, then each paper was read by a language-model agent, which recorded the tissue, platform and samples and checked the repositories for deposited spatial data.</p>
-  <p><strong>Verify before use.</strong> "Raw" means instrument-level spatial files were seen in the repository; "processed" means only matrices or objects (h5ad, RDS). Snapshot: 2026-12-18. Annotations licensed CC BY 4.0, KIMA Holding.</p>
+  <p><strong>Verify before use.</strong> "Raw" means instrument-level spatial files were seen in the repository; "processed" means only matrices or objects (h5ad, RDS). Snapshot: 2026-12-28. Annotations licensed CC BY 4.0, KIMA Holding.</p>
   <p class="legal-links"><a href="/mentions-legales.html">Mentions légales (FR)</a> · <a href="/cgu.html">Conditions d'utilisation (FR)</a> · <a href="/confidentialite.html">Confidentialité (FR)</a> · <a href="/cookies.html">Cookies (FR)</a></p>
 </footer>
 </body>
