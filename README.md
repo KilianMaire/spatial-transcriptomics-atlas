@@ -1,3 +1,18 @@
+# Spatial Transcriptomics Data Atlas
+
+Open catalogue of published spatial transcriptomics studies (Visium, Visium HD, Xenium, MERFISH, CosMx, GeoMx, Stereo-seq, Slide-seq and others), annotated by tissue, species, condition and platform, with links to the data the authors deposited. The unit is the study, and each one records whether its own spatial data are deposited, controlled, on request or not deposited.
+
+- Website: https://spatial.kilianmaire.com
+- REST API: https://spatial.kilianmaire.com/api ([OpenAPI](https://spatial.kilianmaire.com/openapi.json))
+- MCP server: https://spatial.kilianmaire.com/mcp (streamable HTTP, no key)
+- Full data: https://spatial.kilianmaire.com/data/atlas.json
+- Cite: https://doi.org/10.5281/zenodo.24391974
+- Licence: data CC BY 4.0, code MIT
+
+The notes below are the maintainer's build notes, in French.
+
+---
+
 # Atlas des publications de transcriptomique spatiale
 
 Construit le 2026-11-13 à partir d'Europe PMC (texte intégral), NCBI GEO, puis lecture article par article (agents Sonnet) : 722 papiers Xenium puis 3 990 papiers des autres plateformes nommées (4 712 fiches, 4 596 études).

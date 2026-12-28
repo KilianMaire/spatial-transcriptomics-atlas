@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this atlas, its API or its MCP server, please cite it as below."
+type: dataset
+title: "Spatial Transcriptomics Data Atlas"
+authors:
+  - family-names: Maire
+    given-names: Kilian
+    orcid: "https://orcid.org/0009-0002-7266-3252"
+    affiliation: "Department of Immunology and Microbiology, LEO Foundation Skin Immunology Research Center, University of Copenhagen, Denmark"
+doi: 10.5281/zenodo.24391974
+url: "https://spatial.kilianmaire.com"
+repository-code: "https://github.com/KilianMaire/spatial-transcriptomics-atlas"
+license:
+  - CC-BY-4.0
+  - MIT
+year: 2026
