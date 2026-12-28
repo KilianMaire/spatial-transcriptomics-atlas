@@ -96,6 +96,7 @@
   <pre><code>curl "https://spatial.kilianmaire.com/api/studies?tissue=lung&amp;species=human&amp;platform=Xenium&amp;status=raw,processed"</code></pre>
   <p><strong>MCP.</strong> Let an AI assistant query the atlas through the Model Context Protocol (streamable HTTP) at <code>https://spatial.kilianmaire.com/mcp</code>. Tools: <code>search_studies</code>, <code>get_study</code>, <code>list_facets</code>. In Claude, add it as a custom connector with that URL, or from Claude Code:</p>
   <pre><code>claude mcp add --transport http spatial-atlas https://spatial.kilianmaire.com/mcp</code></pre>
+  <p>The MCP server is also listed on <a href="https://glama.ai/mcp/connectors/com.kilianmaire.spatial/atlas">Glama</a>.</p>
 </section>
 
 <section class="wrap api cite" id="cite">
