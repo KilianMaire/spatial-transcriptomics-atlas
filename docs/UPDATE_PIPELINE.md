@@ -2,8 +2,8 @@
 
 The atlas is updated by deterministic scripts and by language-model agents that read sources. Scripts find papers,
 download text, flag contradictions, merge records and publish. Agents do the two steps that need reading: filling a
-record, and deciding a deposit status that the repository listing contradicts. An update is started by a person;
-nothing runs on a schedule today.
+record, and deciding a deposit status that the repository listing contradicts. A scheduled task prepares an update once a
+month; a person reviews the summary before anything is published.
 
 ```mermaid
 flowchart TD
