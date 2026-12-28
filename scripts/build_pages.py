@@ -235,6 +235,39 @@ CSS = """
 """
 
 
+def unpublished(gen):
+    """Page des jeux de données sans publication (site/data/datasets.json), catégorie à part des études."""
+    f = SITE / "data/datasets.json"
+    if not f.exists(): return []
+    D = json.loads(f.read_text())["datasets"]
+    path, h1 = "unpublished-datasets", "Spatial transcriptomics datasets without a publication"
+    desc = f"{n(len(D))} public spatial transcriptomics datasets with no associated paper, checked at their source repository."
+    demo = sum(bool(d.get("demo_10x")) for d in D)
+    def li(d):
+        meta = " · ".join(x for x in (", ".join(d["platforms"]), ", ".join(s.capitalize() for s in d["species"]), pretty(d.get("tissue")), pretty(d.get("condition")),
+                                      "vendor demonstration" if d.get("demo_10x") else "", d.get("license") or "") if x)
+        return (f'<li><a class="ttl" href="{e(d["url"])}" rel="noopener">{e(d["id"])}</a><div>{e(d.get("description") or "")}</div>'
+                f'<div class="meta">{e(meta)} · {"Raw data" if d.get("spatial_files") in ("raw", "bruts") else "Processed only"}</div></li>')
+    body = f"""<h1>{h1}</h1>
+<p class="lede">{n(len(D))} datasets deposited in public repositories for which no article was found. {"Including " + n(demo) + " vendor demonstration datasets. " if demo else ""}They are listed apart from the <a href="/">studies of the atlas</a> and are not counted in them. Snapshot {gen}.</p>
+</div></header>
+<main class="wrap page">
+<p><a class="btn" href="/data/datasets.json">Download as JSON</a></p>
+<ul class="items">
+{chr(10).join(li(d) for d in sorted(D, key=lambda d: (d.get("tissue") or "", d["id"])))}
+</ul>
+</main>"""
+    data = ld(breadcrumbs((h1, path)), {"@type": "Dataset", "name": h1, "description": desc, "url": f"{URL}/{path}",
+                                        "license": "https://creativecommons.org/licenses/by/4.0/", "creator": PERSON, "dateModified": gen})
+    (SITE / f"{path}.html").write_text(page(path, f"{h1} | Atlas", desc, body, gen, data))
+    ix = (SITE / "index.html").read_text()
+    if f'href="/{path}"' not in ix:
+        a = '<a href="/guides/spatial-transcriptomics-mcp">MCP server for AI assistants</a>'
+        assert ix.count(a) == 1
+        (SITE / "index.html").write_text(ix.replace(a, a + f' · <a href="/{path}">Datasets without a publication</a>'))
+    return [path]
+
+
 def main():
     d = json.loads((SITE / "data/atlas.json").read_text())
     S, gen = d["studies"], d["generated"]
@@ -279,6 +312,7 @@ def main():
             rel = [x for x in (g[i + 1:] + g[:i]) if x is not r][:5]
             (SITE / "study" / f"{slug(r['k'])}.html").write_text(study(r, tis, pls, gen, rel))
             paths.append(f"study/{slug(r['k'])}")
+    paths += unpublished(gen)
     paths += guides.build(S, gen, page, ld, breadcrumbs, PERSON, len(combos))
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + "".join(f"  <url><loc>{URL}/{p}</loc><lastmod>{gen}</lastmod></url>\n" for p in [""] + paths) + "</urlset>\n")

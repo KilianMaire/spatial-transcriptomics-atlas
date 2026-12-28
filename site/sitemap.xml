@@ -77,8 +77,8 @@
   <url><loc>https://spatial.kilianmaire.com/tissue/cervix</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/tonsil</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/placenta</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://spatial.kilianmaire.com/tissue/esophagus</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/thymus</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/tissue/esophagus</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/peripheral-nerve</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/airway</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/testis</loc><lastmod>2026-12-28</lastmod></url>
@@ -86,8 +86,8 @@
   <url><loc>https://spatial.kilianmaire.com/tissue/adrenal</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/adipose</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/cartilage</loc><lastmod>2026-12-28</lastmod></url>
-  <url><loc>https://spatial.kilianmaire.com/tissue/ear</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/salivary-gland</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/tissue/ear</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/platform/visium</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/platform/xenium</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/platform/geomx</loc><lastmod>2026-12-28</lastmod></url>
@@ -2064,6 +2064,7 @@
   <url><loc>https://spatial.kilianmaire.com/study/ppr-ppr1319219</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/study/ppr-ppr780821</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/study/ppr-ppr879929</loc><lastmod>2026-12-28</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/unpublished-datasets</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/guides/</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/guides/what-is-spatial-transcriptomics</loc><lastmod>2026-12-28</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/guides/spatial-transcriptomics-platforms</loc><lastmod>2026-12-28</lastmod></url>
