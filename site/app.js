@@ -6,9 +6,9 @@ const STATUS = {
 };
 const FACETS = [
   { id: "s", label: "Data availability", get: r => [r.s], name: v => STATUS[v] || v, open: true, order: Object.keys(STATUS) },
-  { id: "ti", label: "Tissue", get: r => r.tia.length ? r.tia : [r.ti], name: pretty, open: true },
-  { id: "pl", label: "Platform", get: r => r.pl.length ? r.pl : [r.mp], name: v => v, open: true },
-  { id: "sp", label: "Species", get: r => r.sp, name: cap },
+  { id: "ti", label: "Tissue", get: r => r.dti || (r.tia.length ? r.tia : [r.ti]), name: pretty, open: true },
+  { id: "pl", label: "Platform", get: r => r.dpl || (r.pl.length ? r.pl : [r.mp]), name: v => v, open: true },
+  { id: "sp", label: "Species", get: r => r.dsp || r.sp, name: cap },
   { id: "c", label: "Condition", get: r => [r.c], name: pretty },
   { id: "res", label: "Resolution", get: r => [r.res], name: v => ({ spot: "Spot", subcellular: "Subcellular", near_cellular: "Near-cellular" })[v] || v },
   { id: "prep", label: "Sample preparation", get: r => [r.prep], name: v => ({ FFPE: "FFPE", fresh_frozen: "Fresh frozen", both: "FFPE and frozen" })[v] || v },

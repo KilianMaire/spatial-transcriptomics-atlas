@@ -23,6 +23,7 @@ const expand = (s) => ({
   tissue: s.ti, tissues_all: s.tia, tissue_detail: s.td, species: s.sp, condition: s.c, disease_detail: s.dd,
   sample_type: s.st, sample_prep: s.prep, other_platforms: s.op, reused_datasets: s.ru,
   data_status: s.s, confidence: s.cf, notes: s.no,
+  deposited_platforms: s.dpl, deposited_tissues: s.dti, deposited_species: s.dsp,
   data_links: s.l.map(([repo, accession, url, content, verified]) => ({ repo, accession, url, content, verified: !!verified })),
 });
 
@@ -36,9 +37,9 @@ function search(studies, p) {
   const limit = Math.min(Math.max(Number(p.limit) || 20, 1), 100), offset = Math.max(Number(p.offset) || 0, 0);
   const hits = studies.filter((s) =>
     (!q || [s.id, s.t, s.td, s.dd, s.pan, s.j, s.doi].some((f) => lc(f).includes(q))) &&
-    (!tissue || s.tia.some((t) => tissue.includes(lc(t))) || tissue.includes(lc(s.ti))) &&
-    (!species || s.sp.some((x) => species.includes(lc(x)))) &&
-    (!platform || s.pl.some((x) => platform.includes(lc(x))) || platform.includes(lc(s.mp))) &&
+    (!tissue || (s.dti || [...s.tia, s.ti]).some((t) => tissue.includes(lc(t)))) &&
+    (!species || (s.dsp || s.sp).some((x) => species.includes(lc(x)))) &&
+    (!platform || (s.dpl || [...s.pl, s.mp]).some((x) => platform.includes(lc(x)))) &&
     (!resolution || resolution.includes(lc(s.res))) &&
     (!condition || condition.includes(lc(s.c))) &&
     (!status || status.includes(lc(s.s))) &&
@@ -60,7 +61,7 @@ function facets(studies) {
   };
   return {
     total: studies.length,
-    tissue: count((s) => s.tia.length ? s.tia : s.ti), species: count((s) => s.sp), platform: count((s) => s.pl),
+    tissue: count((s) => s.dti || (s.tia.length ? s.tia : s.ti)), species: count((s) => s.dsp || s.sp), platform: count((s) => s.dpl || s.pl),
     resolution: count((s) => s.res), condition: count((s) => s.c), data_status: count((s) => s.s),
   };
 }

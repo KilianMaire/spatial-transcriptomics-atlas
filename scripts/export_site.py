@@ -39,6 +39,13 @@ for k, v in known.items():
         db.execute("INSERT OR REPLACE INTO atlas_aliases VALUES (?, ?)", (v, current[k]))
 aliases = {o: n for o, n in db.execute("SELECT old, new FROM atlas_aliases ORDER BY old") if o not in used and n in used}
 db.commit()
+# plateforme, tissu et espèce des données réellement déposées (relecture des dépôts, data/agents13_depot)
+from pathlib import Path
+deposit = {}
+for f in sorted(Path(__file__).resolve().parent.parent.glob("data/agents13_depot/out/batch_*.jsonl")):
+    for line in open(f):
+        if line.strip():
+            d = json.loads(line); deposit[d["key"]] = d
 out = []
 for r in rows:
     seen, ls = set(), []
@@ -54,6 +61,13 @@ for r in rows:
         "st": r["sample_type"], "prep": r["sample_prep"], "op": r["other_platforms"], "ru": r["reused_datasets"],
         "s": status(r), "cf": r["confidence"], "no": r["notes"], "l": ls,
     })
+    d, o = deposit.get(r["key"]), out[-1]
+    if d and d.get("confidence") != "low" and o["s"] in ("raw", "processed"):
+        if not d["own_deposit"]:
+            if d.get("confidence") == "high": o["s"] = "public_reuse"
+        elif d["deposited_platforms"] and d["deposited_tissues"]:
+            o["dpl"] = [x for x in d["deposited_platforms"] if not x.startswith("autre:")] or d["deposited_platforms"]
+            o["dti"], o["dsp"] = [{"muscle": "skeletal_muscle"}.get(t, t) for t in d["deposited_tissues"]], d["deposited_species"] or o["sp"]
 CITATION = "Maire, K. (2026). Spatial Transcriptomics Data Atlas [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24391974"
 json.dump({"generated": sys.argv[3], "license": "CC BY 4.0", "citation": CITATION, "aliases": aliases, "studies": out}, open(sys.argv[2], "w"), ensure_ascii=False, separators=(",", ":"))
 from collections import Counter

@@ -29,6 +29,8 @@ def slug(s): return re.sub(r"[^a-z0-9]+", "-", str(s).lower()).strip("-")
 def pretty(v): return TISSUE.get(v) or (str(v).replace("_", " ").capitalize() if v else "")
 def tissues(r): return [t for t in (r["tia"] or [r["ti"]]) if t and t not in ("none", "other")]
 def platforms(r): return [p for p in r["pl"] if not p.startswith("autre:")]
+def dep_tissues(r): return r.get("dti") or tissues(r)
+def dep_platforms(r): return r.get("dpl") or platforms(r)
 def n(x): return f"{x:,}"
 
 
@@ -150,7 +152,7 @@ def combo(plat, tis, rows, gen):
 def listing(kind, key, label, rows, other, other_folder, known, gen, extra=""):
     """Page d'un tissu ou d'une plateforme : chiffres, répartition, études avec données déposées."""
     rows = [r for r in rows if r["s"] != "not_used"]
-    have = sorted((r for r in rows if r["s"] in ("raw", "processed")), key=lambda r: -(r["y"] or 0))
+    have = sorted((r for r in rows if r["s"] in ("raw", "processed") and key in (dep_tissues(r) if kind == "tissue" else dep_platforms(r))), key=lambda r: -(r["y"] or 0))
     raw = sum(r["s"] == "raw" for r in have)
     what = f"{label} spatial transcriptomics" if kind == "tissue" else f"{label} spatial transcriptomics"
     h1 = f"{label} spatial transcriptomics datasets" if kind == "tissue" else f"{label} datasets and studies"
@@ -249,7 +251,7 @@ def unpublished(gen):
         return (f'<li><a class="ttl" href="{e(d["url"])}" rel="noopener">{e(d.get("title") or d["id"])}</a><div>{e(d.get("description") or "")}</div>'
                 f'<div class="meta">{e(d["id"])} · {e(meta)} · { {"raw": "Raw data", "processed": "Processed only"}.get(d.get("spatial_files"), "Files not checked") }</div></li>')
     body = f"""<h1>{h1}</h1>
-<p class="lede">{n(len(D))} datasets deposited in public repositories for which no article was found. {"Including " + n(demo) + " vendor demonstration datasets. " if demo else ""}They are listed apart from the <a href="/">studies of the atlas</a> and are not counted in them. Snapshot {gen}.</p>
+<p class="lede">{n(len(D))} public datasets for which no article was found. {"Including " + n(demo) + " vendor demonstration datasets. " if demo else ""}They are listed apart from the <a href="/">studies of the atlas</a> and are not counted in them. Snapshot {gen}.</p>
 </div></header>
 <main class="wrap page">
 <p><a class="btn" href="/data/datasets.json">Download as JSON</a></p>
@@ -282,8 +284,8 @@ def main():
     combos = {}
     for r in S:
         if r["s"] in ("raw", "processed"):
-            for p in platforms(r):
-                for t in tissues(r):
+            for p in dep_platforms(r):
+                for t in dep_tissues(r):
                     if p in pls and t in tis and t != "multi_organ": combos.setdefault((p, t), []).append(r)
     combos = {k: v for k, v in sorted(combos.items(), key=lambda kv: -len(kv[1])) if len(v) >= MIN_COMBO}
     for (p, t), rows in combos.items():
