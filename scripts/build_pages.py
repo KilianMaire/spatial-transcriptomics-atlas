@@ -247,7 +247,7 @@ def unpublished(gen):
         meta = " · ".join(x for x in (", ".join(d["platforms"]), ", ".join(s.capitalize() for s in d["species"]), pretty(d.get("tissue")), pretty(d.get("condition")),
                                       "vendor demonstration" if d.get("demo_10x") else "", d.get("license") or "") if x)
         return (f'<li><a class="ttl" href="{e(d["url"])}" rel="noopener">{e(d.get("title") or d["id"])}</a><div>{e(d.get("description") or "")}</div>'
-                f'<div class="meta">{e(d["id"])} · {e(meta)} · {"Raw data" if d.get("spatial_files") in ("raw", "bruts") else "Processed only"}</div></li>')
+                f'<div class="meta">{e(d["id"])} · {e(meta)} · { {"raw": "Raw data", "processed": "Processed only"}.get(d.get("spatial_files"), "Files not checked") }</div></li>')
     body = f"""<h1>{h1}</h1>
 <p class="lede">{n(len(D))} datasets deposited in public repositories for which no article was found. {"Including " + n(demo) + " vendor demonstration datasets. " if demo else ""}They are listed apart from the <a href="/">studies of the atlas</a> and are not counted in them. Snapshot {gen}.</p>
 </div></header>
