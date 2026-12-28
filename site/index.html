@@ -81,7 +81,7 @@
 <section class="wrap api" id="method">
   <h2>How the atlas is built</h2>
   <ol>
-    <li><strong>Discovery.</strong> Europe PMC (full text, preprints included) and NCBI GEO are searched for spatial transcriptomics work, completed by papers spotted on social networks.</li>
+    <li><strong>Discovery.</strong> Europe PMC (full text, preprints included) is searched for spatial transcriptomics work, completed by papers spotted on social networks. NCBI GEO series are then linked to these papers.</li>
     <li><strong>Pre-selection.</strong> New papers are kept for reading when they name a spatial platform or cite a data repository.</li>
     <li><strong>Reading, paper by paper.</strong> AI agents annotate each study: platform, tissue, species, condition, sample preparation, and whether its own spatial data are deposited, controlled, on request or not deposited.</li>
     <li><strong>Repository checks.</strong> The agents look up accessions where the data live: GEO, SRA, Zenodo, ArrayExpress, EGA, BioImage Archive, GSA and CNGB in China, DDBJ in Japan and others. Each link records whether it was seen in the repository; not all of them could be checked.</li>
@@ -116,7 +116,7 @@
 </section>
 
 <footer class="wrap foot">
-  <p>Built by <a href="https://kilianmaire.com"><strong>Kilian Maire</strong></a>. Studies were found in Europe PMC full text and NCBI GEO, then each paper was read by a language-model agent. The agent recorded the tissue, platform and samples, and checked the file lists in GEO, Zenodo and other repositories for deposited spatial data.</p>
+  <p>Built by <a href="https://kilianmaire.com"><strong>Kilian Maire</strong></a>. Studies were found in Europe PMC full text, then each paper was read by a language-model agent. The agent recorded the tissue, platform and samples, and checked the file lists in GEO, Zenodo and other repositories for deposited spatial data.</p>
   <p><strong>Verify before use.</strong> Entries marked low confidence were filled from the abstract only. "Raw" means instrument-level spatial files were seen in the repository; "processed" means only matrices or objects (h5ad, RDS). Snapshot: <span id="gen"></span>. Annotations licensed CC BY 4.0, KIMA Holding. <a href="#cite">How to cite</a>.</p>
   <p class="legal-links"><a href="mentions-legales.html">Mentions légales (FR)</a> · <a href="cgu.html">Conditions d'utilisation (FR)</a> · <a href="confidentialite.html">Confidentialité (FR)</a> · <a href="cookies.html">Cookies (FR)</a></p>
 </footer>
