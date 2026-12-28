@@ -31,8 +31,8 @@ def stats(S):
     have = [s for s in own if s["s"] in ("raw", "processed")]
     st = {"all": len(S), "own": len(own), "have": len(have), "raw": sum(s["s"] == "raw" for s in have),
           "reuse": sum(s["s"] == "public_reuse" for s in S), "mention": sum(s["s"] == "not_used" for s in S)}
-    st["plat"] = [(p, sum(p in s["pl"] for s in own), sum(p in s["pl"] for s in have)) for p in PLATFORMS]
-    st["tissue"] = Counter(t for s in have for t in (s["tia"] or [s["ti"]]) if t and t not in ("none", "other", "multi_organ")).most_common(12)
+    st["plat"] = [(p, sum(p in s["pl"] for s in own), sum(p in (s.get("dpl") or s["pl"]) for s in have)) for p in PLATFORMS]
+    st["tissue"] = Counter(t for s in have for t in (s.get("dti") or s["tia"] or [s["ti"]]) if t and t not in ("none", "other", "multi_organ")).most_common(12)
     st["repo"] = Counter(x for s in have for x in {l[0] for l in s["l"] if str(l[3]).startswith("spatial") and l[0]}).most_common(8)
     st["status"] = Counter(s["s"] for s in own)
     prep = [s for s in own if s["prep"]]
@@ -77,7 +77,7 @@ def platforms(st):
 <li>Illumina announced {a("https://www.illumina.com/company/news-center/press-releases/2026/582e652d-8a03-475c-87da-db84a18b0b1a.html", "StrataMap")}, a sequencing based whole transcriptome assay for fresh frozen tissue.</li>
 </ul>
 <h2>Which platforms have public data</h2>
-<p>Counts below are studies in this atlas that generated their own data with each platform, and how many of them deposited spatial data that can be downloaded. A study using two platforms is counted in both.</p>
+<p>Counts below are studies in this atlas that generated their own data with each platform, and how many of them deposited spatial data that can be downloaded. A study using two platforms is counted in both. These shares describe the studies read into the atlas, not the whole field: papers that cite a data accession were all read, many of the others were not, so the true share of studies with public data is lower.</p>
 {table(["Platform", "Studies", "With downloadable data", "Share"], share)}
 <h2>How to choose</h2>
 <ul>
@@ -170,7 +170,7 @@ def numbers(st):
     return f"""
 <p>Figures computed from {n(st["all"])} entries of the atlas. Of these, {n(st["own"])} are studies that generated their own spatial data, {n(st["reuse"])} re-analyse public data and {n(st["mention"])} only mention a platform.</p>
 <h2>How often is the data available?</h2>
-<p>{pct(st["have"], st["own"])} of studies with their own data deposited spatial files that can be downloaded.</p>
+<p>Among the atlas studies with their own data, {pct(st["have"], st["own"])} have spatial files that can be downloaded. <strong>These shares describe the studies read into the atlas, not the whole field: papers that cite a data accession were all read, many of the others were not, so the true share of studies with public data is lower.</strong></p>
 {table(["Availability", "Studies"], avail)}
 <h2>By publication year</h2>
 {table(["Year", "Studies with own data", "Downloadable", "Share"], share)}
