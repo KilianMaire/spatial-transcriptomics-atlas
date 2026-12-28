@@ -1,0 +1,40 @@
+{"key": "MED:29131163", "status": "on_request", "quote": "The raw data and custom scripts from this study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:30315278", "status": "not_deposited", "quote": "The accession number for all sequencing data reported in this paper is GEO: GSE120508", "confidence": "high"}
+{"key": "MED:30660104", "status": "not_deposited", "quote": "The accession number for the RNA-seq data reported in this paper is Gene Expression Omnibus: GSE122633", "confidence": "medium"}
+{"key": "MED:31110282", "status": "on_request", "quote": "All raw and processed data will be made available upon request.", "confidence": "high"}
+{"key": "MED:31501331", "status": "not_deposited", "quote": "A high-resolution version of Fig. 1 can be found on Zenodo", "confidence": "medium"}
+{"key": "MED:31694708", "status": "public_reuse", "quote": "Reverse engineering the gene regulatory networks (TF-target) for each cancer subtype from transcriptional profiles (RNA sequences) of tumors obtained via the cancer genome atlas (TCGA) was performed", "confidence": "medium"}
+{"key": "MED:31694725", "status": "public_reuse", "quote": "a ratio metric between deltaExon2_PD-L1 and wildtype was applied to an anti-PD-1 treated melanoma cohort GSE78220", "confidence": "medium"}
+{"key": "MED:32664861", "status": "public_reuse", "quote": "10x Visium data were downloaded from the publicly available datasets on the 10x Genomics website", "confidence": "high"}
+{"key": "MED:33083725", "status": "processed", "quote": "Processed and analyzed data and analysis scripts generated during this study are available at Mendeley", "confidence": "high"}
+{"key": "MED:33083730", "status": "processed", "quote": "normalized gene expression data generated in the Digital Spatial Profiling experiments are available in Table S4", "confidence": "high"}
+{"key": "MED:33096480", "status": "not_deposited", "quote": "The RNA sequencing data sets generated during the current study are available in the GEO (Gene Expression Omnibus) repository under the accession number GSE157920", "confidence": "medium"}
+{"key": "MED:33558695", "status": "raw", "quote": "The raw data provided through Globus includes all the FASTQ files and raw image files", "confidence": "high"}
+{"key": "MED:33778787", "status": "unclear", "quote": "The datasets generated during this study are available on Mendeley", "confidence": "medium"}
+{"key": "MED:34050252", "status": "on_request", "quote": "However, the data can be made available upon reasonable request to the corresponding author", "confidence": "medium"}
+{"key": "MED:34262602", "status": "unclear", "quote": "The datasets presented in this study can be found in online repositories", "confidence": "medium"}
+{"key": "MED:34341074", "status": "unclear", "quote": "", "confidence": "low"}
+{"key": "MED:34489465", "status": "controlled", "quote": "The spatial transcriptomics data are available at the European Genome-Phenome Archive (EGA) under identifier EGAS00001000526", "confidence": "high"}
+{"key": "MED:34497389", "status": "raw", "quote": "Raw sequencing data are available at ArrayExpress", "confidence": "high"}
+{"key": "MED:34548323", "status": "public_reuse", "quote": "We initially preprocessed each scRNA-seq data set independently", "confidence": "medium"}
+{"key": "MED:34624208", "status": "public_reuse", "quote": "The RNA-sequence data related for the miR-2392 mimic experiments is deposited on SRA", "confidence": "medium"}
+{"key": "MED:34731600", "status": "raw", "quote": "The raw sequencing data supporting the findings of this study are available in NCBI BioProject database with BioProject ID: PRJNA668433", "confidence": "high"}
+{"key": "MED:34750164", "status": "on_request", "quote": "Data are available upon reasonable request.", "confidence": "high"}
+{"key": "MED:34857954", "status": "raw", "quote": "Datasets were uploaded into ArrayExpress under accession numbers E-MTAB-10287 (scRNA-seq in vivo), E-MTAB-9260 (Visium in vivo) and E-MTAB-10283 (scRNA-seq in vitro).", "confidence": "medium"}
+{"key": "MED:35083152", "status": "on_request", "quote": "The raw data supporting the conclusions of this article will be made available by the authors, without undue reservation", "confidence": "medium"}
+{"key": "MED:35301264", "status": "public_reuse", "quote": "Sequenced data were previously submitted to the NCBI Gene Expression Omnibus", "confidence": "medium"}
+{"key": "MED:35325072", "status": "raw", "quote": "All sequencing data that support the findings of this study have been deposited in the DNA Data Bank of Japan with the accession number DRA012650", "confidence": "high"}
+{"key": "MED:35365629", "status": "controlled", "quote": "The raw data of single-cell RNA-seq and spatial transcriptomics generated in this study were deposited in Genome Sequence Archive with accession ID HRA000979", "confidence": "high"}
+{"key": "MED:35508608", "status": "raw", "quote": "Raw spatial RNA sequencing data are available at the NCBI Sequence Read Archive with the BioProject accession number: PRJNA734097", "confidence": "high"}
+{"key": "MED:35549310", "status": "raw", "quote": "Raw sequencing data for newly generated sequencing libraries have been deposited in ArrayExpress", "confidence": "high"}
+{"key": "MED:35618288", "status": "on_request", "quote": "Data are available upon reasonable request to the corresponding author.", "confidence": "high"}
+{"key": "MED:35756107", "status": "raw", "quote": "All raw reads for the libraries were deposited in the NCBI SRA under BioProject ID: PRJNA775889", "confidence": "high"}
+{"key": "MED:35756143", "status": "raw", "quote": "Raw data for this study can be accessed at https://doi.org/10.17632/92835h4bz7.1", "confidence": "high"}
+{"key": "MED:35794482", "status": "raw", "quote": "Datasets are available from ArrayExpress", "confidence": "medium"}
+{"key": "MED:35872784", "status": "raw", "quote": "The raw data are publicly available here: ArrayExpress", "confidence": "high"}
+{"key": "MED:35882921", "status": "raw", "quote": "The MS brain spRNAseq datasets are available to download from the NCBI Sequence Read Archive (SRA) with BioProject accession number: PRJNA734097", "confidence": "medium"}
+{"key": "MED:35920845", "status": "unclear", "quote": "", "confidence": "low"}
+{"key": "MED:35930634", "status": "raw", "quote": "All short-sequencing reads are available in the GeneBank Sequence Read Archive", "confidence": "high"}
+{"key": "MED:35948708", "status": "controlled", "quote": "Sequence data for the prostate samples have been deposited at the European Genome-phenome Archive", "confidence": "high"}
+{"key": "MED:35967449", "status": "raw", "quote": "The data presented in the study are deposited in the ArrayExpress repository", "confidence": "medium"}
+{"key": "MED:35977489", "status": "not_deposited", "quote": "All data generated during this study are included in the manuscript and supporting files", "confidence": "high"}

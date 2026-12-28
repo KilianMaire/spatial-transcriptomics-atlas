@@ -1,0 +1,40 @@
+{"key": "MED:35981497", "status": "not_deposited", "quote": "through the accession number: GSE212018", "confidence": "medium"}
+{"key": "MED:35995947", "status": "controlled", "quote": "All human sequencing and imaging data have been deposited via the Human Tumor Atlas Network (HTAN)", "confidence": "high"}
+{"key": "MED:36097044", "status": "raw", "quote": "DRA013006 (Visium), and E-GEAD-462 (Visium)", "confidence": "high"}
+{"key": "MED:36151369", "status": "not_deposited", "quote": "will be deposited into the National Center for Biotechnology Information Gene Expression Omnibus", "confidence": "medium"}
+{"key": "MED:36162205", "status": "on_request", "quote": "can be obtained from the corresponding author or Wei Guo ( guowei@cicams.ac.cn ) upon reasonable request", "confidence": "high"}
+{"key": "MED:36172383", "status": "unclear", "quote": "NCBI under accession ID PRJNA858545", "confidence": "medium"}
+{"key": "MED:36248879", "status": "public_reuse", "quote": "The data presented in this study are deposited in the European Nucleotide Archive, accession number PRJEB54024", "confidence": "medium"}
+{"key": "MED:36302964", "status": "unclear", "quote": "The single cell data has been deposited at the EGA under EGAS00001005098", "confidence": "low"}
+{"key": "MED:36333281", "status": "unclear", "quote": "", "confidence": "low"}
+{"key": "MED:36345939", "status": "not_deposited", "quote": "The single-cell RNA-sequencing data are publicly available at NCBI Gene Expression Omnibus repository under the accession number GSE215272", "confidence": "medium"}
+{"key": "MED:36359782", "status": "on_request", "quote": "The datasets generated during and/or analyzed during the current study are available from the corresponding author on reasonable request", "confidence": "high"}
+{"key": "MED:36385528", "status": "raw", "quote": "Raw sequencing data from bulk 16S ribosomal RNA gene sequencing, 10x Visium spatial transcriptomics", "confidence": "high"}
+{"key": "MED:36423636", "status": "controlled", "quote": "EGAD00001008781 for the spatial transcriptomic data", "confidence": "high"}
+{"key": "MED:36539501", "status": "controlled", "quote": "The study data, in the form of raw sequenced reads, are available from the European Genome–phenome Archive repository", "confidence": "medium"}
+{"key": "MED:36580914", "status": "processed", "quote": "MERFISH and snRNA-seq data reported in this work are available at CELL x GENE repository", "confidence": "medium"}
+{"key": "MED:36618352", "status": "controlled", "quote": "The raw sequence data reported in this paper have been deposited in the Genome Sequence Archive in National Genomics Data Center", "confidence": "medium"}
+{"key": "MED:36621024", "status": "unclear", "quote": "The data generated in this study are publicly available in the Sequencing Read Archive (SRA) at PRJNA826117", "confidence": "medium"}
+{"key": "MED:36646705", "status": "raw", "quote": "The datasets generated and/or analyzed during the current study are available in Figshare (10.6084/m9.figshare.c.5777948.v2)", "confidence": "medium"}
+{"key": "MED:36648635", "status": "unclear", "quote": "", "confidence": "low"}
+{"key": "MED:36661218", "status": "processed", "quote": "All EASI-FISH data generated in this study have been deposited at figshare", "confidence": "medium"}
+{"key": "MED:36685600", "status": "not_deposited", "quote": "The original contributions presented in the study are included in the article/ Supplementary Material", "confidence": "high"}
+{"key": "MED:36691028", "status": "raw", "quote": "", "confidence": "low"}
+{"key": "MED:36707753", "status": "on_request", "quote": "The datasets of a human spleen tissue analysed during the current study are available from the corresponding author on reasonable request", "confidence": "high"}
+{"key": "MED:36831441", "status": "on_request", "quote": "The other datasets used and/or analyzed during the current study are available from the corresponding author on reasonable request", "confidence": "medium"}
+{"key": "MED:36965031", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request", "confidence": "high"}
+{"key": "MED:36968839", "status": "unclear", "quote": "Anonymized datasets generated during this study are available on Mendeley Data", "confidence": "medium"}
+{"key": "MED:36973268", "status": "controlled", "quote": "Access to the raw data mentioned above requires dbGAP authorization", "confidence": "high"}
+{"key": "MED:36974664", "status": "not_deposited", "quote": "Additional data are provided in the electronic supplementary material", "confidence": "high"}
+{"key": "MED:36991123", "status": "raw", "quote": "E-MTAB-12698 (Visium)", "confidence": "medium"}
+{"key": "MED:37046826", "status": "on_request", "quote": "Raw data files from the experiment will be available from the corresponding author on direct request", "confidence": "high"}
+{"key": "MED:37058410", "status": "raw", "quote": "Spatial transcriptomic data have been deposited at Mendeley and are publicly available as of the date of publication", "confidence": "medium"}
+{"key": "MED:37074216", "status": "processed", "quote": "as are Log 2 fold change and Log 10 P values for both bulk RNA NanoString analysis as well as those from the Nanostring DSP system", "confidence": "medium"}
+{"key": "MED:37085732", "status": "processed", "quote": "The scRNA-seq and spatial transcriptome data reported in this paper have been deposited in the OMIX", "confidence": "medium"}
+{"key": "MED:37095651", "status": "unclear", "quote": "", "confidence": "low"}
+{"key": "MED:37121972", "status": "on_request", "quote": "Spatial transcriptomic data will be shared upon appropriate request to the corresponding author", "confidence": "high"}
+{"key": "MED:37127652", "status": "raw", "quote": "The spatial transcriptomics raw data has been made available and can be downloaded from ArrayExpress", "confidence": "high"}
+{"key": "MED:37224539", "status": "raw", "quote": "The Stereo-seq data are available at the Sequence Read Archive", "confidence": "high"}
+{"key": "MED:37251982", "status": "raw", "quote": "Sequencing files are available at Sequence Read Archive under the submission number SRA: SUB12409880", "confidence": "high"}
+{"key": "MED:37268637", "status": "raw", "quote": "The raw data generated in this study have been deposited in the Genome Sequence Archive (GSA) under accession number CRA007941", "confidence": "high"}
+{"key": "MED:37277655", "status": "unclear", "quote": "The data supporting this publication have been deposited at ImmPort", "confidence": "medium"}

@@ -1,0 +1,40 @@
+{"key": "MED:41049291", "status": "unclear", "quote": "The datasets presented in this study can be found in online repositories.", "confidence": "low"}
+{"key": "MED:35320714", "status": "raw", "quote": "RNA-seq raw data have been deposited and are publicly available as of the date of publication at ArrayExpress: E-MTAB-10211.", "confidence": "high"}
+{"key": "MED:39043808", "status": "controlled", "quote": "The raw data generated in this study are available from the corresponding author on reasonable request in the Genome Sequence Archive for Human (GSA-H) repository with accession number (HRA004855).", "confidence": "high"}
+{"key": "MED:42711068", "status": "unclear", "quote": "The dataset used during the current study of our cohort can be downloaded from https://www.biosino.org/node/project/detail/OEP00006260", "confidence": "medium"}
+{"key": "MED:35377414", "status": "raw", "quote": "The raw RNA-seq read libraries used in this study are available from NCBI BioProject PRJNA749586.", "confidence": "high"}
+{"key": "MED:37605313", "status": "public_reuse", "quote": "Data sharing is not applicable to this article as no new data were created or analyzed in this study.", "confidence": "high"}
+{"key": "MED:35390105", "status": "raw", "quote": "Short-read sequencing data has been deposited into NIH BioProject PRJNA548881.", "confidence": "high"}
+{"key": "MED:43105152", "status": "on_request", "quote": "The raw data supporting the conclusions of this article will be made available by the authors, without undue reservation.", "confidence": "high"}
+{"key": "MED:43105798", "status": "unclear", "quote": "The datasets generated and analyzed during the current study are available in the Zenodo repository", "confidence": "low"}
+{"key": "MED:43120323", "status": "on_request", "quote": "The datasets used and/or analysed during the current study are available from the corresponding author on reasonable request.", "confidence": "high"}
+{"key": "MED:43120870", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:43058086", "status": "raw", "quote": "The raw sequencing data generated in this study have been deposited in the GSA database", "confidence": "high"}
+{"key": "MED:43099128", "status": "controlled", "quote": "The raw data for Spatial Transcriptomics sequencing in this study are uploaded to the Genome Sequence Archive (GSA) with accession ID HRA007551.", "confidence": "medium"}
+{"key": "MED:43099002", "status": "not_deposited", "quote": "The scRNA-sequencing data generated in this study have been deposited to the European Genome-phenome Archive (EGA)", "confidence": "medium"}
+{"key": "MED:43130575", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:43073309", "status": "raw", "quote": "The raw sequencing data have been deposited in the NCBI Sequence Read Archive (SRA) under BioProject accession number PRJNA1373366", "confidence": "medium"}
+{"key": "MED:43096176", "status": "on_request", "quote": "The data that support the findings of this study are available on request from the corresponding author.", "confidence": "high"}
+{"key": "MED:43091881", "status": "processed", "quote": "The source data (Excel sheets, graphs, and analyses) plotted in each figure is made available on 30 September 2026 through FigShare (CC BY 4.0)", "confidence": "medium"}
+{"key": "MED:43051942", "status": "controlled", "quote": "Access is restricted and will be granted to researchers upon review and approval of their data access requests.", "confidence": "high"}
+{"key": "PMC:PMC13826423", "status": "not_deposited", "quote": "Data and code will be made publicly available upon publication.", "confidence": "medium"}
+{"key": "MED:43130582", "status": "on_request", "quote": "The data that support the findings of this study are available on request from the corresponding author.", "confidence": "high"}
+{"key": "MED:43102936", "status": "unclear", "quote": "Materials supporting the findings of this study are available from the corresponding authors upon request.", "confidence": "low"}
+{"key": "MED:43128253", "status": "raw", "quote": "have been deposited in the NCBI Sequence Read Archive (SRA) database under accession number PRJNA1554316", "confidence": "high"}
+{"key": "MED:43048741", "status": "controlled", "quote": "have been deposited in the NCBI Database of Genotypes and Phenotypes (dbGaP) under accession phs002065.v2.p1", "confidence": "high"}
+{"key": "MED:43140144", "status": "on_request", "quote": "The datasets used and/or analysed during the current study available from the corresponding author on reasonable request.", "confidence": "high"}
+{"key": "MED:43107318", "status": "unclear", "quote": "We have deposited the sequencing and IMC datasets in Zenodo", "confidence": "low"}
+{"key": "PMC:PMC13826611", "status": "on_request", "quote": "The raw Xenium data are part of ongoing studies and are not publicly available at this time; they are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "PMC:PMC13826276", "status": "not_deposited", "quote": "All data generated or analyzed during this study are included in the article and its Supplementary Material.", "confidence": "medium"}
+{"key": "MED:43090062", "status": "processed", "quote": "The interactive portal at https://cortexgeneprogram.online (accessed on 8 October 2026) provides access to all processed data and derived resources for downstream analysis.", "confidence": "high"}
+{"key": "MED:43104532", "status": "on_request", "quote": "The datasets and code used in the current study are available from the corresponding author on reasonable request.", "confidence": "high"}
+{"key": "MED:43106922", "status": "not_deposited", "quote": "analyses in this study are described in Supplementary Methods", "confidence": "low"}
+{"key": "MED:43069162", "status": "processed", "quote": "The deposited dataset includes processed spatial transcriptomic data and the corresponding morphology images.", "confidence": "high"}
+{"key": "MED:43079210", "status": "not_deposited", "quote": "The data that supports the findings of this study are available in the supplementary material of this article.", "confidence": "high"}
+{"key": "MED:43135029", "status": "raw", "quote": "The spatial whole-transcriptome and TCR sequencing data generated in this study are publicly available in the NCBI Sequence Read Archive under BioProject accession PRJNA1545226", "confidence": "high"}
+{"key": "MED:43050520", "status": "not_deposited", "quote": "All data and code needed to evaluate and reproduce the results in the paper are present in the paper and/or the Supplementary Materials.", "confidence": "high"}
+{"key": "MED:43058127", "status": "controlled", "quote": "The raw data derived from clinical specimens are available under controlled access due to ethical restriction and data privacy laws in Japan", "confidence": "high"}
+{"key": "MED:43102637", "status": "on_request", "quote": "The processed quantitative data supporting the findings of this study, including the extracted protein counts and associated metadata used for the statistical analyses, are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:43085828", "status": "not_deposited", "quote": "All data relevant to the study are included in the article or uploaded as supplementary information.", "confidence": "high"}
+{"key": "MED:43046260", "status": "on_request", "quote": "The data presented in this study are available on request from the corresponding author.", "confidence": "medium"}
+{"key": "MED:43080102", "status": "not_deposited", "quote": "The data that support the findings of this study are openly available", "confidence": "medium"}

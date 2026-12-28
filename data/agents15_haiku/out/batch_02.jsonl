@@ -1,0 +1,40 @@
+{"key": "MED:37282589", "status": "processed", "quote": "Ca 2+ data and MERFISH data (processed files) are also available from the GitHub repository", "confidence": "high"}
+{"key": "MED:37289658", "status": "raw", "quote": "spatial transcriptomics data of female or male pigeon crops, were available at the Genome Sequence Achieve", "confidence": "high"}
+{"key": "MED:37291228", "status": "not_deposited", "quote": "The data generated in this study are provided in the Supplementary Information/Source data file.", "confidence": "high"}
+{"key": "MED:37308583", "status": "raw", "quote": "Image data are available at http://neomorph.salk.edu/downloads/phytomap/", "confidence": "high"}
+{"key": "MED:37310927", "status": "controlled", "quote": "Raw data can be obtained by following the guidelines of Genome Sequence Archive for noncommercial use", "confidence": "medium"}
+{"key": "MED:37350578", "status": "not_deposited", "quote": "Source data 1 contains the raw Nanostring nCounter data.", "confidence": "high"}
+{"key": "MED:37468587", "status": "unclear", "quote": "data and code availability are available at 10.1038/s41586-023-06298-9.", "confidence": "medium"}
+{"key": "MED:37471053", "status": "not_deposited", "quote": "The dataset is publicly available at the NCBI GEO (accession number, GSE223201", "confidence": "medium"}
+{"key": "MED:37495596", "status": "on_request", "quote": "Research data are stored in an institutional repository and will be shared upon request to the corresponding author.", "confidence": "medium"}
+{"key": "MED:37526979", "status": "processed", "quote": "The human DLE NanoString GeoMx Digital Spatial Profiling transcriptomics data are available on Mendeley Data", "confidence": "high"}
+{"key": "MED:37545501", "status": "raw", "quote": "The data presented in the study are deposited in the DNA Data Bank of Japan (DDBJ) Sequence Read Archive (DRA) repository, accession number DRA016585", "confidence": "high"}
+{"key": "MED:37553345", "status": "controlled", "quote": "The raw sequence data are available under restricted access for research purposes only", "confidence": "high"}
+{"key": "MED:37628806", "status": "on_request", "quote": "Spatial transcriptomic data is available upon reasonable request.", "confidence": "high"}
+{"key": "MED:37640792", "status": "raw", "quote": "The raw data of Spatial RNA-Sequencing are available on Sequence Read Archive", "confidence": "high"}
+{"key": "MED:37680642", "status": "not_deposited", "quote": "The original contributions presented in the study are included in the article/ Supplementary Material", "confidence": "medium"}
+{"key": "MED:37701814", "status": "public_reuse", "quote": "Single-cell RNA-seq data have been deposited at GEO and are publicly available as of the date of publication.", "confidence": "medium"}
+{"key": "MED:37704757", "status": "raw", "quote": "PhenoCycler images and processed Visium gene expression matrices are publicly available", "confidence": "high"}
+{"key": "MED:37719196", "status": "not_deposited", "quote": "", "confidence": "low"}
+{"key": "MED:37724757", "status": "raw", "quote": "All sequence data have been submitted to the Sequence Read Archive (SRA) as BioProject PRJNA970983.", "confidence": "high"}
+{"key": "MED:37745004", "status": "public_reuse", "quote": "The MALT dataset is available from 10X Genomics at", "confidence": "medium"}
+{"key": "MED:37752124", "status": "unclear", "quote": "The RNA sequencing data used in this study are available in the NCBI Sequence Read Archive (SRA) database", "confidence": "medium"}
+{"key": "MED:37756581", "status": "on_request", "quote": "Each request for access to the immunofluorescence dataset (including the images) will be granted after a request is sent to the corresponding author", "confidence": "high"}
+{"key": "MED:37768208", "status": "on_request", "quote": "Raw data and scripts are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:37770450", "status": "unclear", "quote": "The spatial transcriptomics data generated in this study have been deposited in the CBS repository system", "confidence": "medium"}
+{"key": "MED:37776856", "status": "raw", "quote": "For the mouse datasets, raw data have been deposited at gene expression omnibus (GEO)", "confidence": "high"}
+{"key": "MED:37838705", "status": "raw", "quote": "The raw sample sequence fastq files generated in this study have been deposited in the NCBI SRA database under accession code PRJNA870734", "confidence": "high"}
+{"key": "MED:37852179", "status": "not_deposited", "quote": "Bulk transcriptome, metabolome, proteome and single-cell RNA sequencing data have been deposited in National Omics Data Encyclopedia", "confidence": "medium"}
+{"key": "MED:37868034", "status": "controlled", "quote": "As such, the IRB has requested that we do not publicly share individual-level sequencing data from each patient.", "confidence": "medium"}
+{"key": "MED:37872294", "status": "not_deposited", "quote": "The data that support the findings of this study are available in the supplementary material of this article.", "confidence": "medium"}
+{"key": "MED:37932266", "status": "controlled", "quote": "Raw sequence data (FASTQ files) access is available upon successful application", "confidence": "high"}
+{"key": "MED:37933384", "status": "unclear", "quote": "are available at Gene Expression Omnibus database (accession number GSE161524", "confidence": "medium"}
+{"key": "MED:37938556", "status": "raw", "quote": "The raw sequencing data of spatial Transcriptomics generated in this study have been deposited in the NCBI Sequence Read Archive", "confidence": "high"}
+{"key": "MED:37946043", "status": "raw", "quote": "All sequencing data generated for this study is available at Array Express with following accession numbers", "confidence": "high"}
+{"key": "MED:37955337", "status": "controlled", "quote": "Raw sequencing data and processed data are available through the Genome Sequence Archive", "confidence": "medium"}
+{"key": "MED:37985875", "status": "raw", "quote": "Sequencing data have been deposited at NCBI-SRA under the BioProject PRJNA784452", "confidence": "high"}
+{"key": "MED:37996891", "status": "unclear", "quote": "Spatial transcriptomics data is avaliable on GEO database.", "confidence": "medium"}
+{"key": "MED:38016975", "status": "raw", "quote": "Raw sequencing data generated by Stereo-seq and nucleic acid dye staining images have been deposited to Spatial Transcript Omics DataBase (STOmics DB)", "confidence": "high"}
+{"key": "MED:38037084", "status": "controlled", "quote": "The raw data of samples collected in our lab is available on dbGaP with accession number phs003282.v1.p1", "confidence": "medium"}
+{"key": "MED:38057666", "status": "raw", "quote": "All of our newly generated raw data are publicly available on ArrayExpress", "confidence": "high"}
+{"key": "MED:38065972", "status": "controlled", "quote": "The raw sequencing data is available for non-commercial purposes under controlled access because of data privacy laws", "confidence": "high"}

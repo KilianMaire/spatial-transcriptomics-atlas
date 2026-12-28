@@ -1,0 +1,40 @@
+{"key": "MED:38718896", "status": "raw", "quote": "The scRNA-seq and ST fastq files and count data are available on ArrayExpress (accession number E-MTAB-13615 and 13991).", "confidence": "high"}
+{"key": "MED:38762498", "status": "raw", "quote": "Raw data of spatial transcriptome have been deposited in the National Center for Biotechnology Information’s Sequence Read Archive with accession numbers PRJNA1091401.", "confidence": "high"}
+{"key": "MED:38769159", "status": "on_request", "quote": "The datasets used in this study are available from the corresponding author upon request.", "confidence": "high"}
+{"key": "MED:38777826", "status": "unclear", "quote": "NanoString GeoMX data is deposited in Figshare (10.6084/m9.figshare.24962505z)", "confidence": "medium"}
+{"key": "MED:38782901", "status": "raw", "quote": "The scRNA-seq and Visium datasets generated in this study are publicly available at BioStudies", "confidence": "medium"}
+{"key": "MED:38838052", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:38840205", "status": "not_deposited", "quote": "No datasets were generated or analysed during the current study.", "confidence": "high"}
+{"key": "MED:38862479", "status": "raw", "quote": "This includes raw data (fastq files and brightfield images) from the ST and multiomics datasets", "confidence": "high"}
+{"key": "MED:38896789", "status": "raw", "quote": "The raw data of spatial transcriptomics generated in this study were deposited in the Sequence Read Archive under accession number PRJNA1014231", "confidence": "high"}
+{"key": "MED:38923860", "status": "not_deposited", "quote": "These data were derived from the following resources available in the public domain", "confidence": "medium"}
+{"key": "MED:38933545", "status": "processed", "quote": "The processed stereo-seq and single-cell RNA-seq data can be accessed via CNGB Nucleotide Sequence Archive", "confidence": "high"}
+{"key": "MED:38961424", "status": "not_deposited", "quote": "No datasets were generated or analysed during the current study.", "confidence": "high"}
+{"key": "MED:38996022", "status": "raw", "quote": "raw spatial profiling data, metadata, and GitHub codes have been deposited into Dryad", "confidence": "high"}
+{"key": "MED:39024561", "status": "not_deposited", "quote": "DSP data for WCM154-DEST and fNICD2-#1 tumors are provided in Supplemental Table 1", "confidence": "medium"}
+{"key": "MED:39027914", "status": "unclear", "quote": "Single-cell RNA-sequence data analysis Single-cell RNA-seq raw data were downloaded from ArrayExpresse with accession number E-MTAB-9227.", "confidence": "low"}
+{"key": "MED:39042692", "status": "processed", "quote": "Data and code generated in this study are shared in Datasets", "confidence": "medium"}
+{"key": "MED:39080318", "status": "raw", "quote": "The raw and processed data of Stereo-seq have been deposited to CNGB Nucleotide Sequence Archive", "confidence": "high"}
+{"key": "MED:39095464", "status": "unclear", "quote": "The spatial transcriptomics data analyzed in this article are publicly available in the K-BDS database", "confidence": "medium"}
+{"key": "MED:39102080", "status": "unclear", "quote": "The data that support the findings of this study are openly available in Synapse.org at 10.7303/syn61908908", "confidence": "medium"}
+{"key": "MED:39113226", "status": "on_request", "quote": "The data that support the findings of this study are available on request from the corresponding author.", "confidence": "high"}
+{"key": "MED:39117688", "status": "controlled", "quote": "The data are available under controlled access.", "confidence": "high"}
+{"key": "MED:39138492", "status": "on_request", "quote": "it will be shared upon reasonable request made to the corresponding author", "confidence": "high"}
+{"key": "MED:39138551", "status": "controlled", "quote": "Spatial transcriptomics data are available at National Genomics Data Center (raw data: https://ngdc.cncb.ac.cn/gsa-human/browse/HRA000437 [ 87 ]", "confidence": "high"}
+{"key": "MED:39173531", "status": "controlled", "quote": "The Visium datasets used in this study are available under accession number in the JGAS000616", "confidence": "medium"}
+{"key": "MED:39207055", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:39256888", "status": "controlled", "quote": "The raw sequencing data are available for non-commercial purposes under controlled access", "confidence": "high"}
+{"key": "MED:39267775", "status": "unclear", "quote": "The transcriptome data used in this study were deposited in the NCBI for Biotechnology Information SRA database", "confidence": "low"}
+{"key": "MED:39270324", "status": "raw", "quote": "All generated Visium RNA-seq data are available and have been deposited in the functional genomics data collection (Array Express) under accession number E-MTAB-14409", "confidence": "medium"}
+{"key": "MED:39289380", "status": "controlled", "quote": "have been deposited in the dbGaP database under the accession code phs003437.v1.p1", "confidence": "high"}
+{"key": "MED:39301750", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author on reasonable request.", "confidence": "high"}
+{"key": "MED:39312471", "status": "raw", "quote": "are openly available in the Genome Sequence Archive (GSA)", "confidence": "medium"}
+{"key": "MED:39322663", "status": "raw", "quote": "10X Visium FASTQ raw data, SpaceRanger count matrices", "confidence": "high"}
+{"key": "MED:39349581", "status": "not_deposited", "quote": "All sequence data collected and analyzed for the manuscript will be deposited into a GEO repository to be released publicly upon acceptance and publication of the article.", "confidence": "medium"}
+{"key": "MED:39385235", "status": "on_request", "quote": "The spatial transcriptomics data in our study is available upon request.", "confidence": "high"}
+{"key": "MED:39390467", "status": "raw", "quote": "FASTQ files have been deposited under BioProject ID PRJNA1137934 in the SRA repository", "confidence": "high"}
+{"key": "MED:39400982", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:39401181", "status": "public_reuse", "quote": "The datasets were retrieved from GEO databases", "confidence": "high"}
+{"key": "MED:39402379", "status": "processed", "quote": "Cell-by-gene matrices containing spatial coordinates from MERFISH data are also available through the Open Data Registry in an AWS bucket (sea-ad-spatial-transcriptomics)", "confidence": "high"}
+{"key": "MED:39402682", "status": "on_request", "quote": "The datasets used and/or analyzed during the current study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:39403690", "status": "raw", "quote": "The data and scripts supporting the findings of this study have been deposited into CNSA (CNGB Sequence Archive) of CNGBdb", "confidence": "medium"}

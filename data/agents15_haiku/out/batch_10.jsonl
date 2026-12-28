@@ -1,0 +1,40 @@
+{"key": "MED:41539643", "status": "on_request", "quote": "These data can be accessed upon reasonable request to the corresponding author", "confidence": "high"}
+{"key": "MED:41539687", "status": "controlled", "quote": "Data release will be reviewed and approved by the Data Access Committee (DAC)", "confidence": "high"}
+{"key": "MED:41541503", "status": "raw", "quote": "Raw spatial transcriptomics data and tissue images have been uploaded to the open-access UQeSpace repository", "confidence": "high"}
+{"key": "MED:41562146", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request", "confidence": "high"}
+{"key": "MED:41576945", "status": "raw", "quote": "Raw sequencing data is publicly available on the SenNet consortium portal", "confidence": "medium"}
+{"key": "MED:41576947", "status": "raw", "quote": "Raw sequencing files have been deposited in dbGAP under accession code dbGAP: phs004408.v1.p1 and in SRA as SRA: PRJNA1390708", "confidence": "medium"}
+{"key": "MED:41578368", "status": "raw", "quote": "The raw scRNA-seq and spatial transcriptomics data for all samples generated in this study were deposited in the Korea Sequence Read Archive (KRA", "confidence": "medium"}
+{"key": "MED:41587979", "status": "controlled", "quote": "raw sequencing data are available under controlled access", "confidence": "high"}
+{"key": "MED:41593733", "status": "not_deposited", "quote": "All the raw single-cell RNA sequencing data generated in this study have been deposited in NGDC", "confidence": "medium"}
+{"key": "MED:41602862", "status": "processed", "quote": "Salus-STS gene expression matrix reported in this paper have been deposited in the OMIX", "confidence": "high"}
+{"key": "MED:41606336", "status": "raw", "quote": "DSP data are available at Dryad", "confidence": "low"}
+{"key": "MED:41617396", "status": "raw", "quote": "Raw spatial transcriptomics data and associated code hashave been uploaded to Dryad", "confidence": "high"}
+{"key": "MED:41620983", "status": "not_deposited", "quote": "The confirmation scRNA-seq dataset from Werba, Weissinger et al. [ 31 ] was downloaded from GEO with the accession number GSE205013", "confidence": "low"}
+{"key": "MED:41644517", "status": "controlled", "quote": "The raw sequence data reported in this paper have been deposited in the Genome Sequence Archive", "confidence": "medium"}
+{"key": "MED:41661642", "status": "raw", "quote": "The ST data generated in this study have been deposited in the National Center for Biotechnology Information Sequence Read Archive database with accession code PRJNA1299074", "confidence": "high"}
+{"key": "MED:41685669", "status": "on_request", "quote": "It might be accessed for the sole purpose of replicating the procedures and results presented in the article", "confidence": "medium"}
+{"key": "MED:41690906", "status": "controlled", "quote": "under accession number HRA013557", "confidence": "medium"}
+{"key": "MED:41691490", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request", "confidence": "high"}
+{"key": "MED:41699693", "status": "processed", "quote": "The spatial Visium count matrices and processed data generated for this study are uploaded to the Synapse portal", "confidence": "medium"}
+{"key": "MED:41706861", "status": "not_deposited", "quote": "snRNA-seq data have been deposited into the NCBI GEO repository", "confidence": "medium"}
+{"key": "MED:41715200", "status": "raw", "quote": "have been deposited to CNGBdb under accession number CNP0007948 and CNP0007982", "confidence": "high"}
+{"key": "MED:41722565", "status": "unclear", "quote": "All data included in this manuscript is available online via Mendeley Data", "confidence": "low"}
+{"key": "MED:41730863", "status": "raw", "quote": "Stereo spatial raw sequeneing data have been deposited in Genome Sequence Archive (GSA) under bioproject PRJCA053684", "confidence": "high"}
+{"key": "MED:41736145", "status": "on_request", "quote": "The data are available from the corresponding author upon reasonable request", "confidence": "high"}
+{"key": "MED:41761234", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request", "confidence": "high"}
+{"key": "MED:41761437", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request", "confidence": "high"}
+{"key": "MED:41764551", "status": "controlled", "quote": "under accession number HRA016876", "confidence": "medium"}
+{"key": "MED:41766668", "status": "on_request", "quote": "All data in this paper are available from the corresponding authors upon reasonable request", "confidence": "low"}
+{"key": "MED:41768547", "status": "raw", "quote": "All raw data have been deposited in the CNGB Nucleotide Sequence Archive", "confidence": "high"}
+{"key": "MED:41770024", "status": "raw", "quote": "Raw sequencing data supporting the findings of this study have been deposited in the CNGB Nucleotide Sequence Archive (CNSA) under accession number CNP0008257", "confidence": "high"}
+{"key": "MED:41772583", "status": "not_deposited", "quote": "Data is provided within the manuscript or supplementary information files", "confidence": "medium"}
+{"key": "MED:41790896", "status": "controlled", "quote": "under accession number HRA008879", "confidence": "medium"}
+{"key": "MED:41800255", "status": "unclear", "quote": "rosacea-related targets were retrieved from the GEO dataset GSE65914", "confidence": "low"}
+{"key": "MED:41821707", "status": "raw", "quote": "The hamster lung scRNA-seq data and Stereo-seq data analyzed in this study were deposited in CNGB Sequence Archive (CNSA)", "confidence": "high"}
+{"key": "MED:41826404", "status": "raw", "quote": "Original data underlying this manuscript can be accessed from the Stowers Original Data Repository", "confidence": "medium"}
+{"key": "MED:41826651", "status": "raw", "quote": "Clinical and raw Nanostring expression data are available as part of the supplementary material of this report", "confidence": "medium"}
+{"key": "MED:41832370", "status": "raw", "quote": "The Stereo-seq data can be accessed from the CNGB Spatial Transcript Omics DataBase", "confidence": "high"}
+{"key": "MED:41833003", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request", "confidence": "high"}
+{"key": "MED:41835227", "status": "raw", "quote": "The raw spatial-omics data for this study are available via Hugging Face", "confidence": "high"}
+{"key": "MED:41840076", "status": "raw", "quote": "The datasets generated and/or analyzed during the current study are available in the ArrayExpress repository", "confidence": "low"}

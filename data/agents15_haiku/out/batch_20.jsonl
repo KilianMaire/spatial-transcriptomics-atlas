@@ -1,0 +1,13 @@
+{"key": "MED:42806091", "status": "raw", "quote": "Xenium in situ data and images have been deposited in the BioImage Archive under accession code S-BIAD1600", "confidence": "high"}
+{"key": "MED:42844467", "status": "raw", "quote": "The raw sequencing data generated in this study have been deposited into the European Nucleotide Archive", "confidence": "high"}
+{"key": "MED:42924602", "status": "controlled", "quote": "Access to these data is restricted to non-commercial research only and requires data sharing agreement with the Francis Crick Institute.", "confidence": "medium"}
+{"key": "MED:42962014", "status": "raw", "quote": "all data generated in this study, including image files and raw and processed sequencing data, are available in Zenodo", "confidence": "high"}
+{"key": "MED:42969228", "status": "raw", "quote": "The spatial transcriptomic dataset has been deposited in the BioImage Archive under accession number S-BIAD4011", "confidence": "medium"}
+{"key": "MED:42988828", "status": "controlled", "quote": "Access requests are submitted through EGA and reviewed by the Data Access Committee (EGAC50000001139)", "confidence": "high"}
+{"key": "MED:42995605", "status": "not_deposited", "quote": "Upon acceptance for publication, scRNAseq results and Xenium spatial data are publicly available on the Gene Expression Omnibus (GEO) database", "confidence": "medium"}
+{"key": "PMC:PMC13646825", "status": "not_deposited", "quote": "The code developed in this work is available in FigShare", "confidence": "high"}
+{"key": "PMC:PMC13655396", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request", "confidence": "high"}
+{"key": "MED:36115838", "status": "controlled", "quote": "Spatial transcriptome sequencing data from prostate cancer needle biopsies that support the findings of this study have been deposited at the European Genome-Phenome Archive", "confidence": "high"}
+{"key": "MED:38570678", "status": "raw", "quote": "Sequencing data for scRNA-seq, scTCR-seq and Visium data are available at the European Nucleotide Archive under accession PRJEB57700", "confidence": "high"}
+{"key": "MED:42067897", "status": "processed", "quote": "Spatial transcriptomics count data are available at", "confidence": "high"}
+{"key": "MED:42157525", "status": "on_request", "quote": "Raw sequencing and spatial transcriptomics files will be shared in accordance with institutional and participant-consent requirements", "confidence": "medium"}

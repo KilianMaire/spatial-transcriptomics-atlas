@@ -1,0 +1,40 @@
+{"key": "MED:42341215", "status": "raw", "evidence": "OMIX013647 is open access with spatial staining images and processed data; GSA CRA034798 (released 2026-04) holds the reads.", "confidence": "high"}
+{"key": "MED:40599321", "status": "controlled", "evidence": "The only spatial deposit, Zenodo 14963458, has restricted access (no public files); GSE246613 is reused scRNA-seq.", "confidence": "medium"}
+{"key": "MED:39824817", "status": "raw", "evidence": "ENA PRJNA1045558 lists public Visium sequencing runs from the authors; Xenium data is also stated on ScienceDB (not checked).", "confidence": "high"}
+{"key": "MED:41311280", "status": "controlled", "evidence": "Spatial raw data stated in GSA-Human (HRA010103/HRA010084), a human archive; record pages are behind a browser check and were not inspected.", "confidence": "low"}
+{"key": "MED:43128253", "status": "unclear", "evidence": "PRJNA1554316, stated to hold the ST raw reads, returns nothing in ENA or NCBI.", "confidence": "medium"}
+{"key": "MED:41916294", "status": "controlled", "evidence": "Zenodo 15104582 (raw CosMx data) has restricted access with no public files.", "confidence": "medium"}
+{"key": "MED:42821380", "status": "public_reuse", "evidence": "Protocol article whose data availability states no new datasets were generated.", "confidence": "medium"}
+{"key": "MED:40693455", "status": "raw", "evidence": "Stereo-seq raw data stated in CNGB CNP0006170/CNP0006183 and processed files on a Figshare share link; repository contents not verified.", "confidence": "low"}
+{"key": "MED:33558695", "status": "raw", "evidence": "Raw Visium data stated public on the Globus endpoint jhpce#HumanPilot10x, processed data in spatialLIBD (endpoint not listed here).", "confidence": "high"}
+{"key": "MED:42030947", "status": "on_request", "evidence": "Authors ran a MERFISH feasibility test and state data are shared by the lead contact on request.", "confidence": "medium"}
+{"key": "MED:40482645", "status": "controlled", "evidence": "CosMx data are in Zenodo 14039854 with restricted access; PRJNA1256162 contains only WGS, WXS and RNA-seq.", "confidence": "high"}
+{"key": "MED:40355415", "status": "raw", "evidence": "Visium and GeoMx raw and processed data deposited in ArrayExpress E-MTAB-14560 and E-MTAB-14566, both public.", "confidence": "high"}
+{"key": "MED:35977489", "status": "not_deposited", "evidence": "Authors generated GeoMx data but the availability statement names no repository for it; GSE169500 is an earlier LCM study cited as existing data.", "confidence": "medium"}
+{"key": "MED:38085642", "status": "processed", "evidence": "Dryad k0p2ngfcc holds only processed CODEX tables; no deposit is named for the Visium data.", "confidence": "medium"}
+{"key": "MED:37704757", "status": "raw", "evidence": "PhenoCycler images and Visium matrices are stated public on UQ eSpace 10.48610/698bb9e, FASTQ on request; the eSpace page returned 403 so files were not listed.", "confidence": "medium"}
+{"key": "MED:41355948", "status": "unclear", "evidence": "Visium HD FASTQ stated in PRJCA039752, which NGDC reports as not released.", "confidence": "medium"}
+{"key": "MED:42032302", "status": "raw", "evidence": "ARK Portal dataset syn71964948 lists seqFISH transcript list files, with no access requirement on the dataset entity.", "confidence": "medium"}
+{"key": "MED:43069162", "status": "raw", "evidence": "DDBJ GEA E-GEAD-1253 has public raw.zip (22 GB) and processed.zip for the spatial data with images.", "confidence": "high"}
+{"key": "MED:41449269", "status": "controlled", "evidence": "Raw Stereo-seq data stated in GSA-Human HRA014847, a human archive; record content not verified.", "confidence": "low"}
+{"key": "MED:39820760", "status": "raw", "evidence": "GSA CRA011548, released 2025-01, is the authors' spatial, single-nucleus and bulk raw sequence record.", "confidence": "medium"}
+{"key": "MED:37545501", "status": "raw", "evidence": "DDBJ DRA016585 has four public Visium sequencing runs.", "confidence": "high"}
+{"key": "MED:41654703", "status": "raw", "evidence": "Stereo-seq datasets stated in CNGB CNP0004228; file listing could not be verified.", "confidence": "low"}
+{"key": "MED:38948071", "status": "unclear", "evidence": "Authors did Visium on three patients; PRJCA025833 is reported by NGDC as not released.", "confidence": "medium"}
+{"key": "MED:31110282", "status": "on_request", "evidence": "Data availability: all raw and processed data will be made available upon request.", "confidence": "high"}
+{"key": "MED:40205583", "status": "raw", "evidence": "PRJNA1139087 has four public ST sequencing runs.", "confidence": "high"}
+{"key": "MED:41539643", "status": "on_request", "evidence": "Spatial and snRNA sequencing data not public (GDPR); available on reasonable request.", "confidence": "high"}
+{"key": "MED:40849632", "status": "raw", "evidence": "PRJNA1159478 has public spatial host-microbiome sequencing runs.", "confidence": "high"}
+{"key": "MED:39401181", "status": "not_deposited", "evidence": "Authors generated Visium slides from iCCA samples but the article names no deposit (only reused GEO scRNA sets).", "confidence": "medium"}
+{"key": "MED:41455968", "status": "controlled", "evidence": "Spatial raw sequences stated access-controlled under CNCB PRJCA042363.", "confidence": "medium"}
+{"key": "MED:41608573", "status": "not_deposited", "evidence": "Authors performed Visium, Visium HD and Stereo-seq, but the data statement cites only public sources and code.", "confidence": "medium"}
+{"key": "MED:37121972", "status": "on_request", "evidence": "Spatial transcriptomic data will be shared on request to the corresponding author.", "confidence": "high"}
+{"key": "MED:37938556", "status": "raw", "evidence": "PRJNA1031340 has four public maize ST sequencing runs.", "confidence": "high"}
+{"key": "MED:41951596", "status": "not_deposited", "evidence": "PRJNA1310781, said to include ST data, lists only 12 bulk RNA-seq runs of A549 cells and no spatial run.", "confidence": "medium"}
+{"key": "MED:37776856", "status": "raw", "evidence": "LCM-ATAC-seq raw data: mouse in GEO (GSE237825) public, human in EGA under controlled access.", "confidence": "medium"}
+{"key": "MED:40856889", "status": "unclear", "evidence": "OMIX001649 lists a spatial_sequencing zip but states it cannot be downloaded pending human genetic resource registration.", "confidence": "medium"}
+{"key": "MED:29131163", "status": "on_request", "evidence": "RNA SPOTs raw data and scripts available on reasonable request; GSE98674 is reused RNA-seq.", "confidence": "medium"}
+{"key": "MED:39113700", "status": "unclear", "evidence": "CRA016497 and CRA016522 are embargoed until 2028-04-24 according to NGDC.", "confidence": "medium"}
+{"key": "MED:39893214", "status": "unclear", "evidence": "PRJNA1163042, stated as the deposit, returns nothing in ENA or NCBI (only a reviewer link is given).", "confidence": "medium"}
+{"key": "MED:40641741", "status": "raw", "evidence": "Raw data stated in CNGB CNP0004187 and CNP0006628; contents could not be verified.", "confidence": "low"}
+{"key": "MED:42034638", "status": "raw", "evidence": "FaceBase 10.25550/8Q-3KAR lists seqFISH transcript lists, cell coordinates and image archives.", "confidence": "high"}

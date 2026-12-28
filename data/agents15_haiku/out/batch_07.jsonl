@@ -1,0 +1,40 @@
+{"key": "MED:40269556", "status": "raw", "quote": "The NHCC raw data that support the findings of this study have been deposited into the CNGB Sequence Archive (CNSA)", "confidence": "high"}
+{"key": "MED:40275395", "status": "unclear", "quote": "The PDAC dataset is on Figshare in two versions.", "confidence": "medium"}
+{"key": "MED:40280928", "status": "controlled", "quote": "Spatial RNA-seq data generated in this study have been deposited in the Genome Sequence Archive for Human (GSA-Human) database under accession code HRA005361", "confidence": "high"}
+{"key": "MED:40281242", "status": "not_deposited", "quote": "The single-cell RNA sequencing data generated in this study have been submitted to the European Genome-Phenome Archive (EGA)", "confidence": "medium"}
+{"key": "MED:40281306", "status": "raw", "quote": "The datasets produced in this study are available in ArrayExpress", "confidence": "medium"}
+{"key": "MED:40289111", "status": "raw", "quote": "Raw sequencing data and STAR output files (barcode, feature, and matrix files) for the spatial transcriptomics datasets used in this study are available in NCBI’s Sequence Read Archive (SRA) Bioproject (PRJNA1076476)", "confidence": "high"}
+{"key": "MED:40301302", "status": "processed", "quote": "The data supporting this study are available within the paper and its Supplementary Data file and via ArrayExpress collection in BioStudies Accession number: E-MTAB-14965", "confidence": "medium"}
+{"key": "MED:40307383", "status": "on_request", "quote": "Raw and processed Visium, MERSCOPE, gene panel sequencing data and histological scans are available to academic researchers upon request to the corresponding author", "confidence": "high"}
+{"key": "MED:40335494", "status": "controlled", "quote": "The raw scRNA-seq, scTCR/BCR-seq, and spatial transcriptomic data generated in this study have been deposited in the Genome Sequence Archive at the National Genomics Data Center (China) under the accession code GSA-Human (HRA007402)", "confidence": "medium"}
+{"key": "MED:40355462", "status": "raw", "quote": "The raw and processed sequencing-FISH data for embryonic heads at E12.5, E13.5, and E15.5 are available in the FaceBase database under the DOI 10.25550/62-Y0VT", "confidence": "high"}
+{"key": "MED:40360503", "status": "not_deposited", "quote": "We have organized all the raw sequencing data and are prepared to upload it to the GEO database.", "confidence": "high"}
+{"key": "MED:40389678", "status": "processed", "quote": "the spatial transcriptomics RNA object (seuraT_obj.RDATA) is available at 10.17863/CAM.116214", "confidence": "high"}
+{"key": "MED:40442104", "status": "controlled", "quote": "The raw scRNA-seq and spatial transcriptomics data generated in this study have been deposited at the National Genomics Data Center (NGDC) under the accession number HRA009040", "confidence": "high"}
+{"key": "MED:40450008", "status": "raw", "quote": "All relevant sequencing files used to produce the results in the present study are publicly available on SRA", "confidence": "medium"}
+{"key": "MED:40464919", "status": "raw", "quote": "Sequence Read Archive (SRA) as BioProject PRJNA1149653", "confidence": "medium"}
+{"key": "MED:40470730", "status": "controlled", "quote": "the DAC (Data Access Committee) authorization is mandated by policy constraints", "confidence": "medium"}
+{"key": "MED:40473693", "status": "processed", "quote": "The sequencing data (spot specific gene-count matrix) generated in this study are deposited, available and visualized in DREAMapp", "confidence": "high"}
+{"key": "MED:40482645", "status": "raw", "quote": "Raw and processed CosMx SMI data of human breast cancer patients", "confidence": "high"}
+{"key": "MED:40497637", "status": "on_request", "quote": "Data will be made available upon reasonable request.", "confidence": "high"}
+{"key": "MED:40515444", "status": "on_request", "quote": "The raw sequencing data generated in this study are available from the authors upon reasonable request.", "confidence": "high"}
+{"key": "MED:40528683", "status": "not_deposited", "quote": "The scRNAseq data are available in the GEO database", "confidence": "medium"}
+{"key": "MED:40531624", "status": "on_request", "quote": "Other experimental data will be freely available on request.", "confidence": "medium"}
+{"key": "MED:40532849", "status": "public_reuse", "quote": "RNA-seq data is publicly available on NCBI GEO datasets through the accession: GSE288362", "confidence": "medium"}
+{"key": "MED:40552975", "status": "processed", "quote": "The data generated in this study are publicly available in Gene Expression Omnibus (GEO) under accession number GSE299393", "confidence": "medium"}
+{"key": "MED:40588561", "status": "unclear", "quote": "spatial transcriptomic data from human tissues are available via Zenodo", "confidence": "medium"}
+{"key": "MED:40599321", "status": "processed", "quote": "Processed CosMx data This paper https://doi.org/10.5281/zenodo.14963458", "confidence": "high"}
+{"key": "MED:40615364", "status": "processed", "quote": "Analyzed data (cell-count matrix and metadata) can be accessed through the UCSC Cell Browser", "confidence": "medium"}
+{"key": "MED:40640880", "status": "on_request", "quote": "The datasets used and analysed during the current study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:40669448", "status": "raw", "quote": "PRJNA1218199: spatial transcriptomic profiling of ultraviolet-irradiated cSCC mice", "confidence": "high"}
+{"key": "MED:40683866", "status": "controlled", "quote": "The single-cell RNA-seq and Visium for the CRCLM sample are available at https://www.ncbi.nlm.nih.gov/gap/sstr/report/phs001818.v4.p1", "confidence": "high"}
+{"key": "MED:40695620", "status": "controlled", "quote": "spatial transcriptomics data (EGAS50000001034", "confidence": "high"}
+{"key": "MED:40695827", "status": "controlled", "quote": "The human snRNA-seq and spatial transcriptomic sequencing data are available under restricted access", "confidence": "high"}
+{"key": "MED:40721510", "status": "unclear", "quote": "We deposited data related to this manuscript to https://zenodo.org/records/10986436", "confidence": "medium"}
+{"key": "MED:40740135", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon request.", "confidence": "medium"}
+{"key": "MED:40748756", "status": "processed", "quote": "Dataset is provided as two separate RDS files split by flowcell, which include raw and corrected counts for the RNA data", "confidence": "high"}
+{"key": "MED:40750676", "status": "raw", "quote": "The data is publicly accessible at http://bigd.big.ac.cn/gsa-human", "confidence": "medium"}
+{"key": "MED:40776410", "status": "on_request", "quote": "The data generated in this study are available upon request from the corresponding author.", "confidence": "high"}
+{"key": "MED:40782349", "status": "unclear", "quote": "MERFISH data from this study can be accessed on Mendeley Data", "confidence": "medium"}
+{"key": "MED:40817122", "status": "controlled", "quote": "the human spatial transcriptomics data are deposited under the accession: HRA006129", "confidence": "medium"}
+{"key": "MED:40825871", "status": "processed", "quote": "The Hi-C and analyzed chromatin tracing data are deposited to the 4D Nucleome portal", "confidence": "high"}

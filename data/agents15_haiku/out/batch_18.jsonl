@@ -1,0 +1,39 @@
+{"key": "MED:42966824", "status": "on_request", "quote": "may be made available to qualified academic researchers upon reasonable request to the corresponding author", "confidence": "high"}
+{"key": "MED:43188293", "status": "not_deposited", "quote": "The complete dataset generated and analysed during the current study will be made publicly available", "confidence": "high"}
+{"key": "MED:43181265", "status": "not_deposited", "quote": "will be made available after publication via the University of Liverpool Data Catalogue", "confidence": "high"}
+{"key": "MED:43170299", "status": "controlled", "quote": "are available upon request, subject to approval by the Data Access Committee (DAC)", "confidence": "high"}
+{"key": "MED:43167388", "status": "raw", "quote": "Raw newly generated spatial transcriptomics is available from biostudies-bioimages", "confidence": "high"}
+{"key": "MED:43167287", "status": "not_deposited", "quote": "No datasets were generated or analysed during the current study.", "confidence": "medium"}
+{"key": "MED:43163138", "status": "on_request", "quote": "The multi-omics data generated in this study are available from the corresponding author upon reasonable academic request", "confidence": "high"}
+{"key": "MED:43176396", "status": "on_request", "quote": "The in-house patient-cohort RNA-seq and Visium HD data, mouse-tumor RNA-seq data, and CyTOF and IMC datasets analyzed in this study are available from the corresponding authors upon reasonable request", "confidence": "high"}
+{"key": "MED:43161235", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:43173819", "status": "not_deposited", "quote": "The original contributions presented in this study are included in the article/ Supplementary Material", "confidence": "medium"}
+{"key": "MED:43164983", "status": "raw", "quote": "have been deposited in the DNA Data Bank of Japan (DDBJ) under accession codes DRA026287 and DRA026288, respectively. These deposits include raw sequencing files", "confidence": "high"}
+{"key": "MED:43156891", "status": "on_request", "quote": "Requests for access may be directed to the corresponding authors and will be considered subject to institutional and ethical approval", "confidence": "high"}
+{"key": "MED:43169922", "status": "raw", "quote": "have been deposited in the China National GeneBank DataBase (GSA) under the accession number GSA: CRA023119", "confidence": "high"}
+{"key": "MED:43189228", "status": "on_request", "quote": "The raw data supporting the conclusions of this article will be made available by the authors, without undue reservation.", "confidence": "medium"}
+{"key": "MED:37858234", "status": "controlled", "quote": "are available on the European Genome-Phenome Archive (EGA) under controlled access due to reasons of sensitivity", "confidence": "high"}
+{"key": "MED:38434932", "status": "unclear", "quote": "The data that support the findings of this study have been deposited into the Spatial Transcript Omics DataBase (STOmics DB) of the China National GeneBank DataBase (CNGBdb), with accession number STT0000048", "confidence": "medium"}
+{"key": "MED:38566187", "status": "processed", "quote": "The datasets (seqFISH + , MERFISH, and Molecular Cartography datasets) supporting the conclusions of this article are available in the Figshare repository", "confidence": "medium"}
+{"key": "MED:38768139", "status": "on_request", "quote": "Researchers interested in accessing the spatial liver data may make a reasonable request directly to the authors", "confidence": "high"}
+{"key": "MED:38796691", "status": "raw", "quote": "The raw data for the spatial transcriptome from Stereo-seq and snRNA-seq from DNBelab C4 can be accessed via", "confidence": "high"}
+{"key": "MED:38820149", "status": "unclear", "quote": "All data needed to evaluate the conclusions in the paper are present in the paper and/or the Supplementary Materials.", "confidence": "low"}
+{"key": "MED:39242579", "status": "public_reuse", "quote": "We obtained MERFISH data 45 on a human osteosarcoma cell line (U2-OS) from http://zhuang.harvard.edu/MERFISHData/data_for_release.zip", "confidence": "medium"}
+{"key": "MED:39478210", "status": "controlled", "quote": "are part of HTAN dbGaP study accession phs002371.v3.p1", "confidence": "high"}
+{"key": "MED:39824817", "status": "raw", "quote": "The scRNA-seq, Visium TM spatial transcriptomics, and LM-RNA-seq data generated in this study are deposited in the NCBI Sequence Read Archive (SRA) with the BioProject ID: PRJNA1045558", "confidence": "high"}
+{"key": "MED:40100323", "status": "on_request", "quote": "Data related to the paper are available from the corresponding author on reasonable request.", "confidence": "high"}
+{"key": "MED:40181989", "status": "raw", "quote": "NCBI database Bioproject 1169017 (SRA)", "confidence": "medium"}
+{"key": "MED:40258827", "status": "on_request", "quote": "All other data is available upon request.", "confidence": "medium"}
+{"key": "MED:40295488", "status": "controlled", "quote": "This data is available under restricted access according to the Method of Scientific Data Management", "confidence": "high"}
+{"key": "MED:40355415", "status": "raw", "quote": "The Visium, Chromium and GeoMx raw and processed data generated in this study have been deposited in the ArrayExpress database under accession codes E-MTAB-14560 and E-MTAB-14566", "confidence": "high"}
+{"key": "MED:40506482", "status": "controlled", "quote": "are deposited in the Japanese Genotype-phenotype Archive (JGA) with accession number JGAS000736", "confidence": "high"}
+{"key": "MED:40552981", "status": "raw", "quote": "CellBinDB has been deposited into CNGB Sequence Archive (CNSA) of China National GeneBank DataBase (CNGBdb) with accession number CNP0006370", "confidence": "medium"}
+{"key": "MED:40841487", "status": "raw", "quote": "Data for the matched spatial transcriptomics and metabolomics data from sequential sections of the same LGG tumor are available on BioImage Archive at 10.6019/S-BIAD1426", "confidence": "medium"}
+{"key": "MED:40887478", "status": "raw", "quote": "The datasets generated and/or analysed during the current study are available in the Dryad repository", "confidence": "medium"}
+{"key": "MED:40927131", "status": "controlled", "quote": "The spatial transcriptome data were deposited in the DNA Data Bank of Japan database with the accession numbers JGAS000771 for the study", "confidence": "medium"}
+{"key": "MED:40993240", "status": "raw", "quote": "Xenium data are available from https://www.ebi.ac.uk/biostudies/bioimages/studies/S-BIAD2214", "confidence": "medium"}
+{"key": "MED:41057994", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:41088355", "status": "controlled", "quote": "Data are in controlled access data storage in a Zenodo repository", "confidence": "high"}
+{"key": "MED:41293966", "status": "not_deposited", "quote": "All other relevant data and details of resources can be found within the article and its supplementary information", "confidence": "high"}
+{"key": "MED:41310346", "status": "not_deposited", "quote": "The data were used with permission for the current study and are not publicly available", "confidence": "medium"}
+{"key": "MED:41326411", "status": "unclear", "quote": "The spatial transcriptomics datasets generated in this study were deposited in the Korean BioData Station", "confidence": "medium"}

@@ -1,0 +1,40 @@
+{"key": "MED:42597485", "status": "on_request", "quote": "Spatial RNA-seq raw data are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:42608546", "status": "raw", "quote": "The short-read 10x Genomics spatial transcriptomics dataset can be retrieved from the SRA and Gene Expression Omnibus repositories using the accession numbers SRR17981909 (VR03) and SRR17968079 (VR01).", "confidence": "high"}
+{"key": "MED:42634597", "status": "on_request", "quote": "The datasets generated and analysed in this study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:42642766", "status": "not_deposited", "quote": "All data generated during this study are included in this published article", "confidence": "high"}
+{"key": "MED:42649169", "status": "raw", "quote": "The canine, mouse, and human spatial transcriptomics datasets have been deposited in the SRA Database", "confidence": "high"}
+{"key": "MED:42652093", "status": "on_request", "quote": "The data supporting the conclusions of this article are available from the corresponding author on request.", "confidence": "high"}
+{"key": "MED:42662550", "status": "on_request", "quote": "All data supporting the findings of this study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:42665842", "status": "on_request", "quote": "All in-house spatial data are available upon request from the corresponding author.", "confidence": "high"}
+{"key": "MED:42689913", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:42706229", "status": "controlled", "quote": "The raw sequence data reported in this paper have been deposited in the Genome Sequence Archive", "confidence": "medium"}
+{"key": "MED:42706281", "status": "controlled", "quote": "The scRNA-seq and ST datasets generated in this study have been deposited in the GSA-human repository under accession code HRA011974", "confidence": "medium"}
+{"key": "MED:42706375", "status": "unclear", "quote": "Normalized data are accessible on NCBI database with the assigned GEO accession number GSE245470", "confidence": "medium"}
+{"key": "MED:42714250", "status": "public_reuse", "quote": "The mouse liver RNA-seq data are accessible from GEO", "confidence": "medium"}
+{"key": "MED:42745838", "status": "unclear", "quote": "The names of the repository/repositories and accession number(s) can be found in the article/ Supplementary Material", "confidence": "low"}
+{"key": "MED:42754661", "status": "raw", "quote": "All high-throughput sequencing data generated in this study have been deposited in the DDBJ Sequence Read Archive (DRA)", "confidence": "medium"}
+{"key": "MED:42756448", "status": "on_request", "quote": "The data generated in this study will be made available upon request from the corresponding author.", "confidence": "high"}
+{"key": "MED:42773474", "status": "controlled", "quote": "Access to the data is available upon reasonable request and subject to approval by the data access committee", "confidence": "high"}
+{"key": "MED:42778605", "status": "raw", "quote": "Raw data are available at Zenodo", "confidence": "high"}
+{"key": "MED:42786296", "status": "processed", "quote": "Count matrix data have been submitted to Dryad", "confidence": "medium"}
+{"key": "MED:42786513", "status": "processed", "quote": "The processed GeoMx DSP CTA and protein outputs supporting the findingsof this study have been deposited in Zenodo", "confidence": "high"}
+{"key": "MED:42807944", "status": "controlled", "quote": "The used data (accession number BioProject ID: PRJCA035412) in the work are deposited in the Genome Sequence Archive in National Genomics Data Center", "confidence": "low"}
+{"key": "MED:42827106", "status": "raw", "quote": "The scRNA-seq and spRNA-seq data generated in this study have been deposited in the NCBI SRA database", "confidence": "high"}
+{"key": "MED:42896093", "status": "on_request", "quote": "The mouse UVR-exposed skin dataset was provided by the Children’s Hospital of Zhejiang University School of Medicine and available upon reasonable request.", "confidence": "high"}
+{"key": "MED:42897126", "status": "controlled", "quote": "(GSA-Human: HRA011931 and HRA008021)", "confidence": "medium"}
+{"key": "MED:42901719", "status": "controlled", "quote": "they are available under controlled access", "confidence": "high"}
+{"key": "MED:42902015", "status": "controlled", "quote": "The raw spatial transcriptomic sequencing data generated in this study have been deposited in the Genome Sequence Archive, National Genomics Data Center, China National Center for Bioinformation (GSA-Human) under accession code HRA012531", "confidence": "medium"}
+{"key": "MED:42928249", "status": "unclear", "quote": "The raw sequence data and processed data reported in this paper have been deposited in the Korea BioData Station (K-BDS) under accession number KAP240761", "confidence": "medium"}
+{"key": "MED:42934671", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:42934719", "status": "on_request", "quote": "All data generated in this study are available from the corresponding author upon reasonable request.", "confidence": "medium"}
+{"key": "MED:42946752", "status": "processed", "quote": "All processed Spatial Genomics seqFISH datasets were deposited to DOI 10.5281/zenodo.22719139", "confidence": "high"}
+{"key": "MED:42951311", "status": "on_request", "quote": "Data are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:42972597", "status": "not_deposited", "quote": "Transcriptomic data will be deposited in publicly available database upon acceptance.", "confidence": "high"}
+{"key": "MED:42983473", "status": "controlled", "quote": "access is controlled and managed by the Data Access Committee", "confidence": "high"}
+{"key": "MED:42997115", "status": "on_request", "quote": "Data will be made available on request.", "confidence": "high"}
+{"key": "MED:43009462", "status": "unclear", "quote": "The spatial transcriptomic Digital Spatial Profiling data generated in this study have been deposited in Figshare and are publicly available", "confidence": "medium"}
+{"key": "MED:43009505", "status": "controlled", "quote": "These data are under controlled access to safeguard participant privacy", "confidence": "high"}
+{"key": "PMC:PMC10236260", "status": "unclear", "quote": "", "confidence": "low"}
+{"key": "PMC:PMC11094575", "status": "public_reuse", "quote": "An analysis of Differentially Expressed Genes (DEGs) was conducted using datasets GSE76925 and GSE117261", "confidence": "medium"}
+{"key": "PMC:PMC11555852", "status": "public_reuse", "quote": "Our results have been corroborated by reanalysis of publicly available chordoma DNA methylation dataset", "confidence": "medium"}
+{"key": "PMC:PMC13612282", "status": "unclear", "quote": "The names of the repository/repositories and accession number(s) can be found in the article/ Supplementary Material", "confidence": "low"}

@@ -1,0 +1,40 @@
+{"key": "MED:42220076", "status": "raw", "quote": "The scRNA‐seq and spatial transcriptomics raw data generated in this study are deposited in the Genome Sequence Archive (GSA)", "confidence": "high"}
+{"key": "MED:42226281", "status": "raw", "quote": "The spatial transcriptome sequencing data reported in this article have been deposited in the NCBI SRA database, accession number PRJNA1454233", "confidence": "medium"}
+{"key": "MED:42237943", "status": "processed", "quote": "The processed spatial transcriptomic data used in this study are available from the National Genomics Data Center (NGDC) under accession number OMIX011298", "confidence": "high"}
+{"key": "MED:42243281", "status": "public_reuse", "quote": "RNAseq datasets from patients with ALK(+) ALCL, were previously published 26", "confidence": "medium"}
+{"key": "MED:42265073", "status": "controlled", "quote": "The raw sequence data are available under restricted access for research purposes only, access can be obtained by the DAC (Data Access Committees) of the GSA-human database", "confidence": "high"}
+{"key": "MED:42265312", "status": "controlled", "quote": "Newly generated raw sequencing data (fastq files) and associated clinical metadata have been deposited at the European Genome-Phenome Archive", "confidence": "high"}
+{"key": "MED:42271485", "status": "controlled", "quote": "Due to human participant privacy concerns, access to controlled raw sequencing data is subject to approval through the GSA-Human data access process.", "confidence": "high"}
+{"key": "MED:42276059", "status": "not_deposited", "quote": "Bulk RNA-Seq and ATAC-Seq FASTQ files have been deposited into the Sequence Read Archive (SRA) under SRA BioProject: PRJNA1085406", "confidence": "medium"}
+{"key": "MED:42277059", "status": "controlled", "quote": "spatial transcriptomic data from the immune-humanized mouse HCC tumor evolution model are available under accession HRA014878", "confidence": "medium"}
+{"key": "MED:42323321", "status": "on_request", "quote": "The datasets generated during and/or analyzed during the current study are available from the corresponding author on reasonable request.", "confidence": "high"}
+{"key": "MED:42337235", "status": "controlled", "quote": "The data are available under restricted access due to patient privacy and ethics approval.", "confidence": "high"}
+{"key": "MED:42345287", "status": "raw", "quote": "All data described have been deposited in ArrayExpress with accession numbers listed in Supplementary file 1", "confidence": "medium"}
+{"key": "MED:42349108", "status": "on_request", "quote": "The datasets used and analysed during the current study are available from the corresponding author on reasonable request.", "confidence": "high"}
+{"key": "MED:42364413", "status": "on_request", "quote": "Further details can be obtained from the corresponding author about the data supporting the conclusions of this study.", "confidence": "medium"}
+{"key": "MED:42373672", "status": "public_reuse", "quote": "Other publicly available datasets used in this study", "confidence": "medium"}
+{"key": "MED:42373830", "status": "processed", "quote": "The single-cell RNA-seq and spatial transcriptomics expression data generated in this study are publicly available in the Science Data Bank", "confidence": "high"}
+{"key": "MED:42374471", "status": "controlled", "quote": "The raw sequencing data is under controlled access.", "confidence": "high"}
+{"key": "MED:42393057", "status": "controlled", "quote": "but a DAC (Data Access Committee) authorization is mandated by policy constraints.", "confidence": "high"}
+{"key": "MED:42409766", "status": "on_request", "quote": "The bulk RNA-Seq, spatial transcriptomics, and R code generated from this work are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:42412556", "status": "processed", "quote": "Additional DSP data are available in the Supplemental Data Files.", "confidence": "high"}
+{"key": "MED:42414303", "status": "raw", "quote": "Raw and processed STOmics spatial transcriptomics data are available at ArrayExpress under accession number E-MTAB-17162", "confidence": "high"}
+{"key": "MED:42426881", "status": "raw", "quote": "The raw sequence data reported in this paper have been deposited in the Genome Sequence Archive", "confidence": "medium"}
+{"key": "MED:42435768", "status": "raw", "quote": "The raw sequence data of spatial transcriptomic profiling have been deposited in the Genome Sequence Archive", "confidence": "high"}
+{"key": "MED:42441076", "status": "processed", "quote": "Spatial transcriptomics and RNA sequencing datasets are available in the NCBI Gene Expression Omnibus under accession No. GSE254830", "confidence": "medium"}
+{"key": "MED:42458477", "status": "controlled", "quote": "The data generated in this study are deposited in the Korea Health Data Platform under the accession SNUH-THYROID-NGS2", "confidence": "low"}
+{"key": "MED:42461706", "status": "unclear", "quote": "we analyzed a scRNA-seq dataset ( GSE212837 ) from a public database", "confidence": "low"}
+{"key": "MED:42464338", "status": "not_deposited", "quote": "No datasets were generated or analysed during the current study.", "confidence": "high"}
+{"key": "MED:42481480", "status": "raw", "quote": "Raw data accessions (fastq files) range from SRX31009153 to SRX31009184", "confidence": "high"}
+{"key": "MED:42500567", "status": "on_request", "quote": "The data that support the findings of this study are available from the Corresponding Author, upon reasonable request.", "confidence": "high"}
+{"key": "MED:42505135", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:42509224", "status": "raw", "quote": "The scRNA seq and 10× Visium data information and raw data can be found in NCBI Bioproject numbers PRJNA1290881", "confidence": "medium"}
+{"key": "MED:42518287", "status": "raw", "quote": "The sequencing datasets generated during this study, including GeoMx DSP, 10x Genomics Flex scRNA-seq, and bulk RNA-seq of BMOL and HepaRG cells, are available in the NCBI Sequence Read Archive under BioProject accession number PRJNA1305731", "confidence": "high"}
+{"key": "MED:42519065", "status": "raw", "quote": "Spatial transcriptomics sequencing data have been deposited at NCBI Sequence Read Archive (SRA) as BioProject: PRJNA730333", "confidence": "medium"}
+{"key": "MED:42519544", "status": "raw", "quote": "All the spatial multi-omics raw data for this study have been submitted to The Cellular Senescence Network (SenNet) Data Portal", "confidence": "high"}
+{"key": "MED:42537645", "status": "public_reuse", "quote": "RNA sequencing data have been deposited in the NCBI Sequence Read Archive (SRA)", "confidence": "medium"}
+{"key": "MED:42548877", "status": "processed", "quote": "Sequencing data (scRNA-seq and spatial transcriptomics) have been deposited in the Gene Expression Omnibus (GEO) under accession number GSE335452", "confidence": "medium"}
+{"key": "MED:42568086", "status": "raw", "quote": "The raw sequencing data in this study have been deposited in Gene Expression Omnibus ( GSE291389 )", "confidence": "medium"}
+{"key": "MED:42573585", "status": "not_deposited", "quote": "The data that support the findings of this study are available within the article and its Supporting Information.", "confidence": "high"}
+{"key": "MED:42583701", "status": "public_reuse", "quote": "RNA sequencing data generated using 10x Genomics 3′ Gene Expression v3 chemistry from one additional tumour sample were retrieved from the Gene Expression Omnibus (GEO) under series accession GSE281736", "confidence": "medium"}
+{"key": "MED:42586974", "status": "public_reuse", "quote": "For the discovery cohort, used WGS data originally reported by Staaf et al. 27 are available from", "confidence": "medium"}

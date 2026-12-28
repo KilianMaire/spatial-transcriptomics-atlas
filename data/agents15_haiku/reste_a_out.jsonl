@@ -1,0 +1,31 @@
+{"key": "MED:32664861", "status": "public_reuse", "evidence": "Software paper: figures use 10x and spatialresearch.org public datasets; only demo mouse brain example data shipped in the R package, referred to an earlier method, with no deposit of new data.", "confidence": "medium"}
+{"key": "MED:35756107", "status": "raw", "evidence": "SRA PRJNA775889 lists 20 public RNA-seq runs of the Visium-type libraries (ENA/SRA runinfo); Mendeley spaceranger output not listable (403).", "confidence": "high"}
+{"key": "MED:36385528", "status": "raw", "evidence": "SRA PRJNA811533 has public runs including '10x VISIUM SPATIAL TRANSCRIPTOMICS' FASTQ.", "confidence": "high"}
+{"key": "MED:37251982", "status": "raw", "evidence": "SRA PRJNA914308 has 17 public runs of the authors' spatial tissue sections.", "confidence": "high"}
+{"key": "MED:37756581", "status": "on_request", "evidence": "EGA EGAS00001005013 is bulk transcriptomics; immunofluorescence images are available only on request with ethics approval, and no deposit of the GeoMx data is stated.", "confidence": "medium"}
+{"key": "MED:38082331", "status": "raw", "evidence": "SRA PRJNA912889/PRJNA912890 (single-cell and spatial) hold public raw runs.", "confidence": "high"}
+{"key": "MED:38896789", "status": "raw", "evidence": "SRA PRJNA1014231 has 79 public per-ROI runs of the authors' spatial transcriptomics.", "confidence": "high"}
+{"key": "MED:39844286", "status": "processed", "evidence": "Dryad 10.5061/dryad.m63xsj4ck contains only annotated Seurat .rds objects and DGE tables for CosMx; Synapse entry is bulk proteomics.", "confidence": "high"}
+{"key": "MED:40307383", "status": "on_request", "evidence": "Data availability: raw and processed Visium, MERSCOPE and histology scans available on request under a data transfer agreement; EGA holds only snRNA-seq.", "confidence": "high"}
+{"key": "MED:40669448", "status": "raw", "evidence": "SRA PRJNA1218199 has 2 public DNBSEQ runs (UVB1, UVB2) of the spatial profiling.", "confidence": "high"}
+{"key": "MED:40883294", "status": "raw", "evidence": "SRA PRJNA1116561 has public Illumina and Nanopore runs of the authors' spatial long-read libraries.", "confidence": "high"}
+{"key": "MED:41043857", "status": "unclear", "evidence": "Article cites Zenodo 10.5281/zenodo.16833780 for raw Visium and CosMx data, but that DOI and record return 404 and a Zenodo search found no substitute.", "confidence": "medium"}
+{"key": "MED:41106380", "status": "not_deposited", "evidence": "Cited PRJNA1136572 lists only 6 WXS runs of CRC spheroids (ENA/SRA), no CosMx data; no other spatial deposit given.", "confidence": "medium"}
+{"key": "MED:41188893", "status": "controlled", "evidence": "Spatial raw reads deposited in GSA-Human HRA007090 (controlled-access archive); Zenodo 17226920 holds only code. The HRA page itself could not be loaded.", "confidence": "medium"}
+{"key": "MED:41276526", "status": "on_request", "evidence": "PRJNA1299304 is registered but has no public runs; the paper says raw files are kept at Beam Therapeutics and provided on request.", "confidence": "medium"}
+{"key": "MED:41466485", "status": "on_request", "evidence": "Authors generated Visium data; data availability says available on request from the corresponding author.", "confidence": "high"}
+{"key": "MED:41617396", "status": "processed", "evidence": "Dryad 10.5061/dryad.s4mw6m9jh holds a Seurat RDS object and scripts only, despite the text calling it raw data; GSE289745 is reused.", "confidence": "high"}
+{"key": "MED:41947460", "status": "raw", "evidence": "SRA PRJNA974579 and PRJNA1002459 have public raw runs of the single-cell and spatial libraries.", "confidence": "medium"}
+{"key": "MED:42006319", "status": "raw", "evidence": "SRA PRJNA1347080 has public raw runs for the scRNA-seq and Stereo-seq libraries.", "confidence": "medium"}
+{"key": "MED:42519544", "status": "raw", "evidence": "SenNet collection SNT679.VSPM.947 is published: PhenoCycler datasets are public, DBiT-seq datasets are marked protected.", "confidence": "medium"}
+{"key": "MED:42689913", "status": "on_request", "evidence": "Authors' pilot Visium data were combined with public data; data available only on reasonable request.", "confidence": "high"}
+{"key": "MED:36347848", "status": "raw", "evidence": "Data availability states raw data (incl. Stereo-seq) deposited at CNGB CNP0000927; CNGB listing could not be read.", "confidence": "medium"}
+{"key": "MED:42253945", "status": "unclear", "evidence": "scRNA-seq and spatial data stated in GSA BioProjects PRJCA050371/PRJCA050372; NGDC closed the connection so content and access could not be checked.", "confidence": "low"}
+{"key": "MED:39870619", "status": "raw", "evidence": "Data availability states Stereo-seq data deposited at NODE OEP004110 and CNGB CNP0004214; neither listing could be read.", "confidence": "low"}
+{"key": "MED:36376423", "status": "raw", "evidence": "SRA PRJNA815867 has 62 public RNA-seq runs of the authors' micro-tissue samples.", "confidence": "high"}
+{"key": "MED:40520997", "status": "unclear", "evidence": "Paper says raw ST data were deposited in GEO but gives no accession, and GEO searches found no matching series.", "confidence": "medium"}
+{"key": "MED:35390105", "status": "raw", "evidence": "SRA PRJNA548881 has public runs of the authors' Brugia cryosection (spatial) RNA-seq.", "confidence": "high"}
+{"key": "PMC:PMC13826611", "status": "on_request", "evidence": "Preprint states raw Xenium data are not public and are available on reasonable request; GitHub holds summary tables only.", "confidence": "high"}
+{"key": "MED:43135029", "status": "unclear", "evidence": "Paper cites SRA PRJNA1545226 for the spatial data, but the accession returns nothing at NCBI or ENA.", "confidence": "medium"}
+{"key": "MED:41475845", "status": "controlled", "evidence": "Spatial FASTQ and processed data deposited in GSA-Human HRA011642 (controlled-access archive); the page could not be loaded to confirm access terms.", "confidence": "medium"}
+{"key": "MED:42262869", "status": "raw", "evidence": "SenNet portal search shows published public Xenium datasets from the KAPP-Sen (UConn) pancreas work that the paper points to; exact dataset IDs are not given in the paper.", "confidence": "medium"}

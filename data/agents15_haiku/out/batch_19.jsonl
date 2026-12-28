@@ -1,0 +1,40 @@
+{"key": "MED:41366031", "status": "raw", "quote": "All spatial transcriptomic data, including raw Xenium output files, processed data, and annotated metadata have been deposited in the EMBL-EBI BioStudies database under accession number S-BSST2273", "confidence": "high"}
+{"key": "MED:41371441", "status": "not_deposited", "quote": "All code is available at https://github.com/perslab/Aalling-Todorov-Hassan-2025", "confidence": "medium"}
+{"key": "MED:41430030", "status": "controlled", "quote": "Raw sequencing data generated in this study have been deposited in the GSA-Human database under the accession code HRA011725", "confidence": "medium"}
+{"key": "MED:41430079", "status": "controlled", "quote": "These data are available under restricted access in compliance with the Regulation on the Management of Human Genetic Resources", "confidence": "medium"}
+{"key": "MED:41475845", "status": "raw", "quote": "The raw sequencing FASTQ files and processed data of the ST reported in this paper have been deposited in the Genome Sequence Archive", "confidence": "high"}
+{"key": "MED:41495202", "status": "controlled", "quote": "Raw sequencing data from colorectal samples have been deposited and available via the Genome Sequence Archive for Human (under accession number HRA008586)", "confidence": "medium"}
+{"key": "MED:41495736", "status": "on_request", "quote": "The datasets used during the current study are available from the corresponding author on reasonable request", "confidence": "high"}
+{"key": "MED:41501466", "status": "processed", "quote": "Anndata objects for Xenium-based spatial transcriptomics profiling are available in the Broad Single Cell Portal", "confidence": "high"}
+{"key": "MED:41545411", "status": "on_request", "quote": "The in-house datasets generated for this study have been deposited in the UQ eSpace repository and are available upon request", "confidence": "medium"}
+{"key": "MED:41578129", "status": "controlled", "quote": "The Xenium and bulk multi-omics data supporting the findings of this study are available at the DDBJ Japanese Genotype-phenotype Archive", "confidence": "high"}
+{"key": "MED:41608573", "status": "public_reuse", "quote": "All public data sources employed are described above", "confidence": "high"}
+{"key": "MED:41663813", "status": "raw", "quote": "Xenium and IBEX raw datasets have been deposited in Harvard Dataverse", "confidence": "high"}
+{"key": "MED:41665072", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request", "confidence": "low"}
+{"key": "MED:41715910", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request", "confidence": "low"}
+{"key": "MED:41734765", "status": "not_deposited", "quote": "All raw data and processed data (fully annotated R objects) are available to review on GEO accession GSE: 287648", "confidence": "medium"}
+{"key": "MED:41904387", "status": "on_request", "quote": "Additional data may be requested by contacting AbbVie Inc.", "confidence": "low"}
+{"key": "MED:41916294", "status": "raw", "quote": "The raw CosMx SMI data in this study have been deposited in Zenodo database", "confidence": "high"}
+{"key": "MED:41934088", "status": "unclear", "quote": "The newly generated Type II Diabetes Xenium dataset underlying this article is available in Synapse under DOI", "confidence": "medium"}
+{"key": "MED:41997105", "status": "controlled", "quote": "All data are deposited under the HTAN dbGaP study accession phs002371", "confidence": "high"}
+{"key": "MED:42056516", "status": "unclear", "quote": "The full spatial data will be made available upon publication", "confidence": "medium"}
+{"key": "MED:42061906", "status": "on_request", "quote": "The 10× Visium HD pancreatic cancer datasets are available from the corresponding author upon reasonable request", "confidence": "medium"}
+{"key": "MED:42129561", "status": "unclear", "quote": "The data are available from the Sequence Read Archive at PRJNA1041570", "confidence": "medium"}
+{"key": "MED:42135486", "status": "raw", "quote": "raw Xenium data and STOmics raw image data are available at UQ eSPACE at 10.48610/4570a11", "confidence": "medium"}
+{"key": "MED:42262869", "status": "raw", "quote": "Human scRNA-Seq, CODEX (phenocycler), Xenium, and H&amp;E raw datasets are publicly available via the SenNet Consortium portal", "confidence": "high"}
+{"key": "MED:42371798", "status": "not_deposited", "quote": "have been deposited in the National Center for Biotechnology Information Gene Expression Omnibus database", "confidence": "medium"}
+{"key": "MED:42399658", "status": "on_request", "quote": "The data used in this study are available from the corresponding author upon request", "confidence": "high"}
+{"key": "MED:42421091", "status": "raw", "quote": "The spatial transcriptomics sequencing data generated from the 15 human cortex sections analyzed in this study have been deposited in the China National GeneBank Sequence Archive (CNSA) under accession code CNP0009546", "confidence": "medium"}
+{"key": "MED:42532631", "status": "on_request", "quote": "The datasets generated and/or analyzed during the current study are available from the corresponding author on reasonable request", "confidence": "high"}
+{"key": "MED:42547508", "status": "controlled", "quote": "GSA data are available under controlled access to comply with the requirements of the institutional ethics committee", "confidence": "high"}
+{"key": "MED:42587037", "status": "unclear", "quote": "10x single-cell and Xenium data are available on the Broad Institute Single Cell portal", "confidence": "medium"}
+{"key": "MED:42608147", "status": "controlled", "quote": "All raw sequencing data generated in this study have been submitted to the NCBI database of Genotypes and Phenotypes (dbGaP", "confidence": "high"}
+{"key": "MED:42612643", "status": "raw", "quote": "Stereo-seq and scRNA-seq raw data have been archived in the China National GeneBank Database (CNGBdb) Sequence Archive (CNSA) under accession code CNP0007851", "confidence": "high"}
+{"key": "MED:42629468", "status": "processed", "quote": "We deposited the processed Seurat objects in Zenodo", "confidence": "medium"}
+{"key": "MED:42643341", "status": "controlled", "quote": "These data are not publicly accessible because they contain potentially identifiable human research data", "confidence": "high"}
+{"key": "MED:42660902", "status": "controlled", "quote": "The human scRNA-seq, bulk RNA-seq and spatial transcriptomics data are available under restricted access", "confidence": "high"}
+{"key": "MED:42715308", "status": "unclear", "quote": "", "confidence": "low"}
+{"key": "MED:42718887", "status": "processed", "quote": "Processed data are deposited in the National Genomics Data Center (OMIX006245)", "confidence": "high"}
+{"key": "MED:42748914", "status": "controlled", "quote": "Raw human sequencing data generated in this study (scRNA-seq and Visium) have been deposited in GSA-Human: HRA016493", "confidence": "medium"}
+{"key": "MED:42789703", "status": "controlled", "quote": "The newly generated spatial transcriptomic data, including Xenium, Visium HD, and SeekSpace datasets, are available from the China National Center for Bioinformation under BioProject ID PRJCA049892 and accession number HRA014365", "confidence": "medium"}
+{"key": "MED:42806090", "status": "processed", "quote": "including processed snRNA–scATAC sequencing and in situ sequencing (10x Xenium), are available at https://developmental.cellatlas.io/meninges-development", "confidence": "medium"}

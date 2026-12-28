@@ -1,0 +1,40 @@
+{"key": "MED:41252206", "status": "controlled", "quote": "All other sequencing data from this study is available at the NIH database of Genotypes and Phenotypes (dbGaP) under accession phs004419.", "confidence": "medium"}
+{"key": "MED:41253274", "status": "raw", "quote": "The raw transcriptomics data have been deposited in the SRA database under accession number PRJNA1307636.", "confidence": "medium"}
+{"key": "MED:41258098", "status": "controlled", "quote": "Bulk and spatial transcriptomics data are available upon request through Federated European Genome Phenome Archive (FEGA) Norway data access committee with accession number EGAC50000000277", "confidence": "high"}
+{"key": "MED:41273720", "status": "controlled", "quote": "DSP data generated in this study are deposited in EGA (EGAS50000001347)", "confidence": "high"}
+{"key": "MED:41276526", "status": "raw", "quote": "Spatial transcriptomics sequencing data generated in this study has been deposited in the National Center for Biotechnology Information (NCBI) Sequence Read Archive (SRA)", "confidence": "high"}
+{"key": "MED:41281745", "status": "on_request", "quote": "The raw sequence data reported in current study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:41289084", "status": "unclear", "quote": "All sequencing data have been deposited in the NCBI (BioProject: PRJNA838712)", "confidence": "medium"}
+{"key": "MED:41290589", "status": "raw", "quote": "The raw sequence data generated in this paper have been deposited in the Genome Sequence Archive", "confidence": "medium"}
+{"key": "MED:41309490", "status": "on_request", "quote": "spatial transcription data, and other data that support the findings of this study are available from the corresponding author upon reasonable request", "confidence": "high"}
+{"key": "MED:41309580", "status": "controlled", "quote": "The DNA sequencing data and spatial transcriptomic data from the cutaneous squamous cell carcinomas in association with actinic keratoses are available in dbGaP under accession code phs003282.v2.p1", "confidence": "high"}
+{"key": "MED:41311280", "status": "raw", "quote": "raw data have been deposited in the Genome Sequence Archive in BIG Data Center", "confidence": "high"}
+{"key": "MED:41331253", "status": "raw", "quote": "decoded raw data in this study, have been deposited on Data Dryad (10.5061/dryad.cnp5hqcbq)", "confidence": "high"}
+{"key": "MED:41331425", "status": "controlled", "quote": "The human glioblastoma spatial transcriptomic data generated in this study is available upon reasonable request from the European Genome-Phenome Archive, study accession number: EGAD50000001767.", "confidence": "high"}
+{"key": "MED:41345677", "status": "processed", "quote": "Spatial transcriptomics data, including Space Ranger outputs, DEG tables and custom rat reference files, are available at Zenodo: 10.5281/zenodo.15075840.", "confidence": "high"}
+{"key": "MED:41355948", "status": "raw", "quote": "Raw Spatial transcriptome data (Visium HD) fastq files of 2 patients' 4 FFPE samples were deposited to National Genomics Data Center under an accession number PRJCA039752.", "confidence": "high"}
+{"key": "MED:41361218", "status": "public_reuse", "quote": "The datasets used and/or analyzed during the current study and all R scripts are available at the Gene Expression Omnibus database (GEO) under dataset accession number GSE29195", "confidence": "low"}
+{"key": "MED:41361827", "status": "not_deposited", "quote": "5R 16S rRNA data from this study were deposited in the NCBI Sequence Read Archive (PRJNA1302688)", "confidence": "medium"}
+{"key": "MED:41362277", "status": "unclear", "quote": "The spatial transcriptomics dataset generated in this study is deposited in UQ eSpace", "confidence": "medium"}
+{"key": "MED:41393923", "status": "not_deposited", "quote": "The raw paired-end of the Segmental RNA-Seq data generated during this study have been deposited", "confidence": "medium"}
+{"key": "MED:41398964", "status": "on_request", "quote": "The spatial transcriptomics data have not been deposited in a public repository due to the dataset is still being analyzed for ongoing related studies. However, interested individuals can request access to this data from the corresponding author.", "confidence": "high"}
+{"key": "MED:41407855", "status": "raw", "quote": "E-MTAB-15471 for 10x Visium spatial transcriptomics", "confidence": "medium"}
+{"key": "MED:41431173", "status": "controlled", "quote": "The spatial transcriptomics generated in this study have been deposited in the GSA database under accession code HRA009412.", "confidence": "medium"}
+{"key": "MED:41431931", "status": "on_request", "quote": "Unprocessed raw data and patient-level data corresponding to study tissues can be requested from the corresponding author", "confidence": "medium"}
+{"key": "MED:41433092", "status": "raw", "quote": "Visium spatial transcriptome sequencing data of fetal murine tibiae are deposited in the ArrayExpress database under accession code E-MTAB-16154.", "confidence": "high"}
+{"key": "MED:41437376", "status": "on_request", "quote": "The data presented in this study are available upon request from the corresponding author.", "confidence": "high"}
+{"key": "MED:41445976", "status": "on_request", "quote": "Until then, they are available from the corresponding author upon reasonable request.", "confidence": "medium"}
+{"key": "MED:41449269", "status": "raw", "quote": "The raw spatial sequence data (Fig. 5c, d ) reported in this paper have been deposited", "confidence": "high"}
+{"key": "MED:41455470", "status": "raw", "quote": "The accession number for the Stereo-seq data reported in this paper is GSA: CRA023727.", "confidence": "medium"}
+{"key": "MED:41455968", "status": "controlled", "quote": "The raw sequences were access controlled, PRJCA042363.", "confidence": "high"}
+{"key": "MED:41456275", "status": "on_request", "quote": "All data reported in this paper will be shared by the lead contact upon request.", "confidence": "medium"}
+{"key": "MED:41466485", "status": "on_request", "quote": "The data that support the findings of this study are available on request from the corresponding author.", "confidence": "high"}
+{"key": "MED:41480746", "status": "controlled", "quote": "The spatial transcriptomics data have the same restrictions, and the IRB has requested that we do not publicly share individual-level sequencing data.", "confidence": "high"}
+{"key": "MED:41481715", "status": "controlled", "quote": "Access is available through GSA via individual request.", "confidence": "high"}
+{"key": "MED:41489684", "status": "raw", "quote": "The raw and analyzed scRNA-seq and spatial data from this study have been deposited in the Broad Institute Single Cell Portal", "confidence": "high"}
+{"key": "MED:41512018", "status": "raw", "quote": "The raw sequence data reported in this paper have been deposited in the Genome Sequence Archive of the National Genomics Data Center", "confidence": "medium"}
+{"key": "MED:41514495", "status": "on_request", "quote": "The data that support the findings of this study are available from the corresponding author upon reasonable request.", "confidence": "high"}
+{"key": "MED:41525311", "status": "raw", "quote": "The raw stereo-seq data are available from https://doi.org/10.12412/BSDC.1699433096.20001", "confidence": "high"}
+{"key": "MED:41526347", "status": "controlled", "quote": "WES and ST data are available under restricted access for reasons related to human genetic resources", "confidence": "high"}
+{"key": "MED:41532847", "status": "public_reuse", "quote": "The raw data generated in this study are available in European Genome-Phenome Archive", "confidence": "medium"}
+{"key": "MED:41534526", "status": "unclear", "quote": "Spatial and single-nuclei RNA sequencing data are deposited at Mendeley Data", "confidence": "medium"}

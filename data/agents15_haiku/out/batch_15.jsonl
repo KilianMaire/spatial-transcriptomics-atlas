@@ -1,0 +1,40 @@
+{"key": "MED:40830090", "status": "raw", "quote": "The sequencing data generated in this study have been deposited in the stomicsDB under accession code STDS0000242", "confidence": "medium"}
+{"key": "MED:41270215", "status": "raw", "quote": "accession number STT0000095. The processed data and analysis codes are available upon request", "confidence": "high"}
+{"key": "MED:41654703", "status": "raw", "quote": "The Stereo-seq datasets on the S. clava endostyle used in this study are available in China National GenBank DataBase under the accession number CNP0004228", "confidence": "high"}
+{"key": "MED:42119923", "status": "raw", "quote": "The spatial transcriptome data generated in this study have been deposited in the DDBJ Sequence Read Archive", "confidence": "high"}
+{"key": "MED:42253945", "status": "raw", "quote": "STM data generated in this study have been deposited in the Genome Sequence Archive (GSA)", "confidence": "high"}
+{"key": "MED:42546699", "status": "controlled", "quote": "Single-cell and spatial transcriptome data have been deposited in the Genome Sequence Archive in National Genomics Data Center, China National Center for Bioinformation, Beijing Institute of Genomics, Chinese Academy of Sciences (GSA-Human: HRA012706).", "confidence": "high"}
+{"key": "MED:42811537", "status": "raw", "quote": "Raw sequencing data generated in this study have been deposited in the Genome Sequence Archive (GSA; accession number: CRA047885)", "confidence": "medium"}
+{"key": "MED:42934224", "status": "raw", "quote": "Stereo-seq spatial transcriptomics data generated in this study have been deposited in the Genome Sequence Archive", "confidence": "high"}
+{"key": "MED:36493756", "status": "raw", "quote": "Visium spatial transcriptomics ArrayExpress E-MTAB-11265", "confidence": "high"}
+{"key": "MED:38409116", "status": "raw", "quote": "The sequencing data have been uploaded to China National GeneBank DataBase", "confidence": "medium"}
+{"key": "MED:38697103", "status": "controlled", "quote": "The spatial transcriptomics data in our in-house CRC dataset used for IGI-DL model training has been deposited in the OMIX", "confidence": "low"}
+{"key": "MED:39023171", "status": "not_deposited", "quote": "The data analyzed in this study were obtained from Gene Expression Omnibus (GEO) at GSE20181 and GSE75971", "confidence": "medium"}
+{"key": "MED:39452614", "status": "raw", "quote": "The data that support the findings of this study have been deposited into CNGB Sequence Archive (CNSA) of the China National GeneBank DataBase (CNGBdb) with accession number CNP0004910", "confidence": "medium"}
+{"key": "MED:39870619", "status": "raw", "quote": "The data of spatial proteome, Stereo-seq, scRNA-seq, snRNA-seq, snATAC-seq, WES, RNA-seq, and epigenomic profiling data generated in this study were deposited in NODE", "confidence": "high"}
+{"key": "MED:40348990", "status": "raw", "quote": "The spatial transcriptomic data used in the present study have been deposited into EMBL-EBI", "confidence": "high"}
+{"key": "MED:40641741", "status": "raw", "quote": "The raw data has been deposited in the into CNGB Sequence Archive (CNSA) of China National GeneBank DataBase (CNGBdb) with accession number CNP0004187 and CNP0006628", "confidence": "high"}
+{"key": "MED:40830106", "status": "raw", "quote": "The RNA-seq and spatial transcriptome sequencing data are deposited within the same project in the Genome Sequence Archive (GSA) under accession CRA027354", "confidence": "high"}
+{"key": "MED:41366770", "status": "controlled", "quote": "The data that support the spatial-seq of endometrial gland have been deposited into NGDC (National Genomics Data Center) with accession number OMIX009055", "confidence": "low"}
+{"key": "MED:41486507", "status": "unclear", "quote": "The data that support the findings of this study are openly available in", "confidence": "medium"}
+{"key": "MED:41813656", "status": "raw", "quote": "Spatial transcriptomics data (Xenium) has been deposited at the DNA Data Bank of Japan (DDBJ) as accession number E-GEAD-692", "confidence": "high"}
+{"key": "MED:41966692", "status": "controlled", "quote": "Raw sequencing data This paper GSA-Human database: HRA007509, HRA007510", "confidence": "medium"}
+{"key": "MED:42225831", "status": "public_reuse", "quote": "The raw sequence data reported in this study have been deposited in the Genome Sequence Archive (GSA)", "confidence": "medium"}
+{"key": "MED:42297861", "status": "unclear", "quote": "Spatial transcriptomics data have been submitted to EMBL-EBI BioStudies", "confidence": "medium"}
+{"key": "MED:42745049", "status": "raw", "quote": "The Visium spatial transcriptome data are available under PRJDB10486", "confidence": "high"}
+{"key": "MED:42844469", "status": "raw", "quote": "The raw sequencing data generated in this study have been deposited in the Genome Sequence Archive (GSA) under accession PRJCA039649", "confidence": "medium"}
+{"key": "PMC:PMC13647271", "status": "raw", "quote": "The Stereo-seq mouse brain data have been deposited into CNSA with accession number CNP0009334", "confidence": "medium"}
+{"key": "MED:42089295", "status": "on_request", "quote": "The data supporting the findings of this study are available from the corresponding author on reasonable request", "confidence": "high"}
+{"key": "MED:37726147", "status": "unclear", "quote": "accession numbers GSE224879 and GSE224433", "confidence": "low"}
+{"key": "MED:31341608", "status": "raw", "quote": "The datasets generated and/or analyzed during the current study are available in the SRA repository [PRJNA552081]", "confidence": "medium"}
+{"key": "MED:37789377", "status": "controlled", "quote": "Sequencing data for the prostate sample have been deposited at the European Genome-phenome Archive (EGA", "confidence": "high"}
+{"key": "MED:41942464", "status": "unclear", "quote": "The transcriptomic data generated in this study have been deposited in the NCBI Sequence Read Archive (SRA) database", "confidence": "medium"}
+{"key": "MED:42587209", "status": "on_request", "quote": "the detailed clinical data and raw sequencing data from the FAHZZU-ccRCC and Tongji-ccRCC cohorts are not publicly available but are available from the corresponding author upon reasonable request", "confidence": "medium"}
+{"key": "MED:42736279", "status": "raw", "quote": "The human RNA-seq data generated in this study have been deposited in the NCBI Sequence Read Archive under the BioProject accession codes PRJNA1305226", "confidence": "medium"}
+{"key": "MED:39891675", "status": "not_deposited", "quote": "No datasets were generated or analyzed during the current study.", "confidence": "high"}
+{"key": "MED:42341215", "status": "raw", "quote": "the sequencing reads are under the GSA accession number CRA034798", "confidence": "high"}
+{"key": "MED:37816883", "status": "raw", "quote": "Accession number of raw data is", "confidence": "high"}
+{"key": "MED:39891785", "status": "not_deposited", "quote": "No datasets were generated or analysed during the current study.", "confidence": "high"}
+{"key": "MED:36155632", "status": "not_deposited", "quote": "ScRNA-seq dataset of fetal kidneys at 9 and 18 weeks post-conception are downloaded online (accession number: GSE114530)", "confidence": "medium"}
+{"key": "MED:40858553", "status": "raw", "quote": "The raw RNA-sequencing data for tissue and synaptosomes are available at the NCBI Sequence Read Archive (SRA)", "confidence": "high"}
+{"key": "MED:36289223", "status": "not_deposited", "quote": "The data supporting the findings of this study are available within the article and its supplementary information files", "confidence": "medium"}

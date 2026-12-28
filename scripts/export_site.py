@@ -52,6 +52,13 @@ for f in sorted(Path(__file__).resolve().parent.parent.glob("data/agents14_statu
     for line in open(f):
         if line.strip():
             d = json.loads(line); verdicts[d["key"]] = d
+# passe Haiku : seuls les avis de Sonnet (contrôle et jugement des changements proposés) sont appliqués
+for name in ("aveugle_out", "reste_a_out", "reste_b_out"):
+    f = Path(__file__).resolve().parent.parent / f"data/agents15_haiku/{name}.jsonl"
+    if f.exists():
+        for line in open(f):
+            if line.strip():
+                d = json.loads(line); verdicts.setdefault(d["key"], d)
 out = []
 for r in rows:
     seen, ls = set(), []
@@ -69,8 +76,10 @@ for r in rows:
     })
     d, o, v = deposit.get(r["key"]), out[-1], verdicts.get(r["key"])
     if v and v.get("confidence") != "low" and o["s"] not in ("not_used",):
-        o["s"] = v["status"]
         new = [[x.get("repo"), x.get("accession"), x.get("url"), x.get("content"), 1] for x in v.get("links") or [] if str(x.get("content")).startswith("spatial")]
+        # jamais « téléchargeable » sans lien à suivre
+        if v["status"] not in ("raw", "processed") or new or any(str(x[3]).startswith("spatial") for x in o["l"]):
+            o["s"] = v["status"]
         if new:  # les liens spatiaux vérifiés remplacent les anciens ; les autres (scRNA) restent
             ids = {(x[1] or x[2] or "").upper() for x in new}
             o["l"] = new + [x for x in o["l"] if not str(x[3]).startswith("spatial") and (x[1] or x[2] or "").upper() not in ids]

@@ -1,0 +1,40 @@
+{"key": "MED:39164791", "status": "processed", "quote": "our own data is available on Code Ocean", "confidence": "medium"}
+{"key": "MED:41151791", "status": "on_request", "quote": "Data are available upon reasonable request.", "confidence": "high"}
+{"key": "MED:42748126", "status": "raw", "quote": "Raw sequence reads are deposited in the SRA (BioProject PRJNA1209584)", "confidence": "high"}
+{"key": "MED:32293264", "status": "raw", "quote": "Raw reads for all the samples produced in this study were deposited in the NCBI SRA under BioProject ID PRJNA598447", "confidence": "high"}
+{"key": "MED:36371957", "status": "not_deposited", "quote": "Raw single-cell RNA data were deposited in the ArrayExpress database", "confidence": "medium"}
+{"key": "MED:36376423", "status": "raw", "quote": "RNA-seq data were deposited in the Sequence Read Archive", "confidence": "high"}
+{"key": "MED:39617739", "status": "controlled", "quote": "The raw data of spatial transcriptomics RNA sequencing of four TT samples were uploaded to the Genome Sequence Archive", "confidence": "high"}
+{"key": "MED:32321913", "status": "processed", "quote": "All data has been deposited in the GEO database with accession code GSE134479", "confidence": "medium"}
+{"key": "MED:41407838", "status": "on_request", "quote": "these data can be made available from the corresponding author upon reasonable request", "confidence": "high"}
+{"key": "MED:41712409", "status": "raw", "quote": "Single-cell spatial data and imaging data are available on synapse at syn72116265", "confidence": "medium"}
+{"key": "MED:41981139", "status": "on_request", "quote": "The datasets used and/or analysed during the current study are available from the corresponding author on reasonable request", "confidence": "high"}
+{"key": "MED:38050068", "status": "controlled", "quote": "Single-cell RNA sequencing (scRNA-seq) and spatial transcriptome raw data generated in this study have been deposited and accessed in the Genome Sequence Archive", "confidence": "high"}
+{"key": "MED:40457349", "status": "not_deposited", "quote": "No datasets were generated or analysed during the current study", "confidence": "medium"}
+{"key": "MED:41833005", "status": "controlled", "quote": "Sequencing data have been deposited in the Genome Sequence Archive at the National Genomics Data Center", "confidence": "high"}
+{"key": "MED:42769436", "status": "raw", "quote": "The raw sequence data reported in this paper have been deposited in the Genome Sequence Archive", "confidence": "medium"}
+{"key": "MED:40014797", "status": "unclear", "quote": "Sequencing data have been deposited in the Gene Expression Omnibus database", "confidence": "medium"}
+{"key": "MED:32990747", "status": "processed", "quote": "Analysis files for sections in Figure 3 and 4 are available at Figshare", "confidence": "high"}
+{"key": "MED:41616773", "status": "processed", "quote": "Single cell data tables for the multiplex imaging of the HNSCC and normal LN data, the murine B16-F0 cohort, and ST data are deposited at Mendeley Data", "confidence": "high"}
+{"key": "MED:40033395", "status": "raw", "quote": "The Spatial Transcriptome Sequencing data are accessible through NCBI Sequence Read Archive (SRA) under the accession number SRR29385909", "confidence": "high"}
+{"key": "MED:42492366", "status": "public_reuse", "quote": "Spatial transcriptomics data for proof-of-concept validation were retrieved from public repositories", "confidence": "medium"}
+{"key": "MED:42002036", "status": "controlled", "quote": "the Genome Sequence Archive (GSA) at the National Genomics Data Center", "confidence": "medium"}
+{"key": "MED:38939041", "status": "controlled", "quote": "The accession number for the processed expression data of scRNA-seq, ST-seq reported in this paper is HRA002748", "confidence": "medium"}
+{"key": "MED:42002550", "status": "unclear", "quote": "sequencing-related data have been upload to the SRA database (PRJNA1405099)", "confidence": "medium"}
+{"key": "MED:40520997", "status": "raw", "quote": "The raw ST data were deposited in the NCBI Gene Expression Omnibus (GEO) database", "confidence": "high"}
+{"key": "MED:42821380", "status": "public_reuse", "quote": "This study did not generate new datasets/code", "confidence": "high"}
+{"key": "MED:42399741", "status": "unclear", "quote": "All datasets generated or analyzed in this study are deposited in publicly available repositories", "confidence": "medium"}
+{"key": "MED:38948071", "status": "raw", "quote": "The raw data of single cell sequencing and spatial transcriptomics used in this study have been uploaded to the National Genomics Data Center database", "confidence": "high"}
+{"key": "MED:41201153", "status": "on_request", "quote": "or are available from the corresponding author on reasonable request", "confidence": "medium"}
+{"key": "MED:42401755", "status": "unclear", "quote": "The sequencing data have been uploaded to the China National GeneBank DataBase", "confidence": "medium"}
+{"key": "MED:39736395", "status": "raw", "quote": "New sequencing data have been deposited under PRJNA1131978", "confidence": "medium"}
+{"key": "MED:42666113", "status": "raw", "quote": "The spatial transcriptomics data generated in this study have been deposited in the Sequence Read Archive (SRA) under accession number PRJNA1510020", "confidence": "high"}
+{"key": "MED:40307555", "status": "raw", "quote": "Raw data for spatial transcriptomics (Molecular Cartography) is provided in Supplementary Data 4 (gel)", "confidence": "high"}
+{"key": "MED:39741182", "status": "on_request", "quote": "The data that supporting the findings of this study can be obtained from the corresponding author upon reasonable request", "confidence": "high"}
+{"key": "MED:41456646", "status": "raw", "quote": "All raw sequencing data are available in the National Omics Data Encyclopedia (NODE)", "confidence": "high"}
+{"key": "MED:34746140", "status": "raw", "quote": "NCBI (accession: PRJNA758756", "confidence": "medium"}
+{"key": "MED:41028755", "status": "unclear", "quote": "The snRNA-seq, stRNA-seq, and bulk RNA data from this study can be found in CNGBdb", "confidence": "medium"}
+{"key": "MED:35149753", "status": "raw", "quote": "Raw sequencing data are available at NCBI", "confidence": "high"}
+{"key": "MED:37564657", "status": "not_deposited", "quote": "The original contributions presented in the study are included in the article/ Supplementary Material", "confidence": "medium"}
+{"key": "MED:40129682", "status": "unclear", "quote": "Atherosclerosis samples of GSE100927 gene expression data were retrieved from the GEO", "confidence": "low"}
+{"key": "MED:40585982", "status": "on_request", "quote": "Additional data and codes are available upon reasonable request", "confidence": "high"}
