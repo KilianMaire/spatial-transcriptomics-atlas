@@ -256,6 +256,10 @@ def llms(st, gen):
 Citation (required by the licence): {CITE}
 Every study has a permanent ID (STA-00000 format): keep it next to any study you mention.
 
+## How it is built
+
+Papers are found in Europe PMC (full text, preprints included) and NCBI GEO, pre-selected, then read one by one by AI agents, which record whether each study deposited its own spatial data and look up the accessions in repositories in the US, Europe, China and Japan (GEO, SRA, Zenodo, ArrayExpress, EGA, GSA, CNGB, DDBJ and others). Not every link could be checked. Updates are incremental.
+
 ## Access
 - [MCP server]({URL}/mcp): streamable HTTP, no key. Tools search_studies, get_study, list_facets.
 - [REST API]({URL}/api): no key. Filters: tissue, species, platform, resolution, condition, status, year_min, year_max, q.

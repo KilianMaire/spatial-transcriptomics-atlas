@@ -78,6 +78,17 @@
   <p><a href="/guides/what-is-spatial-transcriptomics">What is spatial transcriptomics?</a> · <a href="/guides/spatial-transcriptomics-platforms">Platforms compared</a> · <a href="/guides/spatial-transcriptomics-datasets">Public datasets</a> · <a href="/guides/spatial-transcriptomics-analysis-tools">Analysis tools</a> · <a href="/guides/ffpe-spatial-transcriptomics">FFPE tissue</a> · <a href="/guides/spatial-transcriptomics-in-numbers">Spatial transcriptomics in numbers</a> · <a href="/guides/spatial-transcriptomics-mcp">MCP server for AI assistants</a></p>
 </section>
 
+<section class="wrap api" id="method">
+  <h2>How the atlas is built</h2>
+  <ol>
+    <li><strong>Discovery.</strong> Europe PMC (full text, preprints included) and NCBI GEO are searched for spatial transcriptomics work, completed by papers spotted on social networks.</li>
+    <li><strong>Pre-selection.</strong> New papers are kept for reading when they name a spatial platform or cite a data repository.</li>
+    <li><strong>Reading, paper by paper.</strong> AI agents annotate each study: platform, tissue, species, condition, sample preparation, and whether its own spatial data are deposited, controlled, on request or not deposited.</li>
+    <li><strong>Repository checks.</strong> The agents look up accessions where the data live: GEO, SRA, Zenodo, ArrayExpress, EGA, BioImage Archive, GSA and CNGB in China, DDBJ in Japan and others. Each link records whether it was seen in the repository; not all of them could be checked.</li>
+    <li><strong>Updates.</strong> The atlas is updated incrementally, and preprints are merged with their published version.</li>
+  </ol>
+</section>
+
 <section class="wrap api" id="api">
   <h2>API &amp; MCP</h2>
   <p>Open, read-only, no key required. Same data and licence (CC BY 4.0) as the table above.</p>
