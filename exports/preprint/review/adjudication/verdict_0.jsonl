@@ -1,0 +1,35 @@
+{"n": "R001", "field": "platforms", "verdict": "A", "source": "full_text", "evidence": "The paper names its method SpaTial Embryo Profiling (STEP), 'LCM-assisted sample collection for Smart-Seq2'; 'LCM-seq' is not the authors' term."}
+{"n": "R001", "field": "main", "verdict": "A", "source": "full_text", "evidence": "Same as platforms: STEP (LCM + Smart-seq2) is the method named and used for the authors' spatial data."}
+{"n": "R001", "field": "species", "verdict": "A", "source": "full_text", "evidence": "Besides marmoset and mouse (GSE65924 spatial data), cynomolgus (GSE74767) and human embryo/in vitro datasets are analysed."}
+{"n": "R003", "field": "condition", "verdict": "A", "source": "full_text", "evidence": "The subject is fracture-induced postoperative pain, an injury/pain model that fits no listed disease category."}
+{"n": "R003", "field": "status", "verdict": "A", "source": "full_text", "evidence": "Human DRG Visium HD was run by the authors, but data availability deposits only bulk DRG RNA-seq (GSE309530, mouse)."}
+{"n": "R006", "field": "species", "verdict": "B", "source": "full_text", "evidence": "Besides human HAEC samples, the study uses Ednrb-knockout C57BL/6 mice and murine 3T3-L1/RAW 264.7 cells."}
+{"n": "R008", "field": "status", "verdict": "B", "source": "repository", "evidence": "GSE232853 (BioProject PRJNA974073) has per-region GeoMx sequencing reads in SRA in addition to the processed CSV."}
+{"n": "R009", "field": "condition", "verdict": "A", "source": "full_text", "evidence": "Intracerebral haemorrhage is a haemorrhagic stroke, hence cardiovascular."}
+{"n": "R010", "field": "condition", "verdict": "B", "source": "full_text", "evidence": "Otherwise healthy mice receive rhynchophylline to study sleep; there is no disease model."}
+{"n": "R011", "field": "species", "verdict": "B", "source": "full_text", "evidence": "Mouse models plus the human cSCC cell lines A431 and SCL-1."}
+{"n": "R011", "field": "status", "verdict": "B", "source": "repository", "evidence": "PRJNA1218199 contains sequencing runs labelled 'Spatial transcriptome of tumor' (rep1, rep2)."}
+{"n": "R012", "field": "status", "verdict": "B", "source": "repository", "evidence": "The paper says processed seqFISH data are in Zenodo 22719139, but that record is access_right 'restricted' with no visible files."}
+{"n": "R013", "field": "platforms", "verdict": "B", "source": "full_text", "evidence": "The text only says 'spatial transcriptomics' and names no platform or spatial dataset; Visium never appears and GSE215120 is scRNA-seq only."}
+{"n": "R013", "field": "main", "verdict": "neither", "source": "full_text", "evidence": "No platform is named, so the codebook value is null, not 'Visium' or an 'autre:unspecified' platform."}
+{"n": "R013", "field": "species", "verdict": "B", "source": "full_text", "evidence": "Human data plus GAS6 knockout and syngeneic C57BL/6 mouse experiments."}
+{"n": "R014", "field": "condition", "verdict": "B", "source": "full_text", "evidence": "Germ-free versus SPF mouse livers are normal physiology, with no disease."}
+{"n": "R016", "field": "species", "verdict": "A", "source": "full_text", "evidence": "A Plant Cell Atlas roadmap article that generates and analyses no data from any particular species."}
+{"n": "R016", "field": "condition", "verdict": "A", "source": "full_text", "evidence": "A community vision/roadmap paper with no studied condition; development is only one of its stated goals."}
+{"n": "R017", "field": "status", "verdict": "A", "source": "repository", "evidence": "Visium HD series GSE318916 has SRA sequencing runs (PRJNA1420810) besides the h5 matrices."}
+{"n": "R018", "field": "status", "verdict": "B", "source": "repository", "evidence": "S-BIAD4174 lists only CosMx expression matrix, cell metadata, FOV positions and polygons, with no raw images or instrument output."}
+{"n": "R019", "field": "species", "verdict": "A", "source": "full_text", "evidence": "Human data are compared with published mouse and crab-eating macaque single-cell datasets."}
+{"n": "R019", "field": "condition", "verdict": "B", "source": "full_text", "evidence": "Tissue comes from two healthy, clinically unremarkable adult donors (80 and 73 years)."}
+{"n": "R020", "field": "status", "verdict": "A", "source": "repository", "evidence": "Data availability points to GEO and Zenodo for processed data; GEO GSE278973 is snRNA/snATAC only and Zenodo 18069184 holds NEC_mapping_data.zip (zip contents not listed)."}
+{"n": "R022", "field": "main", "verdict": "B", "source": "full_text", "evidence": "The mouse gastrulation seqFISH data are the training reference and main benchmark; Stereo-seq is a secondary reference."}
+{"n": "R022", "field": "tissue", "verdict": "B", "source": "full_text", "evidence": "The main dataset is mouse gastrulation/E8.5 embryos."}
+{"n": "R023", "field": "platforms", "verdict": "A", "source": "repository", "evidence": "The abstract names no platform, but the PubMed-linked GSE294277 holds Space Ranger-type spatial files (fiducials, tissue_positions), i.e. Visium."}
+{"n": "R023", "field": "main", "verdict": "A", "source": "repository", "evidence": "GSE294277 spatial samples are Visium-format and are the only spatial data."}
+{"n": "R023", "field": "status", "verdict": "B", "source": "repository", "evidence": "GSE294277 spatial samples (GSM9262941-50) have SRA sequencing runs under PRJNA1248924."}
+{"n": "R026", "field": "species", "verdict": "B", "source": "abstract_only", "evidence": "The abstract mentions multiple Visium datasets but names no species."}
+{"n": "R026", "field": "tissue", "verdict": "A", "source": "abstract_only", "evidence": "The abstract names no tissue, so 'brain' is unsupported."}
+{"n": "R026", "field": "condition", "verdict": "A", "source": "abstract_only", "evidence": "The abstract names no disease, so 'neurodegenerative' is unsupported."}
+{"n": "R031", "field": "platforms", "verdict": "A", "source": "full_text", "evidence": "A custom large-format microarray method citing ref. 79, 'Repurposing large-format microarrays for scalable spatial transcriptomics' (Array-seq), not the original ST array."}
+{"n": "R031", "field": "main", "verdict": "B", "source": "full_text", "evidence": "Same as platforms: the only spatial method is the Array-seq large-format array."}
+{"n": "R031", "field": "species", "verdict": "A", "source": "full_text", "evidence": "Mouse sepsis models plus human sepsis serum/plasma samples."}
+{"n": "R031", "field": "status", "verdict": "B", "source": "full_text", "evidence": "Figure 1 legend and Methods state the spatial data were reused from the previously reported GSE224146."}

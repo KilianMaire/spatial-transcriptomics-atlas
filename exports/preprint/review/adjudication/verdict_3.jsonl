@@ -1,0 +1,32 @@
+{"n": "R093", "field": "status", "verdict": "B", "source": "full_text", "evidence": "Data availability: single-cell and spatial sequencing data deposited in SRA (PRJNA912889, PRJNA912890), which hold public FASTQ runs."}
+{"n": "R096", "field": "condition", "verdict": "B", "source": "full_text", "evidence": "Spatial and tracing work characterises the normal EPd in wild-type and reporter mice; no disease model."}
+{"n": "R096", "field": "status", "verdict": "B", "source": "full_text", "evidence": "Only connectivity tracing data and code are listed as deposited; MERFISH data are not, and the request clause covers only 'additional information' (borderline with on_request)."}
+{"n": "R101", "field": "used", "verdict": "A", "source": "full_text", "evidence": "Europe PMC full-text term search (text not readable) hits 'MERSCOPE data', 'Vizgen', 'MERFISH was', 'gene panel' and 'organoid sections'."}
+{"n": "R101", "field": "platforms", "verdict": "A", "source": "full_text", "evidence": "Full-text term search hits MERFISH, MERSCOPE and Vizgen; no hit for Visium."}
+{"n": "R101", "field": "main", "verdict": "A", "source": "full_text", "evidence": "MERFISH/MERSCOPE is the only spatial platform found by the full-text term search."}
+{"n": "R101", "field": "status", "verdict": "A", "source": "full_text", "evidence": "Own MERFISH appears used, and term search finds no GEO, Zenodo, ArrayExpress, 'upon request' or 'data availability'."}
+{"n": "R102", "field": "main", "verdict": "A", "source": "full_text", "evidence": "Stereo-seq is the platform of the multimodal kidney application (and an embryo benchmark), so a null main platform is wrong."}
+{"n": "R102", "field": "status", "verdict": "neither", "source": "repository", "evidence": "Authors' IRI Stereo-seq (GEO GSE298899, shared authors, generation described in companion Rietjens preprint) holds matrices only with no public reads, i.e. processed."}
+{"n": "R105", "field": "status", "verdict": "A", "source": "repository", "evidence": "SRA runs SRR33912225/6 under GSE299386 carry the original Stereo-seq R1/R2 FASTQ files."}
+{"n": "R106", "field": "condition", "verdict": "A", "source": "full_text", "evidence": "Compares blood-brain barrier cells of median eminence and cortex in normal mice; no disease."}
+{"n": "R107", "field": "platforms", "verdict": "B", "source": "full_text", "evidence": "Europe PMC full-text term search (text not readable) hits 'Visium data' and 'Visium spatial'."}
+{"n": "R107", "field": "main", "verdict": "B", "source": "full_text", "evidence": "Visium is the only spatial platform found by the full-text term search."}
+{"n": "R107", "field": "species", "verdict": "A", "source": "full_text", "evidence": "Full-text term search hits 'rat', 'rat lung' and 'Wistar'."}
+{"n": "R109", "field": "condition", "verdict": "A", "source": "full_text", "evidence": "Main question is memory consolidation in healthy C57BL/6 mice; the tauopathy model is a secondary comparison."}
+{"n": "R110", "field": "platforms", "verdict": "A", "source": "full_text", "evidence": "The only spatial transcriptomics platform is 10x Visium; spatial ATAC profiles chromatin, not transcripts."}
+{"n": "R110", "field": "main", "verdict": "A", "source": "full_text", "evidence": "Visium is the sole spatial transcriptomics platform used."}
+{"n": "R113", "field": "species", "verdict": "A", "source": "abstract_only", "evidence": "Abstract reports a comparison of adult macaque and human oligodendrocyte trajectories besides the macaque data."}
+{"n": "R114", "field": "used", "verdict": "B", "source": "full_text", "evidence": "Spatial assay is multiplex protein profiling of 34 targets; RNA (770 genes) is bulk (GSE263115)."}
+{"n": "R114", "field": "platforms", "verdict": "B", "source": "full_text", "evidence": "No spatial transcriptomics platform is used, only spatial protein profiling."}
+{"n": "R114", "field": "main", "verdict": "B", "source": "full_text", "evidence": "No spatial transcriptomics platform, so null."}
+{"n": "R114", "field": "status", "verdict": "A", "source": "full_text", "evidence": "No spatial transcriptomic data are used, hence not_used."}
+{"n": "R115", "field": "condition", "verdict": "B", "source": "full_text", "evidence": "Profiles the seminiferous cycle in adult (8-week) mouse testis, i.e. normal physiology with perturbations, not development."}
+{"n": "R115", "field": "status", "verdict": "B", "source": "repository", "evidence": "Figshare 27275226 holds only h5ad count matrices with cell positions and scripts, no images or instrument output."}
+{"n": "R116", "field": "status", "verdict": "B", "source": "full_text", "evidence": "The Research Square full-text PDF has no data availability statement, repository or accession."}
+{"n": "R117", "field": "used", "verdict": "A", "source": "repository", "evidence": "GEO GSE196208, linked to this PMID, is the authors' Visium section of a DCIS sample."}
+{"n": "R117", "field": "platforms", "verdict": "A", "source": "repository", "evidence": "GSE196208 was processed with 10x SpaceRanger (Visium)."}
+{"n": "R117", "field": "main", "verdict": "A", "source": "repository", "evidence": "Visium is the only spatial platform in the linked GEO series."}
+{"n": "R117", "field": "status", "verdict": "A", "source": "repository", "evidence": "SRA run SRR17900857 (FASTQ) plus image and matrices are public for the spatial sample."}
+{"n": "R118", "field": "species", "verdict": "B", "source": "full_text", "evidence": "Besides mouse data, the authors reanalyse human DMD and healthy muscle snRNA-seq datasets."}
+{"n": "R119", "field": "tissue", "verdict": "B", "source": "full_text", "evidence": "The tissue is human ureter, which is not bladder and has no codebook term."}
+{"n": "R119", "field": "status", "verdict": "B", "source": "full_text", "evidence": "Protocol's Visium sample data were generated and processed for the earlier Fink et al. 2022 study and are reused."}

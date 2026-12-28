@@ -1,0 +1,31 @@
+{"n": "R032", "field": "platforms", "verdict": "B", "source": "full_text", "evidence": "The MOB synthetic dataset takes its spatial coordinates from spatialresearch.org, the original ST data, besides Visium, Stereo-seq, MERFISH, Slide-seq and DBiT-seq."}
+{"n": "R032", "field": "main", "verdict": "A", "source": "full_text", "evidence": "The real-data applications, including the biological finding in human hindlimb, are mainly 10x Visium; Stereo-seq serves chiefly as simulation ground truth and one mouse brain test."}
+{"n": "R032", "field": "condition", "verdict": "B", "source": "full_text", "evidence": "The main Visium datasets (human DLPFC, mouse brain, PCW8.1 human limb) are non-diseased tissue; the AD mouse hippocampus is only a supplementary extension."}
+{"n": "R034", "field": "species", "verdict": "both", "source": "full_text", "evidence": "Both strings name the same organism, Arabidopsis thaliana."}
+{"n": "R034", "field": "status", "verdict": "B", "source": "repository", "evidence": "The authors' Salk site cited for MERFISH holds MERSCOPE mosaic TIFF images (instrument output), not only processed .rds objects."}
+{"n": "R036", "field": "status", "verdict": "A", "source": "full_text", "evidence": "Data availability states the authors' CosMx data are provided as Supplementary Data File 5."}
+{"n": "R038", "field": "platforms", "verdict": "B", "source": "full_text", "evidence": "Figure 1b uses Resolve Biosciences Molecular Cartography on organoids, and Visium is used for HSV-1 GFP mapping."}
+{"n": "R040", "field": "status", "verdict": "B", "source": "repository", "evidence": "GEO GSE292156 holds Stereo-seq raw.gef files and registration images, and GSE292394 holds MERSCOPE detected_transcripts (article text paywalled)."}
+{"n": "R041", "field": "species", "verdict": "B", "source": "abstract_only", "evidence": "The abstract reports human IPMN profiling plus an in vivo syngeneic orthotopic mouse model, and the codebook does not restrict species to spatial samples."}
+{"n": "R043", "field": "species", "verdict": "B", "source": "full_text", "evidence": "The supplement lists the demo datasets as mouse colon, mouse brain and mouse kidney."}
+{"n": "R043", "field": "tissue", "verdict": "A", "source": "full_text", "evidence": "Most panels of Figure 1 and the cell-type mapping example use Visium mouse brain sections."}
+{"n": "R043", "field": "condition", "verdict": "A", "source": "full_text", "evidence": "The main demonstration data are public 10x normal mouse brain sections."}
+{"n": "R044", "field": "platforms", "verdict": "B", "source": "full_text", "evidence": "The published version (Bone Research, PMC13438842) states 10x Visium and Visium HD were applied to growth plates; the preprint abstract names no platform."}
+{"n": "R044", "field": "main", "verdict": "B", "source": "full_text", "evidence": "Visium is the principal platform in the published version (PMC13438842)."}
+{"n": "R046", "field": "tissue", "verdict": "A", "source": "full_text", "evidence": "The study integrates six hepatic and two gastric cohorts as an explicitly cross-organ (liver and stomach) framework."}
+{"n": "R048", "field": "status", "verdict": "A", "source": "full_text", "evidence": "The EGA accession EGAS00001005013 covers the POPLAR/OAK trial transcriptomes, and no deposit is given for the authors' GeoMx data on six tumours."}
+{"n": "R049", "field": "status", "verdict": "A", "source": "abstract_only", "evidence": "The abstract only mentions six specimens benchmarked across four platforms and does not say whether they are public or newly generated."}
+{"n": "R051", "field": "species", "verdict": "A", "source": "full_text", "evidence": "Bacteria (e.g. Bacillus licheniformis, gut microbes) are the main organisms profiled, alongside human and mouse samples."}
+{"n": "R051", "field": "tissue", "verdict": "A", "source": "full_text", "evidence": "Real samples are analysed (mouse gut, human saliva, tumour sections), so 'none' is wrong and the mix fits 'other'."}
+{"n": "R052", "field": "tissue", "verdict": "B", "source": "full_text", "evidence": "MERFISH was run on transverse sections of whole 14-somite zebrafish embryos, before a heart organ exists, although the focus is the heart field."}
+{"n": "R053", "field": "status", "verdict": "B", "source": "full_text", "evidence": "The statement only says raw sequence data 'will be' available in SRA, with no accession, and no SRA record was found."}
+{"n": "R055", "field": "platforms", "verdict": "A", "source": "repository", "evidence": "GEO GSE274617, linked to PMID 41758082, is a MERFISH dataset from this study."}
+{"n": "R055", "field": "main", "verdict": "B", "source": "repository", "evidence": "GEO GSE274617 shows MERFISH is the spatial platform of this study."}
+{"n": "R055", "field": "status", "verdict": "B", "source": "repository", "evidence": "GSE274617 contains MERSCOPE detected_transcripts output, not only processed matrices."}
+{"n": "R056", "field": "status", "verdict": "A", "source": "repository", "evidence": "GEO GSE203037 Visium samples link to SRA experiments (e.g. SRX15278097) holding the sequencing reads, besides matrices."}
+{"n": "R057", "field": "used", "verdict": "A", "source": "abstract_only", "evidence": "The abstract and title describe machine learning on DSP protein expression only; transcriptomics is mentioned just as general background."}
+{"n": "R057", "field": "platforms", "verdict": "B", "source": "abstract_only", "evidence": "With only DSP protein data analysed, no spatial transcriptomics platform was used under the codebook."}
+{"n": "R057", "field": "main", "verdict": "A", "source": "abstract_only", "evidence": "No spatial transcriptomics data means no main platform."}
+{"n": "R057", "field": "status", "verdict": "A", "source": "abstract_only", "evidence": "The analysed data are spatial protein measurements, so no spatial transcriptomic data are used."}
+{"n": "R058", "field": "tissue", "verdict": "A", "source": "full_text", "evidence": "The article is a pan-cancer census across nine cancer types, although its own Visium data are four gastric cancers."}
+{"n": "R059", "field": "platforms", "verdict": "B", "source": "abstract_only", "evidence": "The abstract names only Visium; the single-cell imaging dataset is not identified, so CosMx cannot be confirmed."}

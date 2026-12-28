@@ -1,0 +1,18 @@
+{
+ "cellxgene": {
+  "studies_with_identifier": 31,
+  "in_corpus": 30,
+  "in_atlas": 28,
+  "collections_without_doi": 1
+ },
+ "hest": {
+  "studies_with_identifier": 53,
+  "in_corpus": 49,
+  "in_atlas": 40,
+  "samples_without_link": 127,
+  "unresolved_links": [
+   "https://academic.oup.com/neuro-oncology/article/24/Supplement_1/i45/6600572",
+   "https://www.sciencedirect.com/science/article/pii/S0022202X22016669?via%3Dihub"
+  ]
+ }
+}

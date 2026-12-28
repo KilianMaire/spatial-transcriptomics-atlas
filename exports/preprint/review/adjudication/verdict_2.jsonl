@@ -1,0 +1,36 @@
+{"n": "R060", "field": "tissue", "verdict": "B", "source": "full_text", "evidence": "Research Square PDF: benchmarks on mouse brain Stereo-seq plus the authors' own Stereo-seq of six human NSCLC specimens, several organs (method paper with own data)."}
+{"n": "R060", "field": "condition", "verdict": "B", "source": "full_text", "evidence": "Figure 4: the authors' own data are six post-immunotherapy NSCLC specimens."}
+{"n": "R060", "field": "status", "verdict": "neither", "source": "full_text", "evidence": "Data availability: 'Raw Stereo-seq data of the human NSCLC have been deposited' in GSA under HRA007118 (GSA-Human), so neither unclear nor public reuse."}
+{"n": "R061", "field": "status", "verdict": "B", "source": "full_text", "evidence": "Own Visium section of one patient; availability statement says 'Other datasets used and analyzed' are available on reasonable request."}
+{"n": "R062", "field": "platforms", "verdict": "B", "source": "full_text", "evidence": "GeoMx was used only with a protein antibody panel (38 markers); the spatial transcriptomics is Visium HD."}
+{"n": "R062", "field": "main", "verdict": "A", "source": "full_text", "evidence": "Visium HD is the only spatial transcriptomics platform; GeoMx here is a protein assay."}
+{"n": "R062", "field": "tissue", "verdict": "A", "source": "full_text", "evidence": "Metastatic lesions from distinct sites (brain, lymph node, subcutaneous); the Visium HD pair comes from a lymph node and a brain lesion."}
+{"n": "R064", "field": "tissue", "verdict": "A", "source": "full_text", "evidence": "Methods use only TCGA-BRCA breast slides and RPPA."}
+{"n": "R065", "field": "status", "verdict": "A", "source": "repository", "evidence": "GSE316098 has GeoMx samples linked to SRA experiments with FASTQ runs in PRJNA1400592, besides the count matrix."}
+{"n": "R066", "field": "platforms", "verdict": "B", "source": "full_text", "evidence": "Datasets include Stereo-seq mouse embryo (MOSTA) and Drosophila embryo slices."}
+{"n": "R066", "field": "species", "verdict": "B", "source": "full_text", "evidence": "Dataset 7 is the Stereo-seq Drosophila melanogaster embryo dataset."}
+{"n": "R066", "field": "condition", "verdict": "A", "source": "full_text", "evidence": "Main benchmark is healthy DLPFC, with mouse hypothalamus, brain and embryos; breast cancer is one minor dataset."}
+{"n": "R067", "field": "platforms", "verdict": "B", "source": "full_text", "evidence": "Methods map public MERFISH reference data onto the spatial data (label transfer and deconvolution)."}
+{"n": "R068", "field": "status", "verdict": "B", "source": "repository", "evidence": "Zenodo 17062380 holds Space Ranger outputs of the authors' two Visium biopsies with possorted BAM and CytAssist images."}
+{"n": "R071", "field": "platforms", "verdict": "A", "source": "repository", "evidence": "GSE302642, linked to the PMID, states Xenium on FFPE glioma sections."}
+{"n": "R071", "field": "main", "verdict": "A", "source": "repository", "evidence": "GSE302642 overall design names Xenium."}
+{"n": "R071", "field": "status", "verdict": "A", "source": "repository", "evidence": "GSE302642 holds Xenium transcripts parquet and morphology OME-TIFF files."}
+{"n": "R072", "field": "platforms", "verdict": "B", "source": "abstract_only", "evidence": "Abstract describes manually selected compartment-enriched spatial transcriptomic profiles, i.e. GeoMx-type ROIs; the platform is not named (inference)."}
+{"n": "R072", "field": "main", "verdict": "A", "source": "abstract_only", "evidence": "Same inference: compartment-enriched selected profiles point to GeoMx; not named in the abstract."}
+{"n": "R072", "field": "status", "verdict": "B", "source": "abstract_only", "evidence": "Abstract only says data are publicly available via PharosAI; neither controlled access nor file level is shown."}
+{"n": "R075", "field": "tissue", "verdict": "B", "source": "full_text", "evidence": "Visium and Xenium on fetal liver, bone marrow and spleen."}
+{"n": "R079", "field": "status", "verdict": "A", "source": "repository", "evidence": "GSE319127 (GeoMx) is linked to SRA runs with FASTQ in PRJNA1422151."}
+{"n": "R080", "field": "platforms", "verdict": "B", "source": "full_text", "evidence": "Methods: 'Spatial transcriptomics was conducted using the BMKMANU S3000 platform'."}
+{"n": "R080", "field": "main", "verdict": "B", "source": "full_text", "evidence": "BMKMANU S3000 is the only spatial platform."}
+{"n": "R080", "field": "condition", "verdict": "A", "source": "full_text", "evidence": "The study is on glandular trichome morphogenesis and developmental states."}
+{"n": "R080", "field": "status", "verdict": "A", "source": "full_text", "evidence": "stRNA-seq data deposited in CNGBdb project CNP0006977 (sequence archive accession; file list not checked)."}
+{"n": "R081", "field": "platforms", "verdict": "B", "source": "repository", "evidence": "GSE282302 is Visium and GSE310352 is CosMx."}
+{"n": "R081", "field": "main", "verdict": "B", "source": "repository", "evidence": "GSE310352 CosMx single-cell data (530,000 transcriptomes per abstract) is the larger set."}
+{"n": "R081", "field": "species", "verdict": "B", "source": "abstract_only", "evidence": "Abstract: 'leveraging patient, cell, and mouse data'."}
+{"n": "R081", "field": "status", "verdict": "A", "source": "repository", "evidence": "GSE310352 has CosMx raw_core instrument outputs and GSE282302 Visium samples are linked to SRA."}
+{"n": "R083", "field": "status", "verdict": "B", "source": "abstract_only", "evidence": "Abstract has no data statement, so non-deposition cannot be asserted."}
+{"n": "R085", "field": "tissue", "verdict": "A", "source": "abstract_only", "evidence": "Narrative literature review with no tissue analysed."}
+{"n": "R086", "field": "status", "verdict": "A", "source": "abstract_only", "evidence": "Abstract has no data statement or accession."}
+{"n": "R087", "field": "species", "verdict": "A", "source": "full_text", "evidence": "Human NSCLC cohort plus in vivo mouse LLC tumour experiments."}
+{"n": "R087", "field": "status", "verdict": "B", "source": "repository", "evidence": "DSP data are deposited in Zenodo 14249266 with access_right 'restricted'."}
+{"n": "R091", "field": "status", "verdict": "A", "source": "repository", "evidence": "GSE292668, linked to the PMID on GEO, holds Molecular Cartography DAPI TIFFs and transcript result files for the authors' samples."}

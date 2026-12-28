@@ -18,3 +18,5 @@ data/agents*/*.json
 data/agents*/*.log
 # textes intégraux lus par les agents : jamais dans le dépôt public
 data/agents*/jats/
+exports/preprint/random_sample/in/
+exports/preprint/pipeline_biotraxion.png

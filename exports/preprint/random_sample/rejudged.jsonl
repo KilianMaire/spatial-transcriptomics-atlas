@@ -1,0 +1,20 @@
+{"key":"MED:40084126","status":"raw","evidence":"figshare 25962691 holds the detected-transcript tables of the authors' experiments (hydrogel_df.csv, MSC-PBMC_cell_df.zip)","confidence":"high"}
+{"key":"MED:39898038","status":"raw","evidence":"GSE285298 is public and ENA lists the GeoMx sequencing runs of the authors under PRJNA1202186","confidence":"high"}
+{"key":"MED:42813238","status":"raw","evidence":"GSE322277 is public and holds per-sample MERSCOPE cell boundaries and cell metadata; no transcript or count file is listed","confidence":"medium"}
+{"key":"PMC:PMC13742406","status":"not_deposited","evidence":"the listed GEO series are reused data; the new spatial data are announced for Zenodo after peer review, with no accession","confidence":"high"}
+{"key":"MED:39292863","status":"not_deposited","evidence":"GSE276019 holds single-cell RNA-seq only (Seurat objects), no GeoMx data","confidence":"high"}
+{"key":"MED:40719080","status":"not_deposited","evidence":"GSE278631 holds single-cell RNA-seq of embryos only, no GeoMx data","confidence":"high"}
+{"key":"MED:40632867","status":"raw","evidence":"Zenodo 10.5281/zenodo.13334134 (concept 12730053) openly holds the CosMx images of the authors (AML_images.zip)","confidence":"medium"}
+{"key":"PMC:PMC13738589","status":"not_deposited","evidence":"GSE336117 and GSE346292 are private until June 2027","confidence":"high"}
+{"key":"MED:42154006","status":"on_request","evidence":"HRA015868 is single-cell RNA-seq; the GEO series in the availability statement are reused; other data are on request","confidence":"high"}
+{"key":"MED:41556329","status":"not_deposited","evidence":"GSE230908 lists 16 single-cell matrices and no CosMx file, although the article says CosMx data are there","confidence":"high"}
+{"key":"PMC:PMC13742631","status":"not_deposited","evidence":"the Zenodo record holds bulk and single-cell test data; the CosMx data are to be released in GEO upon publication","confidence":"high"}
+{"key":"MED:34616063","status":"raw","evidence":"second pass: the availability section deposits raw and processed MERFISH data at the Brain Image Library (10.35077/g.21, DOI registered to the authors); files not listed","confidence":"medium"}
+{"key":"MED:40461746","status":"raw","evidence":"second pass: GSA CRA010027, spatial and single-cell RNA-seq of mouse ovary by the authors, released 2025-02-26 according to the GSA search; files not listed","confidence":"medium"}
+{"key":"MED:40969146","status":"processed","evidence":"second pass: Leipzig Health Atlas 8MWXC02K01-6 (data file 610) openly offers a Seurat object of the authors' spatial data","confidence":"high"}
+{"key":"MED:41945470","status":"raw","evidence":"second pass: BioStudies S-BSST2222 is public and holds an archive of the authors' Visium, single-cell and histology data","confidence":"medium"}
+{"key":"MED:41880565","status":"not_deposited","evidence":"second pass: the availability section deposits bulk and single-cell RNA-seq and a genome only","confidence":"medium"}
+{"key":"MED:40027481","status":"unclear","evidence":"second pass: Stereo-seq matrices are stated at STOmicsDB STT0000034 and others; files could not be listed","confidence":"low"}
+{"key":"MED:40339127","status":"unclear","evidence":"second pass: Stereo-seq data are stated at CNSA CNP0005537; the listing could not be read","confidence":"low"}
+{"key":"MED:42315499","status":"unclear","evidence":"second pass: Xenium data are stated at NODE OEP00006015; the listing could not be read","confidence":"low"}
+{"key":"MED:37208718","status":"unclear","evidence":"second pass: GSA CRA010121 is released but its description names single-nucleus RNA-seq only; spatial files not verified","confidence":"low"}

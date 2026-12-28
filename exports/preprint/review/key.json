@@ -1,0 +1,616 @@
+{
+ "release": "2026-12-28",
+ "seed": 20261229,
+ "sizes": {
+  "raw": 30,
+  "processed": 15,
+  "unclear": 20,
+  "not_deposited": 10,
+  "on_request": 10,
+  "controlled": 10,
+  "public_reuse": 15,
+  "not_used": 10
+ },
+ "records": {
+  "R001": {
+   "atlas_id": "STA-05590",
+   "key": "MED:35709828",
+   "stratum": "raw"
+  },
+  "R002": {
+   "atlas_id": "STA-04098",
+   "key": "MED:42637876",
+   "stratum": "raw"
+  },
+  "R003": {
+   "atlas_id": "STA-03005",
+   "key": "MED:41542772",
+   "stratum": "unclear"
+  },
+  "R004": {
+   "atlas_id": "STA-04173",
+   "key": "MED:42698976",
+   "stratum": "raw"
+  },
+  "R005": {
+   "atlas_id": "STA-00860",
+   "key": "MED:38047585",
+   "stratum": "not_used"
+  },
+  "R006": {
+   "atlas_id": "STA-06826",
+   "key": "MED:43087733",
+   "stratum": "on_request"
+  },
+  "R007": {
+   "atlas_id": "STA-01932",
+   "key": "MED:40173049",
+   "stratum": "processed"
+  },
+  "R008": {
+   "atlas_id": "STA-01034",
+   "key": "MED:38459052",
+   "stratum": "processed"
+  },
+  "R009": {
+   "atlas_id": "STA-02744",
+   "key": "MED:41266469",
+   "stratum": "not_used"
+  },
+  "R010": {
+   "atlas_id": "STA-00569",
+   "key": "MED:37143153",
+   "stratum": "raw"
+  },
+  "R011": {
+   "atlas_id": "STA-02277",
+   "key": "MED:40669448",
+   "stratum": "unclear"
+  },
+  "R012": {
+   "atlas_id": "STA-04399",
+   "key": "MED:42946752",
+   "stratum": "processed"
+  },
+  "R013": {
+   "atlas_id": "STA-06078",
+   "key": "MED:41034991",
+   "stratum": "public_reuse"
+  },
+  "R014": {
+   "atlas_id": "STA-00912",
+   "key": "MED:38152123",
+   "stratum": "raw"
+  },
+  "R015": {
+   "atlas_id": "STA-01837",
+   "key": "MED:40025504",
+   "stratum": "public_reuse"
+  },
+  "R016": {
+   "atlas_id": "STA-00145",
+   "key": "MED:34491200",
+   "stratum": "not_used"
+  },
+  "R017": {
+   "atlas_id": "STA-03696",
+   "key": "MED:42244999",
+   "stratum": "processed"
+  },
+  "R018": {
+   "atlas_id": "STA-07268",
+   "key": "DOI:10.6019/s-biad4174",
+   "stratum": "raw"
+  },
+  "R019": {
+   "atlas_id": "STA-03827",
+   "key": "MED:42374471",
+   "stratum": "controlled"
+  },
+  "R020": {
+   "atlas_id": "STA-03031",
+   "key": "MED:41571092",
+   "stratum": "on_request"
+  },
+  "R021": {
+   "atlas_id": "STA-04728",
+   "key": "PPR:PPR1214816",
+   "stratum": "unclear"
+  },
+  "R022": {
+   "atlas_id": "STA-01385",
+   "key": "MED:39233694",
+   "stratum": "public_reuse"
+  },
+  "R023": {
+   "atlas_id": "STA-06226",
+   "key": "MED:41524472",
+   "stratum": "raw"
+  },
+  "R024": {
+   "atlas_id": "STA-05937",
+   "key": "MED:40307555",
+   "stratum": "raw"
+  },
+  "R025": {
+   "atlas_id": "STA-02608",
+   "key": "MED:41088355",
+   "stratum": "controlled"
+  },
+  "R026": {
+   "atlas_id": "STA-04539",
+   "key": "PPR:PPR1008075",
+   "stratum": "public_reuse"
+  },
+  "R027": {
+   "atlas_id": "STA-05110",
+   "key": "PMC:PMC13802649",
+   "stratum": "unclear"
+  },
+  "R028": {
+   "atlas_id": "STA-00292",
+   "key": "MED:35794482",
+   "stratum": "raw"
+  },
+  "R029": {
+   "atlas_id": "STA-01496",
+   "key": "MED:39438660",
+   "stratum": "not_deposited"
+  },
+  "R030": {
+   "atlas_id": "STA-06806",
+   "key": "MED:43080882",
+   "stratum": "not_used"
+  },
+  "R031": {
+   "atlas_id": "STA-06391",
+   "key": "MED:42065235",
+   "stratum": "unclear"
+  },
+  "R032": {
+   "atlas_id": "STA-02332",
+   "key": "MED:40746376",
+   "stratum": "public_reuse"
+  },
+  "R033": {
+   "atlas_id": "STA-05309",
+   "key": "PPR:PPR715774",
+   "stratum": "unclear"
+  },
+  "R034": {
+   "atlas_id": "STA-01702",
+   "key": "MED:39779856",
+   "stratum": "raw"
+  },
+  "R035": {
+   "atlas_id": "STA-00068",
+   "key": "MED:33211879",
+   "stratum": "not_used"
+  },
+  "R036": {
+   "atlas_id": "STA-04037",
+   "key": "MED:42586974",
+   "stratum": "processed"
+  },
+  "R037": {
+   "atlas_id": "STA-05162",
+   "key": "PPR:PPR410007",
+   "stratum": "unclear"
+  },
+  "R038": {
+   "atlas_id": "STA-00630",
+   "key": "MED:37349587",
+   "stratum": "not_deposited"
+  },
+  "R039": {
+   "atlas_id": "STA-06630",
+   "key": "MED:42723078",
+   "stratum": "public_reuse"
+  },
+  "R040": {
+   "atlas_id": "STA-02119",
+   "key": "MED:40449655",
+   "stratum": "raw"
+  },
+  "R041": {
+   "atlas_id": "STA-05210",
+   "key": "PPR:PPR553003",
+   "stratum": "not_deposited"
+  },
+  "R042": {
+   "atlas_id": "STA-03472",
+   "key": "MED:42026061",
+   "stratum": "raw"
+  },
+  "R043": {
+   "atlas_id": "STA-00784",
+   "key": "MED:37846051",
+   "stratum": "public_reuse"
+  },
+  "R044": {
+   "atlas_id": "STA-05509",
+   "key": "PPR:PPR989768",
+   "stratum": "unclear"
+  },
+  "R045": {
+   "atlas_id": "STA-02796",
+   "key": "MED:41319863",
+   "stratum": "not_deposited"
+  },
+  "R046": {
+   "atlas_id": "STA-06841",
+   "key": "MED:43089391",
+   "stratum": "not_used"
+  },
+  "R047": {
+   "atlas_id": "STA-02334",
+   "key": "MED:40748756",
+   "stratum": "processed"
+  },
+  "R048": {
+   "atlas_id": "STA-00760",
+   "key": "MED:37756581",
+   "stratum": "controlled"
+  },
+  "R049": {
+   "atlas_id": "STA-05064",
+   "key": "PPR:PPR1347332",
+   "stratum": "unclear"
+  },
+  "R050": {
+   "atlas_id": "STA-02827",
+   "key": "MED:41353272",
+   "stratum": "raw"
+  },
+  "R051": {
+   "atlas_id": "STA-03038",
+   "key": "MED:41576946",
+   "stratum": "not_used"
+  },
+  "R052": {
+   "atlas_id": "STA-02771",
+   "key": "MED:41290702",
+   "stratum": "raw"
+  },
+  "R053": {
+   "atlas_id": "STA-00939",
+   "key": "MED:38219867",
+   "stratum": "not_deposited"
+  },
+  "R054": {
+   "atlas_id": "STA-01110",
+   "key": "MED:38646654",
+   "stratum": "not_used"
+  },
+  "R055": {
+   "atlas_id": "STA-06302",
+   "key": "MED:41758082",
+   "stratum": "raw"
+  },
+  "R056": {
+   "atlas_id": "STA-00431",
+   "key": "MED:36516760",
+   "stratum": "processed"
+  },
+  "R057": {
+   "atlas_id": "STA-05231",
+   "key": "PPR:PPR580064",
+   "stratum": "on_request"
+  },
+  "R058": {
+   "atlas_id": "STA-01323",
+   "key": "MED:39117688",
+   "stratum": "controlled"
+  },
+  "R059": {
+   "atlas_id": "STA-04978",
+   "key": "PPR:PPR1303995",
+   "stratum": "public_reuse"
+  },
+  "R060": {
+   "atlas_id": "STA-04555",
+   "key": "PPR:PPR1020022",
+   "stratum": "unclear"
+  },
+  "R061": {
+   "atlas_id": "STA-05768",
+   "key": "MED:39097734",
+   "stratum": "on_request"
+  },
+  "R062": {
+   "atlas_id": "STA-03348",
+   "key": "MED:41916292",
+   "stratum": "controlled"
+  },
+  "R063": {
+   "atlas_id": "STA-01778",
+   "key": "MED:39927460",
+   "stratum": "not_deposited"
+  },
+  "R064": {
+   "atlas_id": "STA-03525",
+   "key": "MED:42081559",
+   "stratum": "not_used"
+  },
+  "R065": {
+   "atlas_id": "STA-03265",
+   "key": "MED:41820442",
+   "stratum": "processed"
+  },
+  "R066": {
+   "atlas_id": "STA-02683",
+   "key": "MED:41194133",
+   "stratum": "public_reuse"
+  },
+  "R067": {
+   "atlas_id": "STA-02681",
+   "key": "MED:41193846",
+   "stratum": "raw"
+  },
+  "R068": {
+   "atlas_id": "STA-03026",
+   "key": "MED:41564380",
+   "stratum": "not_deposited"
+  },
+  "R069": {
+   "atlas_id": "STA-02757",
+   "key": "MED:41276707",
+   "stratum": "processed"
+  },
+  "R070": {
+   "atlas_id": "STA-02111",
+   "key": "MED:40442104",
+   "stratum": "controlled"
+  },
+  "R071": {
+   "atlas_id": "STA-06220",
+   "key": "MED:41505555",
+   "stratum": "raw"
+  },
+  "R072": {
+   "atlas_id": "STA-04614",
+   "key": "PPR:PPR1073929",
+   "stratum": "controlled"
+  },
+  "R073": {
+   "atlas_id": "STA-04132",
+   "key": "MED:42660902",
+   "stratum": "controlled"
+  },
+  "R074": {
+   "atlas_id": "STA-03407",
+   "key": "MED:41963321",
+   "stratum": "raw"
+  },
+  "R075": {
+   "atlas_id": "STA-03844",
+   "key": "MED:42393220",
+   "stratum": "raw"
+  },
+  "R076": {
+   "atlas_id": "STA-02585",
+   "key": "MED:41057994",
+   "stratum": "on_request"
+  },
+  "R077": {
+   "atlas_id": "STA-05485",
+   "key": "PPR:PPR977744",
+   "stratum": "unclear"
+  },
+  "R078": {
+   "atlas_id": "STA-01661",
+   "key": "MED:39738101",
+   "stratum": "public_reuse"
+  },
+  "R079": {
+   "atlas_id": "STA-03572",
+   "key": "MED:42120417",
+   "stratum": "processed"
+  },
+  "R080": {
+   "atlas_id": "STA-06076",
+   "key": "MED:41028755",
+   "stratum": "unclear"
+  },
+  "R081": {
+   "atlas_id": "STA-06229",
+   "key": "MED:41533516",
+   "stratum": "raw"
+  },
+  "R082": {
+   "atlas_id": "STA-01446",
+   "key": "MED:39373720",
+   "stratum": "raw"
+  },
+  "R083": {
+   "atlas_id": "STA-04930",
+   "key": "PPR:PPR1281326",
+   "stratum": "not_deposited"
+  },
+  "R084": {
+   "atlas_id": "STA-00422",
+   "key": "MED:36482445",
+   "stratum": "processed"
+  },
+  "R085": {
+   "atlas_id": "STA-05030",
+   "key": "PPR:PPR1330897",
+   "stratum": "not_used"
+  },
+  "R086": {
+   "atlas_id": "STA-04827",
+   "key": "PPR:PPR1232022",
+   "stratum": "raw"
+  },
+  "R087": {
+   "atlas_id": "STA-01853",
+   "key": "MED:40056907",
+   "stratum": "on_request"
+  },
+  "R088": {
+   "atlas_id": "STA-01427",
+   "key": "MED:39329069",
+   "stratum": "raw"
+  },
+  "R089": {
+   "atlas_id": "STA-00094",
+   "key": "MED:33748804",
+   "stratum": "on_request"
+  },
+  "R090": {
+   "atlas_id": "STA-02737",
+   "key": "MED:41258098",
+   "stratum": "controlled"
+  },
+  "R091": {
+   "atlas_id": "STA-05920",
+   "key": "MED:40214214",
+   "stratum": "raw"
+  },
+  "R092": {
+   "atlas_id": "STA-05959",
+   "key": "MED:40394449",
+   "stratum": "public_reuse"
+  },
+  "R093": {
+   "atlas_id": "STA-00874",
+   "key": "MED:38082331",
+   "stratum": "unclear"
+  },
+  "R094": {
+   "atlas_id": "STA-04887",
+   "key": "PPR:PPR1258419",
+   "stratum": "unclear"
+  },
+  "R095": {
+   "atlas_id": "STA-06325",
+   "key": "MED:41827001",
+   "stratum": "public_reuse"
+  },
+  "R096": {
+   "atlas_id": "STA-02175",
+   "key": "MED:40531624",
+   "stratum": "not_deposited"
+  },
+  "R097": {
+   "atlas_id": "STA-03180",
+   "key": "MED:41720094",
+   "stratum": "raw"
+  },
+  "R098": {
+   "atlas_id": "STA-06503",
+   "key": "MED:42369205",
+   "stratum": "public_reuse"
+  },
+  "R099": {
+   "atlas_id": "STA-01993",
+   "key": "MED:40272979",
+   "stratum": "on_request"
+  },
+  "R100": {
+   "atlas_id": "STA-06762",
+   "key": "MED:43067143",
+   "stratum": "public_reuse"
+  },
+  "R101": {
+   "atlas_id": "STA-05512",
+   "key": "PPR:PPR992953",
+   "stratum": "unclear"
+  },
+  "R102": {
+   "atlas_id": "STA-04833",
+   "key": "PPR:PPR1232753",
+   "stratum": "unclear"
+  },
+  "R103": {
+   "atlas_id": "STA-06593",
+   "key": "MED:42603286",
+   "stratum": "on_request"
+  },
+  "R104": {
+   "atlas_id": "STA-02678",
+   "key": "MED:41193812",
+   "stratum": "processed"
+  },
+  "R105": {
+   "atlas_id": "STA-03449",
+   "key": "MED:42005962",
+   "stratum": "processed"
+  },
+  "R106": {
+   "atlas_id": "STA-01374",
+   "key": "MED:39210068",
+   "stratum": "raw"
+  },
+  "R107": {
+   "atlas_id": "STA-04668",
+   "key": "PPR:PPR1123520",
+   "stratum": "unclear"
+  },
+  "R108": {
+   "atlas_id": "STA-01989",
+   "key": "MED:40265090",
+   "stratum": "on_request"
+  },
+  "R109": {
+   "atlas_id": "STA-02674",
+   "key": "MED:41188622",
+   "stratum": "processed"
+  },
+  "R110": {
+   "atlas_id": "STA-00449",
+   "key": "MED:36604544",
+   "stratum": "raw"
+  },
+  "R111": {
+   "atlas_id": "STA-04224",
+   "key": "MED:42737817",
+   "stratum": "public_reuse"
+  },
+  "R112": {
+   "atlas_id": "STA-03387",
+   "key": "MED:41947460",
+   "stratum": "unclear"
+  },
+  "R113": {
+   "atlas_id": "STA-05120",
+   "key": "PPR:PPR163792",
+   "stratum": "unclear"
+  },
+  "R114": {
+   "atlas_id": "STA-01891",
+   "key": "MED:40102027",
+   "stratum": "not_deposited"
+  },
+  "R115": {
+   "atlas_id": "STA-03601",
+   "key": "MED:42143021",
+   "stratum": "raw"
+  },
+  "R116": {
+   "atlas_id": "STA-05096",
+   "key": "PPR:PPR1360531",
+   "stratum": "unclear"
+  },
+  "R117": {
+   "atlas_id": "STA-07273",
+   "key": "MED:35852797",
+   "stratum": "raw"
+  },
+  "R118": {
+   "atlas_id": "STA-01362",
+   "key": "MED:39190487",
+   "stratum": "raw"
+  },
+  "R119": {
+   "atlas_id": "STA-00501",
+   "key": "MED:36853708",
+   "stratum": "processed"
+  },
+  "R120": {
+   "atlas_id": "STA-02337",
+   "key": "MED:40750693",
+   "stratum": "controlled"
+  }
+ }
+}
