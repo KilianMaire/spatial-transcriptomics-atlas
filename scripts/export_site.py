@@ -46,6 +46,12 @@ for f in sorted(Path(__file__).resolve().parent.parent.glob("data/agents13_depot
     for line in open(f):
         if line.strip():
             d = json.loads(line); deposit[d["key"]] = d
+# statut de dépôt rejugé à la source (data/agents14_statut), appliqué avant plateforme et tissu
+verdicts = {}
+for f in sorted(Path(__file__).resolve().parent.parent.glob("data/agents14_statut/out/batch_*.jsonl")):
+    for line in open(f):
+        if line.strip():
+            d = json.loads(line); verdicts[d["key"]] = d
 out = []
 for r in rows:
     seen, ls = set(), []
@@ -61,7 +67,13 @@ for r in rows:
         "st": r["sample_type"], "prep": r["sample_prep"], "op": r["other_platforms"], "ru": r["reused_datasets"],
         "s": status(r), "cf": r["confidence"], "no": r["notes"], "l": ls,
     })
-    d, o = deposit.get(r["key"]), out[-1]
+    d, o, v = deposit.get(r["key"]), out[-1], verdicts.get(r["key"])
+    if v and v.get("confidence") != "low" and o["s"] not in ("not_used",):
+        o["s"] = v["status"]
+        new = [[x.get("repo"), x.get("accession"), x.get("url"), x.get("content"), 1] for x in v.get("links") or [] if str(x.get("content")).startswith("spatial")]
+        if new:  # les liens spatiaux vérifiés remplacent les anciens ; les autres (scRNA) restent
+            ids = {(x[1] or x[2] or "").upper() for x in new}
+            o["l"] = new + [x for x in o["l"] if not str(x[3]).startswith("spatial") and (x[1] or x[2] or "").upper() not in ids]
     if d and d.get("confidence") != "low" and o["s"] in ("raw", "processed"):
         if not d["own_deposit"]:
             if d.get("confidence") == "high": o["s"] = "public_reuse"

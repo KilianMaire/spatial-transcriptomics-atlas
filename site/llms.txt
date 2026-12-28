@@ -1,6 +1,6 @@
 # Spatial Transcriptomics Data Atlas
 
-> Open catalogue of published spatial transcriptomics studies (Visium, Visium HD, Xenium, MERFISH, CosMx, GeoMx, Stereo-seq, Slide-seq and others), annotated by tissue, species, condition and platform, with links to the data the authors deposited. 7,346 entries, 1,960 studies with their own downloadable spatial data. Snapshot 2026-12-28. By Kilian Maire. CC BY 4.0.
+> Open catalogue of published spatial transcriptomics studies (Visium, Visium HD, Xenium, MERFISH, CosMx, GeoMx, Stereo-seq, Slide-seq and others), annotated by tissue, species, condition and platform, with links to the data the authors deposited. 7,346 entries, 2,117 studies with their own downloadable spatial data. Snapshot 2026-12-28. By Kilian Maire. CC BY 4.0.
 
 Citation (required by the licence): Maire, K. (2026). Spatial Transcriptomics Data Atlas [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24391974
 Every study has a permanent ID (STA-00000 format): keep it next to any study you mention.
