@@ -63,7 +63,7 @@ Licence of the annotations: CC BY 4.0. Rights holder: KIMA Holding. Each linked 
 Candidate papers were retrieved from Europe PMC full text, bioRxiv and medRxiv; NCBI GEO series are attached to them.
 Each paper was read by a language-model agent, which recorded the fields below and checked repository file lists for
 deposited spatial data. Preprints and their published versions are grouped as one study. Fields were extracted
-automatically: verify the data links before relying on them.
+automatically: verify the data links before relying on them. No human has validated the annotations. Deposit statuses\nthat disagreed with repository file listings or data availability statements were judged again against the source by\nlanguage-model agents; records with no readable repository and no accessible statement keep their first reading.
 
 `platforms`, `tissue` and `species` describe the study, including public datasets it reused.
 `deposited_platforms`, `deposited_tissues` and `deposited_species`, when present, describe only the data the authors
