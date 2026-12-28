@@ -1,6 +1,42 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://spatial.kilianmaire.com/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-brain</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-lung</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-skin</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-liver</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/xenium-brain</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/merfish-brain</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-heart</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/geomx-lung</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-kidney</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/geomx-brain</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-breast</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-colon</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-pancreas</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/xenium-lung</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/xenium-skin</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/geomx-skin</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/stereo-seq-brain</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/geomx-liver</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-skeletal-muscle</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-bone</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-ovary</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/slide-seq-brain</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-head-neck</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/xenium-kidney</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-lymph-node</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/cosmx-brain</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/xenium-colon</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-small-intestine</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-oral-cavity</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/xenium-liver</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/geomx-kidney</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/geomx-pancreas</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/geomx-colon</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/cosmx-liver</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-prostate</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/datasets/visium-uterus</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/brain</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/breast</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/lung</loc><lastmod>2026-12-18</lastmod></url>
@@ -20,8 +56,8 @@
   <url><loc>https://spatial.kilianmaire.com/tissue/small-intestine</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/oral-cavity</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/uterus</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://spatial.kilianmaire.com/tissue/blood-vessel</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/bone</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/tissue/blood-vessel</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/bladder</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/skeletal-muscle</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/plant</loc><lastmod>2026-12-18</lastmod></url>
@@ -29,8 +65,8 @@
   <url><loc>https://spatial.kilianmaire.com/tissue/joint</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/eye</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/bone-marrow</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://spatial.kilianmaire.com/tissue/spleen</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/blood</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/tissue/spleen</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/cervix</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/tonsil</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/tissue/placenta</loc><lastmod>2026-12-18</lastmod></url>
@@ -50,8 +86,8 @@
   <url><loc>https://spatial.kilianmaire.com/platform/geomx</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/platform/merfish</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/platform/stereo-seq</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://spatial.kilianmaire.com/platform/cosmx</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/platform/visium-hd</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/platform/cosmx</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/platform/slide-seq</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/platform/seqfish</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/platform/st</loc><lastmod>2026-12-18</lastmod></url>
@@ -1877,4 +1913,12 @@
   <url><loc>https://spatial.kilianmaire.com/study/med-43176632</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/study/med-43167892</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://spatial.kilianmaire.com/study/med-43169922</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/guides/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/guides/what-is-spatial-transcriptomics</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/guides/spatial-transcriptomics-platforms</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/guides/spatial-transcriptomics-datasets</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/guides/spatial-transcriptomics-analysis-tools</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/guides/ffpe-spatial-transcriptomics</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/guides/spatial-transcriptomics-in-numbers</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://spatial.kilianmaire.com/guides/spatial-transcriptomics-mcp</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>

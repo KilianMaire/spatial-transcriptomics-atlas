@@ -1,0 +1,103 @@
+{
+ "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+ "name": "spatial-transcriptomics-atlas",
+ "version": "1.0.0",
+ "description": "Search published spatial transcriptomics studies and find their public datasets by tissue, platform and species.",
+ "author": {
+  "name": "Kilian Maire",
+  "email": "kilianmaire@biotraxion.com",
+  "url": "https://kilianmaire.com"
+ },
+ "homepage": "https://spatial.kilianmaire.com",
+ "license": "CC-BY-4.0",
+ "keywords": [
+  "spatial transcriptomics",
+  "datasets",
+  "Visium",
+  "Xenium",
+  "MERFISH",
+  "CosMx",
+  "bioinformatics"
+ ],
+ "extensions": {
+  "com.openai": {
+   "interface": {
+    "displayName": "Spatial Transcriptomics Atlas",
+    "shortDescription": "Find public spatial datasets",
+    "longDescription": "Search thousands of published spatial transcriptomics studies (Visium, Xenium, MERFISH, CosMx, GeoMx, Stereo-seq and others), annotated by tissue, species, condition, platform and sample preparation, with links to the data the authors deposited. For researchers looking for reference or re-analysis datasets. Records were extracted by language model agents: check the data links before relying on them. Read-only, no account. CC BY 4.0.",
+    "developerName": "Kilian Maire",
+    "category": "Education & Research",
+    "capabilities": [
+     "Search studies",
+     "Get a study record",
+     "List filter values"
+    ],
+    "websiteURL": "https://spatial.kilianmaire.com",
+    "supportURL": "https://spatial.kilianmaire.com/support",
+    "privacyPolicyURL": "https://spatial.kilianmaire.com/privacy",
+    "termsOfServiceURL": "https://spatial.kilianmaire.com/terms",
+    "defaultPrompt": [
+     "Which public Xenium datasets exist for human breast cancer, with raw files?",
+     "Find mouse brain Stereo-seq studies since 2025 with accessions.",
+     "How many lung studies used Visium HD and CosMx?"
+    ],
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png"
+   },
+   "review": {
+    "commerce": false,
+    "test_cases": {
+     "positive": [
+      {
+       "description": "Search with filters",
+       "prompt": "Find human breast Xenium studies with raw data.",
+       "tools_triggered": "search_studies",
+       "expected_behavior": "Returns matching studies with atlas IDs (STA-\u2026) and data links."
+      },
+      {
+       "description": "Full record by atlas ID",
+       "prompt": "Show the atlas record STA-00560.",
+       "tools_triggered": "get_study",
+       "expected_behavior": "Returns the record: title, DOI 10.3389/fbinf.2023.1144266, data status 'not_used'."
+      },
+      {
+       "description": "Full record by DOI",
+       "prompt": "What does the atlas say about DOI 10.3389/fbinf.2023.1144266?",
+       "tools_triggered": "get_study",
+       "expected_behavior": "Returns the same record, STA-00560."
+      },
+      {
+       "description": "Valid filter values",
+       "prompt": "Which tissues and platforms can I filter the atlas by?",
+       "tools_triggered": "list_facets",
+       "expected_behavior": "Returns counts per tissue and platform."
+      },
+      {
+       "description": "Recent studies",
+       "prompt": "List mouse brain Stereo-seq studies published since 2025.",
+       "tools_triggered": "search_studies",
+       "expected_behavior": "Returns studies from 2025 or later with atlas IDs."
+      }
+     ],
+     "negative": [
+      {
+       "description": "Wet lab protocol question, not a study search",
+       "prompt": "How do I fix tissue in formalin?"
+      },
+      {
+       "description": "Request to run an analysis on the user's own data",
+       "prompt": "Cluster my Visium count matrix."
+      },
+      {
+       "description": "Unrelated request",
+       "prompt": "Write an email to my landlord."
+      }
+     ]
+    }
+   },
+   "publication": {
+    "release_notes": "First version: three read-only tools over the public atlas."
+   }
+  }
+ }
+}

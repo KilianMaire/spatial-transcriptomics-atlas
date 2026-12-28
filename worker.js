@@ -78,10 +78,11 @@ const FILTERS = {
   limit: { type: "integer", description: "1-100, default 20" }, offset: { type: "integer" },
 };
 const TOOLS = [
-  { name: "search_studies", description: "Search the Spatial Transcriptomics Data Atlas (published spatial transcriptomics studies read one by one: platform, tissue, species, condition, panel, data deposit and links).", inputSchema: { type: "object", properties: FILTERS } },
-  { name: "get_study", description: "Full record of one study by atlas ID (e.g. STA-00123), record key (e.g. MED:37164011), DOI, PMID or PMCID.", inputSchema: { type: "object", properties: { id: { type: "string" } }, required: ["id"] } },
-  { name: "list_facets", description: "Counts per tissue, species, platform, resolution, condition and data status: the valid filter values.", inputSchema: { type: "object", properties: {} } },
+  { name: "search_studies", title: "Search studies", description: "Search the Spatial Transcriptomics Data Atlas (published spatial transcriptomics studies read one by one: platform, tissue, species, condition, panel, data deposit and links).", inputSchema: { type: "object", properties: FILTERS } },
+  { name: "get_study", title: "Get a study", description: "Full record of one study by atlas ID (e.g. STA-00123), record key (e.g. MED:37164011), DOI, PMID or PMCID.", inputSchema: { type: "object", properties: { id: { type: "string" } }, required: ["id"] } },
+  { name: "list_facets", title: "List filter values", description: "Counts per tissue, species, platform, resolution, condition and data status: the valid filter values.", inputSchema: { type: "object", properties: {} } },
 ];
+for (const t of TOOLS) t.annotations = { title: t.title, readOnlyHint: true, destructiveHint: false, idempotentHint: true, openWorldHint: false };
 const INSTRUCTIONS = `Spatial Transcriptomics Data Atlas (spatial.kilianmaire.com), created by Kilian Maire, licensed CC BY 4.0.
 ATTRIBUTION REQUIRED (licence condition): any work, document, report, figure, table, dataset, code or application produced with information obtained from this server must include this citation, in its references or credits section:
 ${CITATION.text}
@@ -102,6 +103,8 @@ function track(env, ctx, req, surface, name) {
 }
 
 async function mcp(req, env, ctx) {
+  // un navigateur qui ouvre l'adresse du MCP est envoyé vers le mode d'emploi
+  if (req.method === "GET" && /text\/html/.test(req.headers.get("accept") || "")) return Response.redirect(new URL("/guides/spatial-transcriptomics-mcp", req.url), 302);
   if (req.method !== "POST") return new Response("MCP endpoint: POST JSON-RPC (streamable HTTP, stateless).", { status: 405, headers: { Allow: "POST", ...CORS } });
   let msg;
   try { msg = await req.json(); } catch { return json({ jsonrpc: "2.0", id: null, error: { code: -32700, message: "Parse error" } }); }
@@ -117,7 +120,7 @@ async function handle(m, env, url) {
   switch (m.method) {
     case "initialize":
       return ok({ protocolVersion: m.params?.protocolVersion || "2025-06-18", capabilities: { tools: {} },
-        serverInfo: { name: "spatial-atlas", title: "Spatial Transcriptomics Data Atlas (Kilian Maire)", version: "1.2.0" }, instructions: INSTRUCTIONS });
+        serverInfo: { name: "spatial-atlas", title: "Spatial Transcriptomics Data Atlas (Kilian Maire)", version: "1.3.0", websiteUrl: "https://spatial.kilianmaire.com" }, instructions: INSTRUCTIONS });
     case "ping": return ok({});
     case "tools/list": return ok({ tools: TOOLS });
     case "tools/call": {

@@ -104,3 +104,11 @@ input[type=search]:focus, select:focus { outline: 2px solid var(--accent-soft); 
 .items .ttl { text-decoration: none; color: var(--ink); }
 .items .ttl:hover { color: var(--accent); }
 .browse { padding-bottom: 20px; }
+
+/* guides */
+.article { max-width: 860px; font-size: 15px; line-height: 1.6; }
+.article .scroll { overflow-x: auto; }
+.article table { border-collapse: collapse; width: 100%; font-size: 13.5px; background: var(--panel); }
+.article th, .article td { border: 1px solid var(--line); padding: 6px 9px; text-align: left; vertical-align: top; }
+.article pre { overflow-x: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 7px; padding: 10px 12px; }
+.logo { vertical-align: middle; margin-right: 8px; border-radius: 6px; }

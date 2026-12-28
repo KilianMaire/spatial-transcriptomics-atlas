@@ -7,9 +7,13 @@ import html
 import json
 import re
 import shutil
+import sys
 from collections import Counter
 from pathlib import Path
 from urllib.parse import quote
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import guides  # noqa: E402
 
 SITE = Path(__file__).resolve().parent.parent / "site"
 URL = "https://spatial.kilianmaire.com"
@@ -17,7 +21,7 @@ NAME = "Spatial Transcriptomics Data Atlas"
 STATUS = {"raw": "Raw data", "processed": "Processed only", "controlled": "Controlled access", "on_request": "On request",
           "not_deposited": "Not deposited", "unclear": "Unclear", "public_reuse": "Re-analysis only", "not_used": "Mention only"}
 TISSUE = {"head_neck": "Head and neck", "embryo_whole": "Whole embryo", "multi_organ": "Multi-organ"}
-MIN_TISSUE, MIN_PLATFORM = 5, 10
+MIN_TISSUE, MIN_PLATFORM, MIN_COMBO = 5, 10, 15
 e = html.escape
 
 
@@ -42,7 +46,20 @@ def link(l):
     return f'<a href="{e(href)}" rel="noopener">{label}</a>' if href and re.match(r"https?://", href) else f"<span>{label}</span>"
 
 
-def page(path, title, desc, body, gen):
+PERSON = {"@type": "Person", "name": "Kilian Maire", "url": "https://kilianmaire.com"}
+NAV = '<p class="crumb"><a href="/"><img class="logo" src="/icon-512.png" alt="" width="20" height="20">' + NAME + '</a> · <a href="/guides/">Guides</a> · <a href="/#api">API &amp; MCP</a></p>'
+
+
+def ld(*items):
+    return "".join('<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", **i}, ensure_ascii=False).replace("</", "<\\/") + "</script>\n" for i in items)
+
+
+def breadcrumbs(*steps):
+    return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i, "name": name, "item": f"{URL}/{path}"}
+                                                          for i, (name, path) in enumerate([(NAME, "")] + list(steps), 1)]}
+
+
+def page(path, title, desc, body, gen, data=""):
     canon = f"{URL}/{path}"
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -58,11 +75,16 @@ def page(path, title, desc, body, gen):
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(desc)}">
 <meta name="author" content="Kilian Maire">
+<meta property="og:image" content="{URL}/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
 <link rel="stylesheet" href="/style.css">
+{data}
 </head>
 <body>
 <header class="top"><div class="wrap">
-<p class="crumb"><a href="/">{NAME}</a></p>
+{NAV}
 {body}
 <footer class="wrap foot">
   <p>Built by <a href="https://kilianmaire.com"><strong>Kilian Maire</strong></a>. Studies were found in Europe PMC full text and NCBI GEO, then each paper was read by a language-model agent, which recorded the tissue, platform and samples and checked the repositories for deposited spatial data.</p>
@@ -87,8 +109,47 @@ def item(r):
             + (f'<div class="dl">{"".join(link(l) for l in sp)}</div>' if sp else "") + "</li>")
 
 
-def listing(kind, key, label, rows, other, other_folder, known, gen):
+def facts(have):
+    """Phrases propres à la sélection, calculées sur les études avec données déposées."""
+    if not have: return ""
+    repos = Counter(x for r in have for x in {l[0] for l in r["l"] if str(l[3]).startswith("spatial") and l[0]})
+    prep = Counter(r["prep"] for r in have if r["prep"])
+    out = []
+    if repos: out.append("Most frequent repositories: " + ", ".join(f"{e(k)} ({n(v)})" for k, v in repos.most_common(3)) + ".")
+    ffpe = prep["FFPE"] + prep["both"]
+    if prep: out.append(f"{n(ffpe)} of {n(sum(prep.values()))} studies with a reported preparation include FFPE material.")
+    recent = sum((r["y"] or 0) >= 2025 for r in have)
+    out.append(f"{n(recent)} were published in 2025 or later.")
+    return "<p>" + " ".join(out) + "</p>"
+
+
+def combo(plat, tis, rows, gen):
+    """Page « jeux de données <plateforme> <tissu> »."""
+    have = sorted((r for r in rows if r["s"] in ("raw", "processed")), key=lambda r: -(r["y"] or 0))
+    raw = sum(r["s"] == "raw" for r in have)
+    t = pretty(tis).lower()
+    path = f"datasets/{slug(plat)}-{slug(tis)}"
+    h1 = f"{plat} {t} spatial transcriptomics datasets"
+    desc = f"{n(len(have))} public {plat} spatial transcriptomics datasets on {t} ({n(raw)} with raw data), with direct download links and atlas IDs."
+    body = f"""<h1>{e(h1)}</h1>
+<p class="lede">{n(len(have))} published studies profiled {e(t)} with {e(plat)} and deposited spatial data: {n(raw)} with raw instrument files, {n(len(have) - raw)} with processed matrices or objects only.</p>
+</div></header>
+<main class="wrap page">
+{facts(have)}
+<p><a class="btn" href="/tissue/{slug(tis)}">All {e(t)} studies</a> <a class="btn" href="/platform/{slug(plat)}">All {e(plat)} studies</a> <a class="btn" href="/api/studies?tissue={quote(tis)}&amp;platform={quote(plat)}&amp;status=raw,processed">JSON (API)</a></p>
+<ul class="items">
+{chr(10).join(item(r) for r in have)}
+</ul>
+</main>"""
+    data = ld(breadcrumbs((f"{pretty(tis)} studies", f"tissue/{slug(tis)}"), (h1, path)),
+              {"@type": "Dataset", "name": h1, "description": desc, "url": f"{URL}/{path}", "license": "https://creativecommons.org/licenses/by/4.0/",
+               "creator": PERSON, "dateModified": gen, "isPartOf": f"{URL}/"})
+    return page(path, f"{h1} | Atlas", desc, body, gen, data)
+
+
+def listing(kind, key, label, rows, other, other_folder, known, gen, extra=""):
     """Page d'un tissu ou d'une plateforme : chiffres, répartition, études avec données déposées."""
+    rows = [r for r in rows if r["s"] != "not_used"]
     have = sorted((r for r in rows if r["s"] in ("raw", "processed")), key=lambda r: -(r["y"] or 0))
     raw = sum(r["s"] == "raw" for r in have)
     what = f"{label} spatial transcriptomics" if kind == "tissue" else f"{label} spatial transcriptomics"
@@ -104,16 +165,21 @@ def listing(kind, key, label, rows, other, other_folder, known, gen):
 {chips(other, other_folder, known)}
 <h2>Species</h2>
 <p class="chips">{"".join(f"<span>{e(k.capitalize())} <b>{n(v)}</b></span>" for k, v in Counter(s for r in rows for s in r["sp"]).most_common(10))}</p>
-<p><a class="btn" href="/#{hashkey}={quote(key)}">Open all {n(len(rows))} studies in the interactive atlas</a> <a class="btn" href="/api/studies?{'tissue' if kind == 'tissue' else 'platform'}={quote(key)}&amp;status=raw,processed">Same list as JSON (API)</a></p>
+{facts(have)}
+{extra}
+<p><a class="btn" href="/#{hashkey}={quote(key)}">Open in the interactive atlas</a> <a class="btn" href="/api/studies?{'tissue' if kind == 'tissue' else 'platform'}={quote(key)}&amp;status=raw,processed">Same list as JSON (API)</a></p>
 <h2>Studies with downloadable spatial data ({n(len(have))})</h2>
 <ul class="items">
 {chr(10).join(item(r) for r in have)}
 </ul>
 </main>"""
-    return page(f"{kind}/{slug(key)}", f"{h1} | {NAME}", desc, body, gen)
+    path = f"{kind}/{slug(key)}"
+    data = ld(breadcrumbs((h1, path)), {"@type": "Dataset", "name": h1, "description": desc, "url": f"{URL}/{path}",
+                                        "license": "https://creativecommons.org/licenses/by/4.0/", "creator": PERSON, "dateModified": gen, "isPartOf": f"{URL}/"})
+    return page(path, f"{h1} | {NAME}", desc, body, gen, data)
 
 
-def study(r, tis, pls, gen):
+def study(r, tis, pls, gen, related=()):
     sp = [l for l in r["l"] if str(l[3]).startswith("spatial")]
     oth = [l for l in r["l"] if not str(l[3]).startswith("spatial")]
     dd = lambda k, v: f"<div><dt>{k}</dt><dd>{e(str(v))}</dd></div>" if v else ""
@@ -140,8 +206,15 @@ def study(r, tis, pls, gen):
 {f'<div class="wide"><dt>Curation note</dt><dd>{e(r["no"])}</dd></div>' if r["no"] else ""}
 </dl>
 <p><a class="btn" href="/#q={quote(r['doi'] or r['pmid'] or r['t'][:60])}">Open in the interactive atlas</a> <a class="btn" href="/api/studies/{quote(r['k'], safe='')}">This record as JSON (API)</a></p>
+{'<h2>Related studies with data</h2><ul class="items">' + "".join(item(x) for x in related) + "</ul>" if related else ""}
 </main>"""
-    return page(f"study/{slug(r['k'])}", f"{r['t'][:110]} | {NAME}", desc[:300], body, gen)
+    path = f"study/{slug(r['k'])}"
+    art = {"@type": "ScholarlyArticle", "headline": r["t"][:250], "name": r["t"]}
+    if r["doi"]: art["identifier"], art["sameAs"] = f"doi:{r['doi']}", f"https://doi.org/{r['doi']}"
+    if r["j"]: art["isPartOf"] = {"@type": "Periodical", "name": r["j"]}
+    if r["y"]: art["datePublished"] = str(r["y"])
+    data = ld(breadcrumbs((r["t"][:100], path)), {"@type": "WebPage", "url": f"{URL}/{path}", "name": r["t"], "about": art})
+    return page(path, f"{r['t'][:110]} | {NAME}", desc[:300], body, gen, data)
 
 
 CSS = """
@@ -169,22 +242,44 @@ def main():
     ct, cp = Counter(t for r in S for t in tissues(r)), Counter(p for r in S for p in platforms(r))
     tis, pls = {t for t, v in ct.items() if v >= MIN_TISSUE}, {p for p, v in cp.items() if v >= MIN_PLATFORM}
     assert len({slug(p) for p in pls}) == len(pls)
-    for f in ("tissue", "platform", "study"):
+    for f in ("tissue", "platform", "study", "datasets", "guides"):
         if (SITE / f).exists(): shutil.rmtree(SITE / f)
         (SITE / f).mkdir()
     paths = []
+    combos = {}
+    for r in S:
+        if r["s"] in ("raw", "processed"):
+            for p in platforms(r):
+                for t in tissues(r):
+                    if p in pls and t in tis and t != "multi_organ": combos.setdefault((p, t), []).append(r)
+    combos = {k: v for k, v in sorted(combos.items(), key=lambda kv: -len(kv[1])) if len(v) >= MIN_COMBO}
+    for (p, t), rows in combos.items():
+        (SITE / "datasets" / f"{slug(p)}-{slug(t)}.html").write_text(combo(p, t, rows, gen))
+        paths.append(f"datasets/{slug(p)}-{slug(t)}")
+
+    def links_to(pick):
+        a = "".join(f'<a href="/datasets/{slug(p)}-{slug(t)}">{e(p)} {e(pretty(t).lower())} <b>{n(len(v))}</b></a>' for (p, t), v in combos.items() if pick(p, t))
+        return f'<h2>Datasets by platform and tissue</h2>\n<p class="chips">{a}</p>' if a else ""
+
     for t in sorted(tis, key=lambda t: -ct[t]):
         rows = [r for r in S if t in tissues(r)]
-        (SITE / "tissue" / f"{slug(t)}.html").write_text(listing("tissue", t, pretty(t), rows, Counter(p for r in rows for p in platforms(r)), "platform", pls, gen))
+        (SITE / "tissue" / f"{slug(t)}.html").write_text(listing("tissue", t, pretty(t), rows, Counter(p for r in rows for p in platforms(r)), "platform", pls, gen, links_to(lambda p, x: x == t)))
         paths.append(f"tissue/{slug(t)}")
     for p in sorted(pls, key=lambda p: -cp[p]):
         rows = [r for r in S if p in r["pl"]]
-        (SITE / "platform" / f"{slug(p)}.html").write_text(listing("platform", p, p, rows, Counter(t for r in rows for t in tissues(r)), "tissue", tis, gen))
+        (SITE / "platform" / f"{slug(p)}.html").write_text(listing("platform", p, p, rows, Counter(t for r in rows for t in tissues(r)), "tissue", tis, gen, links_to(lambda x, t: x == p)))
         paths.append(f"platform/{slug(p)}")
+    groups = {}
+    have = sorted((r for r in S if r["s"] in ("raw", "processed")), key=lambda r: (-(r["y"] or 0), r["k"]))
+    for r in have: groups.setdefault((r["mp"], r["ti"]), []).append(r)
     for r in S:
         if r["s"] in ("raw", "processed"):
-            (SITE / "study" / f"{slug(r['k'])}.html").write_text(study(r, tis, pls, gen))
+            g = groups[(r["mp"], r["ti"])]
+            i = g.index(r)
+            rel = [x for x in (g[i + 1:] + g[:i]) if x is not r][:5]
+            (SITE / "study" / f"{slug(r['k'])}.html").write_text(study(r, tis, pls, gen, rel))
             paths.append(f"study/{slug(r['k'])}")
+    paths += guides.build(S, gen, page, ld, breadcrumbs, PERSON, len(combos))
     (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                       + "".join(f"  <url><loc>{URL}/{p}</loc><lastmod>{gen}</lastmod></url>\n" for p in [""] + paths) + "</urlset>\n")
     browse = ('<!-- BROWSE:start -->\n<section class="wrap browse" id="browse">\n  <h2>Browse by tissue</h2>\n  ' + chips(Counter({t: ct[t] for t in tis}), "tissue", tis)

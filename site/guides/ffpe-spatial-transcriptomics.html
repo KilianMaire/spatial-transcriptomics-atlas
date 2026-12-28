@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spatial transcriptomics on FFPE tissue</title>
+<meta name="description" content="Which platforms are used on FFPE samples, how often, and where to find FFPE spatial transcriptomics datasets.">
+<link rel="canonical" href="https://spatial.kilianmaire.com/guides/ffpe-spatial-transcriptomics">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spatial Transcriptomics Data Atlas">
+<meta property="og:url" content="https://spatial.kilianmaire.com/guides/ffpe-spatial-transcriptomics">
+<meta property="og:title" content="Spatial transcriptomics on FFPE tissue">
+<meta property="og:description" content="Which platforms are used on FFPE samples, how often, and where to find FFPE spatial transcriptomics datasets.">
+<meta name="author" content="Kilian Maire">
+<meta property="og:image" content="https://spatial.kilianmaire.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Spatial Transcriptomics Data Atlas", "item": "https://spatial.kilianmaire.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://spatial.kilianmaire.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Spatial transcriptomics on FFPE tissue", "item": "https://spatial.kilianmaire.com/guides/ffpe-spatial-transcriptomics"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Spatial transcriptomics on FFPE tissue", "description": "Which platforms are used on FFPE samples, how often, and where to find FFPE spatial transcriptomics datasets.", "url": "https://spatial.kilianmaire.com/guides/ffpe-spatial-transcriptomics", "image": "https://spatial.kilianmaire.com/og.png", "author": {"@type": "Person", "name": "Kilian Maire", "url": "https://kilianmaire.com"}, "datePublished": "2026-12-28", "dateModified": "2026-12-28", "isPartOf": "https://spatial.kilianmaire.com/"}</script>
+
+</head>
+<body>
+<header class="top"><div class="wrap">
+<p class="crumb"><a href="/"><img class="logo" src="/icon-512.png" alt="" width="20" height="20">Spatial Transcriptomics Data Atlas</a> · <a href="/guides/">Guides</a> · <a href="/#api">API &amp; MCP</a></p>
+<h1>Spatial transcriptomics on FFPE tissue</h1>
+<p class="lede">By <a href="https://kilianmaire.com">Kilian Maire</a> · atlas data as of 2026-12-18</p>
+</div></header>
+<main class="wrap page article">
+
+<p>Most clinical archives are formalin fixed, paraffin embedded (FFPE). Among the 2,380 atlas studies that report a sample preparation and generated their own data, 1,349 (57%) include FFPE material.</p>
+<h2>FFPE use by platform</h2>
+<div class="scroll"><table><thead><tr><th>Platform</th><th>Studies with FFPE</th><th>Studies with a reported preparation</th><th>Share</th></tr></thead><tbody><tr><td>Visium</td><td>438</td><td>1,040</td><td>42%</td></tr><tr><td>Visium HD</td><td>80</td><td>114</td><td>70%</td></tr><tr><td>Xenium</td><td>279</td><td>336</td><td>83%</td></tr><tr><td>GeoMx</td><td>500</td><td>527</td><td>95%</td></tr><tr><td>CosMx</td><td>127</td><td>135</td><td>94%</td></tr><tr><td>MERFISH</td><td>26</td><td>124</td><td>21%</td></tr><tr><td>Stereo-seq</td><td>15</td><td>126</td><td>12%</td></tr><tr><td>Slide-seq</td><td>1</td><td>39</td><td>3%</td></tr></tbody></table></div>
+<h2>Vendor support</h2>
+<p>Visium HD, Xenium, CosMx, GeoMx and MERSCOPE list FFPE among supported sample types, and Stereo-seq offers the OMNI solution for FFPE. See the sources on the <a href="/guides/spatial-transcriptomics-platforms">platform comparison</a>.</p>
+<h2>Practical points</h2>
+<ul>
+<li>Test RNA quality on the block before committing a slide.</li>
+<li>Probe based chemistry only sees what the panel or probe set covers.</li>
+<li>Look for FFPE datasets of your tissue first: filter "Sample preparation" in the <a href="/">atlas</a>.</li>
+</ul>
+
+<h2>More guides</h2>
+<ul class="items"><li><a class="ttl" href="/guides/what-is-spatial-transcriptomics">What is spatial transcriptomics?</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-platforms">Spatial transcriptomics platforms compared: Visium, Xenium, CosMx, MERSCOPE, GeoMx, Stereo-seq</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-datasets">Public spatial transcriptomics datasets: where to find and download them</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-analysis-tools">Spatial transcriptomics analysis tools</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-in-numbers">Spatial transcriptomics in numbers: platforms, tissues and data availability</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-mcp">Spatial transcriptomics MCP server for AI assistants</a></li></ul>
+</main>
+<footer class="wrap foot">
+  <p>Built by <a href="https://kilianmaire.com"><strong>Kilian Maire</strong></a>. Studies were found in Europe PMC full text and NCBI GEO, then each paper was read by a language-model agent, which recorded the tissue, platform and samples and checked the repositories for deposited spatial data.</p>
+  <p><strong>Verify before use.</strong> "Raw" means instrument-level spatial files were seen in the repository; "processed" means only matrices or objects (h5ad, RDS). Snapshot: 2026-12-18. Annotations licensed CC BY 4.0, KIMA Holding.</p>
+  <p class="legal-links"><a href="/mentions-legales.html">Mentions légales (FR)</a> · <a href="/cgu.html">Conditions d'utilisation (FR)</a> · <a href="/confidentialite.html">Confidentialité (FR)</a> · <a href="/cookies.html">Cookies (FR)</a></p>
+</footer>
+</body>
+</html>

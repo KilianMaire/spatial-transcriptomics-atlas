@@ -3,32 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spatial Transcriptomics Data Atlas</title>
-<meta name="description" content="A curated, searchable atlas of published spatial transcriptomics studies (Visium, Xenium, MERFISH, CosMx, GeoMx, Stereo-seq...) organised by tissue, with direct links to downloadable data.">
+<title>Spatial Transcriptomics Datasets: Visium, Xenium, MERFISH | Data Atlas</title>
+<meta name="description" content="Search thousands of spatial transcriptomics studies and download public Visium, Visium HD, Xenium, MERFISH, CosMx, GeoMx and Stereo-seq datasets by tissue. Free, with API and MCP.">
 <link rel="canonical" href="https://spatial.kilianmaire.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://spatial.kilianmaire.com/">
 <meta property="og:title" content="Spatial Transcriptomics Data Atlas">
 <meta property="og:description" content="7,264 published spatial transcriptomics studies organised by tissue, platform and species. 1,816 link directly to downloadable spatial data.">
 <meta name="author" content="Kilian Maire">
+<meta property="og:image" content="https://spatial.kilianmaire.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Spatial Transcriptomics Data Atlas","alternateName":"Spatial Transcriptomics Atlas","url":"https://spatial.kilianmaire.com/"}</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Dataset","name":"Spatial Transcriptomics Data Atlas",
 "description":"Curated index of published spatial transcriptomics studies (Visium, Xenium, MERFISH, CosMx, GeoMx, Stereo-seq and others), annotated by tissue, species, condition, platform, resolution and sample preparation, with links to the spatial data deposited by the authors.",
 "url":"https://spatial.kilianmaire.com/","license":"https://creativecommons.org/licenses/by/4.0/",
 "creator":{"@type":"Person","name":"Kilian Maire","url":"https://kilianmaire.com"},
-"publisher":{"@type":"Organization","name":"KIMA Holding"},"creator":{"@type":"Person","name":"Kilian Maire","url":"https://kilianmaire.com"},"identifier":"https://doi.org/10.5281/zenodo.24391974","citation":"Maire, K. (2026). Spatial Transcriptomics Data Atlas [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24391974","dateModified":"2026-12-18",
+"publisher":{"@type":"Organization","name":"KIMA Holding"},"identifier":"https://doi.org/10.5281/zenodo.24391974","citation":"Maire, K. (2026). Spatial Transcriptomics Data Atlas [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24391974","dateModified":"2026-12-18",
 "keywords":["spatial transcriptomics","Visium","Xenium","MERFISH","CosMx","GeoMx","Stereo-seq","open data","atlas"],
 "distribution":{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://spatial.kilianmaire.com/data/atlas.json"}}
 </script>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="top">
   <div class="wrap">
-    <h1>Spatial Transcriptomics Data Atlas</h1>
+    <h1><img class="logo" src="/icon-512.png" alt="" width="34" height="34">Spatial Transcriptomics Data Atlas</h1>
     <p class="lede">Published spatial transcriptomics studies, organised by tissue, platform and species, with links to the data the authors deposited.</p>
     <div class="stats" id="stats"></div>
-    <p class="toplinks"><a href="#cite">How to cite</a> · <a href="#api">API &amp; MCP</a></p>
+    <p class="toplinks"><a href="/guides/">Guides</a> · <a href="#api">API &amp; MCP</a> · <a href="#cite">How to cite</a></p>
   </div>
 </header>
 
@@ -59,11 +64,19 @@
 <!-- BROWSE:start -->
 <section class="wrap browse" id="browse">
   <h2>Browse by tissue</h2>
-  <p class="chips"><a href="/tissue/brain">Brain <b>1,917</b></a><a href="/tissue/breast">Breast <b>742</b></a><a href="/tissue/lung">Lung <b>704</b></a><a href="/tissue/multi-organ">Multi-organ <b>696</b></a><a href="/tissue/liver">Liver <b>688</b></a><a href="/tissue/colon">Colon <b>605</b></a><a href="/tissue/skin">Skin <b>507</b></a><a href="/tissue/kidney">Kidney <b>412</b></a><a href="/tissue/pancreas">Pancreas <b>314</b></a><a href="/tissue/heart">Heart <b>251</b></a><a href="/tissue/embryo-whole">Whole embryo <b>250</b></a><a href="/tissue/ovary">Ovary <b>220</b></a><a href="/tissue/lymph-node">Lymph node <b>177</b></a><a href="/tissue/head-neck">Head and neck <b>162</b></a><a href="/tissue/prostate">Prostate <b>158</b></a><a href="/tissue/stomach">Stomach <b>136</b></a><a href="/tissue/small-intestine">Small intestine <b>128</b></a><a href="/tissue/oral-cavity">Oral cavity <b>103</b></a><a href="/tissue/uterus">Uterus <b>98</b></a><a href="/tissue/blood-vessel">Blood vessel <b>97</b></a><a href="/tissue/bone">Bone <b>97</b></a><a href="/tissue/bladder">Bladder <b>89</b></a><a href="/tissue/skeletal-muscle">Skeletal muscle <b>87</b></a><a href="/tissue/plant">Plant <b>77</b></a></p>
+  <p class="chips"><a href="/tissue/brain">Brain <b>1,917</b></a><a href="/tissue/breast">Breast <b>742</b></a><a href="/tissue/lung">Lung <b>704</b></a><a href="/tissue/multi-organ">Multi-organ <b>696</b></a><a href="/tissue/liver">Liver <b>688</b></a><a href="/tissue/colon">Colon <b>605</b></a><a href="/tissue/skin">Skin <b>507</b></a><a href="/tissue/kidney">Kidney <b>412</b></a><a href="/tissue/pancreas">Pancreas <b>314</b></a><a href="/tissue/heart">Heart <b>251</b></a><a href="/tissue/embryo-whole">Whole embryo <b>250</b></a><a href="/tissue/ovary">Ovary <b>220</b></a><a href="/tissue/lymph-node">Lymph node <b>177</b></a><a href="/tissue/head-neck">Head and neck <b>162</b></a><a href="/tissue/prostate">Prostate <b>158</b></a><a href="/tissue/stomach">Stomach <b>136</b></a><a href="/tissue/small-intestine">Small intestine <b>128</b></a><a href="/tissue/oral-cavity">Oral cavity <b>103</b></a><a href="/tissue/uterus">Uterus <b>98</b></a><a href="/tissue/bone">Bone <b>97</b></a><a href="/tissue/blood-vessel">Blood vessel <b>97</b></a><a href="/tissue/bladder">Bladder <b>89</b></a><a href="/tissue/skeletal-muscle">Skeletal muscle <b>87</b></a><a href="/tissue/plant">Plant <b>77</b></a></p>
   <h2>Browse by platform</h2>
-  <p class="chips"><a href="/platform/visium">Visium <b>3,562</b></a><a href="/platform/xenium">Xenium <b>897</b></a><a href="/platform/geomx">GeoMx <b>752</b></a><a href="/platform/merfish">MERFISH <b>590</b></a><a href="/platform/stereo-seq">Stereo-seq <b>473</b></a><a href="/platform/cosmx">CosMx <b>291</b></a><a href="/platform/visium-hd">Visium HD <b>291</b></a><a href="/platform/slide-seq">Slide-seq <b>276</b></a><a href="/platform/seqfish">seqFISH <b>207</b></a><a href="/platform/st">ST <b>201</b></a><a href="/platform/starmap">STARmap <b>178</b></a><a href="/platform/dbit-seq">DBiT-seq <b>43</b></a><a href="/platform/iss-cartana">ISS/CARTANA <b>36</b></a><a href="/platform/molecular-cartography">Molecular Cartography <b>32</b></a><a href="/platform/hdst">HDST <b>19</b></a><a href="/platform/curio-seeker">Curio Seeker <b>13</b></a></p>
+  <p class="chips"><a href="/platform/visium">Visium <b>3,562</b></a><a href="/platform/xenium">Xenium <b>897</b></a><a href="/platform/geomx">GeoMx <b>752</b></a><a href="/platform/merfish">MERFISH <b>590</b></a><a href="/platform/stereo-seq">Stereo-seq <b>473</b></a><a href="/platform/visium-hd">Visium HD <b>291</b></a><a href="/platform/cosmx">CosMx <b>291</b></a><a href="/platform/slide-seq">Slide-seq <b>276</b></a><a href="/platform/seqfish">seqFISH <b>207</b></a><a href="/platform/st">ST <b>201</b></a><a href="/platform/starmap">STARmap <b>178</b></a><a href="/platform/dbit-seq">DBiT-seq <b>43</b></a><a href="/platform/iss-cartana">ISS/CARTANA <b>36</b></a><a href="/platform/molecular-cartography">Molecular Cartography <b>32</b></a><a href="/platform/hdst">HDST <b>19</b></a><a href="/platform/curio-seeker">Curio Seeker <b>13</b></a></p>
 </section>
 <!-- BROWSE:end -->
+
+<section class="wrap api" id="guides">
+  <h2>Find public spatial transcriptomics datasets</h2>
+  <p>Spatial transcriptomics measures gene expression in tissue while keeping the position of each measurement. Thousands of papers now use it, and their data are spread across NCBI GEO, Zenodo, ArrayExpress and other repositories. This atlas brings them together: each study is annotated with its tissue, species, condition, platform (Visium, Visium HD, Xenium, MERFISH, CosMx, GeoMx, Stereo-seq, Slide-seq and others), resolution and sample preparation, with a link to the data the authors deposited when there is one.</p>
+  <p>Use it to find a reference dataset for your tissue, to see which platform worked on FFPE material like yours, to collect cohorts for a meta-analysis or to benchmark a method. Filter the table above, download the result as CSV, or query the same data through the free API and MCP server.</p>
+  <h2>Spatial transcriptomics guides</h2>
+  <p><a href="/guides/what-is-spatial-transcriptomics">What is spatial transcriptomics?</a> · <a href="/guides/spatial-transcriptomics-platforms">Platforms compared</a> · <a href="/guides/spatial-transcriptomics-datasets">Public datasets</a> · <a href="/guides/spatial-transcriptomics-analysis-tools">Analysis tools</a> · <a href="/guides/ffpe-spatial-transcriptomics">FFPE tissue</a> · <a href="/guides/spatial-transcriptomics-in-numbers">Spatial transcriptomics in numbers</a> · <a href="/guides/spatial-transcriptomics-mcp">MCP server for AI assistants</a></p>
+</section>
 
 <section class="wrap api" id="api">
   <h2>API &amp; MCP</h2>

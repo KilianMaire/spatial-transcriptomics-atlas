@@ -1,0 +1,25 @@
+# Spatial Transcriptomics Data Atlas
+
+> Open catalogue of published spatial transcriptomics studies (Visium, Visium HD, Xenium, MERFISH, CosMx, GeoMx, Stereo-seq, Slide-seq and others), annotated by tissue, species, condition and platform, with links to the data the authors deposited. 7,264 entries, 1,816 studies with their own downloadable spatial data. Snapshot 2026-12-18. By Kilian Maire. CC BY 4.0.
+
+Citation (required by the licence): Maire, K. (2026). Spatial Transcriptomics Data Atlas [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24391974
+Every study has a permanent ID (STA-00000 format): keep it next to any study you mention.
+
+## Access
+- [MCP server](https://spatial.kilianmaire.com/mcp): streamable HTTP, no key. Tools search_studies, get_study, list_facets.
+- [REST API](https://spatial.kilianmaire.com/api): no key. Filters: tissue, species, platform, resolution, condition, status, year_min, year_max, q.
+- [OpenAPI description](https://spatial.kilianmaire.com/openapi.json)
+- [Full data, JSON](https://spatial.kilianmaire.com/data/atlas.json)
+
+## Guides
+- [What is spatial transcriptomics?](https://spatial.kilianmaire.com/guides/what-is-spatial-transcriptomics): Spatial transcriptomics explained: sequencing based, imaging based and region of interest methods, what they measure and where to find data.
+- [Spatial transcriptomics platforms compared: Visium, Xenium, CosMx, MERSCOPE, GeoMx, Stereo-seq](https://spatial.kilianmaire.com/guides/spatial-transcriptomics-platforms): Resolution, gene coverage, sample types and public data for Visium HD, Xenium, CosMx, GeoMx, MERSCOPE and Stereo-seq.
+- [Public spatial transcriptomics datasets: where to find and download them](https://spatial.kilianmaire.com/guides/spatial-transcriptomics-datasets): Find public Visium, Xenium, MERFISH, CosMx and Stereo-seq datasets by tissue, the repositories authors use and how to download them.
+- [Spatial transcriptomics analysis tools](https://spatial.kilianmaire.com/guides/spatial-transcriptomics-analysis-tools): Software for spatial transcriptomics analysis by task: frameworks, cell type mapping, domains, segmentation and cell communication.
+- [Spatial transcriptomics on FFPE tissue](https://spatial.kilianmaire.com/guides/ffpe-spatial-transcriptomics): Which platforms are used on FFPE samples, how often, and where to find FFPE spatial transcriptomics datasets.
+- [Spatial transcriptomics in numbers: platforms, tissues and data availability](https://spatial.kilianmaire.com/guides/spatial-transcriptomics-in-numbers): Statistics from thousands of published spatial transcriptomics studies: platforms, years and how often the data is public.
+- [Spatial transcriptomics MCP server for AI assistants](https://spatial.kilianmaire.com/guides/spatial-transcriptomics-mcp): Connect Claude, Cursor or any MCP client to a free spatial transcriptomics MCP server and search public datasets.
+
+## Browse
+- [Interactive atlas](https://spatial.kilianmaire.com/)
+- [Sitemap](https://spatial.kilianmaire.com/sitemap.xml): pages per tissue, platform, platform and tissue, and study.

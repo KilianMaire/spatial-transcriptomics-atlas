@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spatial transcriptomics MCP server for AI assistants</title>
+<meta name="description" content="Connect Claude, Cursor or any MCP client to a free spatial transcriptomics MCP server and search public datasets.">
+<link rel="canonical" href="https://spatial.kilianmaire.com/guides/spatial-transcriptomics-mcp">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spatial Transcriptomics Data Atlas">
+<meta property="og:url" content="https://spatial.kilianmaire.com/guides/spatial-transcriptomics-mcp">
+<meta property="og:title" content="Spatial transcriptomics MCP server for AI assistants">
+<meta property="og:description" content="Connect Claude, Cursor or any MCP client to a free spatial transcriptomics MCP server and search public datasets.">
+<meta name="author" content="Kilian Maire">
+<meta property="og:image" content="https://spatial.kilianmaire.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Spatial Transcriptomics Data Atlas", "item": "https://spatial.kilianmaire.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://spatial.kilianmaire.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Spatial transcriptomics MCP server for AI assistants", "item": "https://spatial.kilianmaire.com/guides/spatial-transcriptomics-mcp"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Spatial transcriptomics MCP server for AI assistants", "description": "Connect Claude, Cursor or any MCP client to a free spatial transcriptomics MCP server and search public datasets.", "url": "https://spatial.kilianmaire.com/guides/spatial-transcriptomics-mcp", "image": "https://spatial.kilianmaire.com/og.png", "author": {"@type": "Person", "name": "Kilian Maire", "url": "https://kilianmaire.com"}, "datePublished": "2026-12-28", "dateModified": "2026-12-28", "isPartOf": "https://spatial.kilianmaire.com/"}</script>
+
+</head>
+<body>
+<header class="top"><div class="wrap">
+<p class="crumb"><a href="/"><img class="logo" src="/icon-512.png" alt="" width="20" height="20">Spatial Transcriptomics Data Atlas</a> · <a href="/guides/">Guides</a> · <a href="/#api">API &amp; MCP</a></p>
+<h1>Spatial transcriptomics MCP server for AI assistants</h1>
+<p class="lede">By <a href="https://kilianmaire.com">Kilian Maire</a> · atlas data as of 2026-12-18</p>
+</div></header>
+<main class="wrap page article">
+
+<p>The atlas has a public <strong>Model Context Protocol (MCP) server</strong>, so an AI assistant can search 7,264 spatial transcriptomics entries and answer with real studies, accessions and links instead of guessing. No account or key.</p>
+<p>Server address (streamable HTTP): <code>https://spatial.kilianmaire.com/mcp</code></p>
+<h2>Claude (web and desktop)</h2>
+<p>Add a custom connector in the connector settings and paste the server address.</p>
+<h2>Claude Code</h2>
+<pre><code>claude mcp add --transport http spatial-atlas https://spatial.kilianmaire.com/mcp</code></pre>
+<h2>Cursor, VS Code and other clients</h2>
+<p>Add a remote MCP server with the address above. In a JSON configuration:</p>
+<pre><code>{"mcpServers": {"spatial-atlas": {"url": "https://spatial.kilianmaire.com/mcp"}}}</code></pre>
+<h2>Tools</h2>
+<ul>
+<li><code>search_studies</code>: filter by tissue, species, platform, resolution, condition, data status and year.</li>
+<li><code>get_study</code>: full record by atlas ID, DOI, PMID or PMCID.</li>
+<li><code>list_facets</code>: valid filter values with counts.</li>
+</ul>
+<h2>Questions to try</h2>
+<ul>
+<li>Which public Xenium datasets exist for human breast cancer, with raw files?</li>
+<li>Find mouse brain Stereo-seq studies published since 2025 and list their accessions.</li>
+<li>Compare how many lung studies used Visium HD and CosMx.</li>
+</ul>
+<p>Without MCP, the same data is in the REST API (<a href="/openapi.json">OpenAPI description</a>). Results are CC BY 4.0: keep the atlas IDs and cite Maire, K. (2026). Spatial Transcriptomics Data Atlas [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24391974.</p>
+
+<h2>More guides</h2>
+<ul class="items"><li><a class="ttl" href="/guides/what-is-spatial-transcriptomics">What is spatial transcriptomics?</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-platforms">Spatial transcriptomics platforms compared: Visium, Xenium, CosMx, MERSCOPE, GeoMx, Stereo-seq</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-datasets">Public spatial transcriptomics datasets: where to find and download them</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-analysis-tools">Spatial transcriptomics analysis tools</a></li><li><a class="ttl" href="/guides/ffpe-spatial-transcriptomics">Spatial transcriptomics on FFPE tissue</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-in-numbers">Spatial transcriptomics in numbers: platforms, tissues and data availability</a></li></ul>
+</main>
+<footer class="wrap foot">
+  <p>Built by <a href="https://kilianmaire.com"><strong>Kilian Maire</strong></a>. Studies were found in Europe PMC full text and NCBI GEO, then each paper was read by a language-model agent, which recorded the tissue, platform and samples and checked the repositories for deposited spatial data.</p>
+  <p><strong>Verify before use.</strong> "Raw" means instrument-level spatial files were seen in the repository; "processed" means only matrices or objects (h5ad, RDS). Snapshot: 2026-12-18. Annotations licensed CC BY 4.0, KIMA Holding.</p>
+  <p class="legal-links"><a href="/mentions-legales.html">Mentions légales (FR)</a> · <a href="/cgu.html">Conditions d'utilisation (FR)</a> · <a href="/confidentialite.html">Confidentialité (FR)</a> · <a href="/cookies.html">Cookies (FR)</a></p>
+</footer>
+</body>
+</html>

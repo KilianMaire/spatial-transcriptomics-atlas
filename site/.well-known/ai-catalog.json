@@ -1,0 +1,22 @@
+{
+ "specVersion": "0.9",
+ "host": {
+  "displayName": "Spatial Transcriptomics Data Atlas"
+ },
+ "entries": [
+  {
+   "identifier": "urn:air:spatial.kilianmaire.com:atlas:mcp",
+   "type": "application/mcp-server-card+json",
+   "url": "https://spatial.kilianmaire.com/.well-known/mcp-server-card.json",
+   "displayName": "Spatial Transcriptomics Data Atlas",
+   "description": "Search published spatial transcriptomics studies and their public data by tissue and platform.",
+   "tags": [
+    "spatial transcriptomics",
+    "Visium",
+    "Xenium",
+    "datasets",
+    "bioinformatics"
+   ]
+  }
+ ]
+}

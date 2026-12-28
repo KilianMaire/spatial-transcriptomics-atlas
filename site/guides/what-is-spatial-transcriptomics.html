@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is spatial transcriptomics?</title>
+<meta name="description" content="Spatial transcriptomics explained: sequencing based, imaging based and region of interest methods, what they measure and where to find data.">
+<link rel="canonical" href="https://spatial.kilianmaire.com/guides/what-is-spatial-transcriptomics">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spatial Transcriptomics Data Atlas">
+<meta property="og:url" content="https://spatial.kilianmaire.com/guides/what-is-spatial-transcriptomics">
+<meta property="og:title" content="What is spatial transcriptomics?">
+<meta property="og:description" content="Spatial transcriptomics explained: sequencing based, imaging based and region of interest methods, what they measure and where to find data.">
+<meta name="author" content="Kilian Maire">
+<meta property="og:image" content="https://spatial.kilianmaire.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Spatial Transcriptomics Data Atlas", "item": "https://spatial.kilianmaire.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://spatial.kilianmaire.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "What is spatial transcriptomics?", "item": "https://spatial.kilianmaire.com/guides/what-is-spatial-transcriptomics"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "What is spatial transcriptomics?", "description": "Spatial transcriptomics explained: sequencing based, imaging based and region of interest methods, what they measure and where to find data.", "url": "https://spatial.kilianmaire.com/guides/what-is-spatial-transcriptomics", "image": "https://spatial.kilianmaire.com/og.png", "author": {"@type": "Person", "name": "Kilian Maire", "url": "https://kilianmaire.com"}, "datePublished": "2026-12-28", "dateModified": "2026-12-28", "isPartOf": "https://spatial.kilianmaire.com/"}</script>
+
+</head>
+<body>
+<header class="top"><div class="wrap">
+<p class="crumb"><a href="/"><img class="logo" src="/icon-512.png" alt="" width="20" height="20">Spatial Transcriptomics Data Atlas</a> · <a href="/guides/">Guides</a> · <a href="/#api">API &amp; MCP</a></p>
+<h1>What is spatial transcriptomics?</h1>
+<p class="lede">By <a href="https://kilianmaire.com">Kilian Maire</a> · atlas data as of 2026-12-18</p>
+</div></header>
+<main class="wrap page article">
+
+<p>Spatial transcriptomics measures which genes are expressed and where they are expressed inside a tissue section. Single-cell RNA sequencing dissociates the tissue and loses that position. Spatial methods keep it, so a cell's expression can be read next to its neighbours and its histology. Nature Methods named spatially resolved transcriptomics <a href="https://doi.org/10.1038/s41592-020-01042-x" rel="noopener">Method of the Year 2020</a>.</p>
+<h2>The three families of methods</h2>
+<ul>
+<li><strong>Sequencing based.</strong> RNA is captured on a surface carrying spatial barcodes, then sequenced. The <a href="https://doi.org/10.1126/science.aaf2403" rel="noopener">original Spatial Transcriptomics method (Ståhl et al., 2016)</a> used printed barcoded spots. <a href="https://doi.org/10.1126/science.aaw1219" rel="noopener">Slide-seq</a> uses barcoded beads and <a href="https://doi.org/10.1016/j.cell.2022.04.003" rel="noopener">Stereo-seq</a> uses DNA nanoball arrays. Visium and Visium HD belong here.</li>
+<li><strong>Imaging based.</strong> Transcripts are detected in place with fluorescent probes over repeated imaging rounds. <a href="https://doi.org/10.1126/science.aaa6090" rel="noopener">MERFISH</a> and <a href="https://doi.org/10.1038/s41586-019-1049-y" rel="noopener">seqFISH+</a> are the reference methods. Xenium, CosMx and MERSCOPE are commercial systems of this family.</li>
+<li><strong>Region of interest.</strong> The user selects regions on the section and barcodes are released from them for sequencing, as in GeoMx DSP.</li>
+</ul>
+<h2>What it is used for</h2>
+<p>The 3,644 studies in the atlas that generated their own spatial data cover, among those with downloadable data, brain, lung, skin, liver, colon, kidney and many other tissues. Typical questions are how a tumour and its immune cells are arranged, which cell types form a niche, how gene expression changes across the layers of an organ, and what a lesion looks like compared with the tissue next to it.</p>
+<h2>Where to go next</h2>
+<p>Compare the <a href="/guides/spatial-transcriptomics-platforms">platforms</a>, find <a href="/guides/spatial-transcriptomics-datasets">public datasets</a> to practise on, or pick <a href="/guides/spatial-transcriptomics-analysis-tools">analysis tools</a>.</p>
+
+<h2>More guides</h2>
+<ul class="items"><li><a class="ttl" href="/guides/spatial-transcriptomics-platforms">Spatial transcriptomics platforms compared: Visium, Xenium, CosMx, MERSCOPE, GeoMx, Stereo-seq</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-datasets">Public spatial transcriptomics datasets: where to find and download them</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-analysis-tools">Spatial transcriptomics analysis tools</a></li><li><a class="ttl" href="/guides/ffpe-spatial-transcriptomics">Spatial transcriptomics on FFPE tissue</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-in-numbers">Spatial transcriptomics in numbers: platforms, tissues and data availability</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-mcp">Spatial transcriptomics MCP server for AI assistants</a></li></ul>
+</main>
+<footer class="wrap foot">
+  <p>Built by <a href="https://kilianmaire.com"><strong>Kilian Maire</strong></a>. Studies were found in Europe PMC full text and NCBI GEO, then each paper was read by a language-model agent, which recorded the tissue, platform and samples and checked the repositories for deposited spatial data.</p>
+  <p><strong>Verify before use.</strong> "Raw" means instrument-level spatial files were seen in the repository; "processed" means only matrices or objects (h5ad, RDS). Snapshot: 2026-12-18. Annotations licensed CC BY 4.0, KIMA Holding.</p>
+  <p class="legal-links"><a href="/mentions-legales.html">Mentions légales (FR)</a> · <a href="/cgu.html">Conditions d'utilisation (FR)</a> · <a href="/confidentialite.html">Confidentialité (FR)</a> · <a href="/cookies.html">Cookies (FR)</a></p>
+</footer>
+</body>
+</html>

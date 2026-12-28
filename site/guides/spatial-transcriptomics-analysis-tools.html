@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spatial transcriptomics analysis tools</title>
+<meta name="description" content="Software for spatial transcriptomics analysis by task: frameworks, cell type mapping, domains, segmentation and cell communication.">
+<link rel="canonical" href="https://spatial.kilianmaire.com/guides/spatial-transcriptomics-analysis-tools">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spatial Transcriptomics Data Atlas">
+<meta property="og:url" content="https://spatial.kilianmaire.com/guides/spatial-transcriptomics-analysis-tools">
+<meta property="og:title" content="Spatial transcriptomics analysis tools">
+<meta property="og:description" content="Software for spatial transcriptomics analysis by task: frameworks, cell type mapping, domains, segmentation and cell communication.">
+<meta name="author" content="Kilian Maire">
+<meta property="og:image" content="https://spatial.kilianmaire.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Spatial Transcriptomics Data Atlas", "item": "https://spatial.kilianmaire.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://spatial.kilianmaire.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Spatial transcriptomics analysis tools", "item": "https://spatial.kilianmaire.com/guides/spatial-transcriptomics-analysis-tools"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Spatial transcriptomics analysis tools", "description": "Software for spatial transcriptomics analysis by task: frameworks, cell type mapping, domains, segmentation and cell communication.", "url": "https://spatial.kilianmaire.com/guides/spatial-transcriptomics-analysis-tools", "image": "https://spatial.kilianmaire.com/og.png", "author": {"@type": "Person", "name": "Kilian Maire", "url": "https://kilianmaire.com"}, "datePublished": "2026-12-28", "dateModified": "2026-12-28", "isPartOf": "https://spatial.kilianmaire.com/"}</script>
+
+</head>
+<body>
+<header class="top"><div class="wrap">
+<p class="crumb"><a href="/"><img class="logo" src="/icon-512.png" alt="" width="20" height="20">Spatial Transcriptomics Data Atlas</a> · <a href="/guides/">Guides</a> · <a href="/#api">API &amp; MCP</a></p>
+<h1>Spatial transcriptomics analysis tools</h1>
+<p class="lede">By <a href="https://kilianmaire.com">Kilian Maire</a> · atlas data as of 2026-12-18</p>
+</div></header>
+<main class="wrap page article">
+
+<p>A short map of the software used to analyse spatial transcriptomics data, by task. Links go to the official documentation.</p>
+<div class="scroll"><table><thead><tr><th>Task</th><th>Tools</th></tr></thead><tbody><tr><td>Framework</td><td><a href="https://satijalab.org/seurat/articles/spatial_vignette" rel="noopener">Seurat</a> (R)</td></tr><tr><td>Framework</td><td><a href="https://squidpy.scverse.org/en/stable/" rel="noopener">Squidpy</a> with <a href="https://scanpy.scverse.org/en/stable/" rel="noopener">Scanpy</a> (Python)</td></tr><tr><td>Framework</td><td><a href="https://giottosuite.com/" rel="noopener">Giotto Suite</a> (R)</td></tr><tr><td>Data format</td><td><a href="https://spatialdata.scverse.org/en/stable/" rel="noopener">SpatialData</a></td></tr><tr><td>Cell type mapping</td><td><a href="https://cell2location.readthedocs.io/en/latest/" rel="noopener">cell2location</a>, <a href="https://github.com/dmcable/spacexr" rel="noopener">RCTD (spacexr)</a>, <a href="https://tangram-sc.readthedocs.io/en/latest/" rel="noopener">Tangram</a></td></tr><tr><td>Domains and clustering</td><td><a href="https://bioconductor.org/packages/release/bioc/html/BayesSpace.html" rel="noopener">BayesSpace</a>, <a href="https://prabhakarlab.github.io/Banksy/" rel="noopener">BANKSY</a></td></tr><tr><td>Cell segmentation (imaging data)</td><td><a href="https://github.com/kharchenkolab/Baysor" rel="noopener">Baysor</a>, <a href="https://github.com/dcjones/proseg" rel="noopener">Proseg</a></td></tr><tr><td>Cell communication</td><td><a href="https://github.com/jinworks/CellChat" rel="noopener">CellChat</a>, <a href="https://commot.readthedocs.io/en/latest/" rel="noopener">COMMOT</a></td></tr><tr><td>Images</td><td><a href="https://qupath.readthedocs.io/en/stable/" rel="noopener">QuPath</a>, <a href="https://napari.org/stable/" rel="noopener">napari</a></td></tr></tbody></table></div>
+<h2>A usual order of work</h2>
+<ol>
+<li>Quality control per spot or cell, keeping an eye on the tissue image.</li>
+<li>For imaging data, check segmentation before anything else: it decides which transcripts belong to which cell.</li>
+<li>Normalise, then cluster or find spatial domains.</li>
+<li>Map cell types from a matched single cell reference.</li>
+<li>Test neighbourhoods and communication, with biological replicates as the unit of comparison.</li>
+</ol>
+<p>To practise, take a <a href="/guides/spatial-transcriptomics-datasets">public dataset</a> close to your own tissue and platform.</p>
+
+<h2>More guides</h2>
+<ul class="items"><li><a class="ttl" href="/guides/what-is-spatial-transcriptomics">What is spatial transcriptomics?</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-platforms">Spatial transcriptomics platforms compared: Visium, Xenium, CosMx, MERSCOPE, GeoMx, Stereo-seq</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-datasets">Public spatial transcriptomics datasets: where to find and download them</a></li><li><a class="ttl" href="/guides/ffpe-spatial-transcriptomics">Spatial transcriptomics on FFPE tissue</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-in-numbers">Spatial transcriptomics in numbers: platforms, tissues and data availability</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-mcp">Spatial transcriptomics MCP server for AI assistants</a></li></ul>
+</main>
+<footer class="wrap foot">
+  <p>Built by <a href="https://kilianmaire.com"><strong>Kilian Maire</strong></a>. Studies were found in Europe PMC full text and NCBI GEO, then each paper was read by a language-model agent, which recorded the tissue, platform and samples and checked the repositories for deposited spatial data.</p>
+  <p><strong>Verify before use.</strong> "Raw" means instrument-level spatial files were seen in the repository; "processed" means only matrices or objects (h5ad, RDS). Snapshot: 2026-12-18. Annotations licensed CC BY 4.0, KIMA Holding.</p>
+  <p class="legal-links"><a href="/mentions-legales.html">Mentions légales (FR)</a> · <a href="/cgu.html">Conditions d'utilisation (FR)</a> · <a href="/confidentialite.html">Confidentialité (FR)</a> · <a href="/cookies.html">Cookies (FR)</a></p>
+</footer>
+</body>
+</html>

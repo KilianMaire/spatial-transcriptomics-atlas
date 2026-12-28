@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spatial transcriptomics platforms compared: Visium, Xenium, CosMx, MERSCOPE, GeoMx, Stereo-seq</title>
+<meta name="description" content="Resolution, gene coverage, sample types and public data for Visium HD, Xenium, CosMx, GeoMx, MERSCOPE and Stereo-seq.">
+<link rel="canonical" href="https://spatial.kilianmaire.com/guides/spatial-transcriptomics-platforms">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spatial Transcriptomics Data Atlas">
+<meta property="og:url" content="https://spatial.kilianmaire.com/guides/spatial-transcriptomics-platforms">
+<meta property="og:title" content="Spatial transcriptomics platforms compared: Visium, Xenium, CosMx, MERSCOPE, GeoMx, Stereo-seq">
+<meta property="og:description" content="Resolution, gene coverage, sample types and public data for Visium HD, Xenium, CosMx, GeoMx, MERSCOPE and Stereo-seq.">
+<meta name="author" content="Kilian Maire">
+<meta property="og:image" content="https://spatial.kilianmaire.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Spatial Transcriptomics Data Atlas", "item": "https://spatial.kilianmaire.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://spatial.kilianmaire.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Spatial transcriptomics platforms compared: Visium, Xenium, CosMx, MERSCOPE, GeoMx, Stereo-seq", "item": "https://spatial.kilianmaire.com/guides/spatial-transcriptomics-platforms"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Spatial transcriptomics platforms compared: Visium, Xenium, CosMx, MERSCOPE, GeoMx, Stereo-seq", "description": "Resolution, gene coverage, sample types and public data for Visium HD, Xenium, CosMx, GeoMx, MERSCOPE and Stereo-seq.", "url": "https://spatial.kilianmaire.com/guides/spatial-transcriptomics-platforms", "image": "https://spatial.kilianmaire.com/og.png", "author": {"@type": "Person", "name": "Kilian Maire", "url": "https://kilianmaire.com"}, "datePublished": "2026-12-28", "dateModified": "2026-12-28", "isPartOf": "https://spatial.kilianmaire.com/"}</script>
+
+</head>
+<body>
+<header class="top"><div class="wrap">
+<p class="crumb"><a href="/"><img class="logo" src="/icon-512.png" alt="" width="20" height="20">Spatial Transcriptomics Data Atlas</a> · <a href="/guides/">Guides</a> · <a href="/#api">API &amp; MCP</a></p>
+<h1>Spatial transcriptomics platforms compared: Visium, Xenium, CosMx, MERSCOPE, GeoMx, Stereo-seq</h1>
+<p class="lede">By <a href="https://kilianmaire.com">Kilian Maire</a> · atlas data as of 2026-12-18</p>
+</div></header>
+<main class="wrap page article">
+
+<p>This table compares the spatial transcriptomics platforms most often seen in the literature. Specifications come from vendor documents and were checked in December 2026; vendors change them often, so confirm before buying.</p>
+<div class="scroll"><table><thead><tr><th>Platform</th><th>Family</th><th>Resolution</th><th>Genes</th><th>Sample types</th></tr></thead><tbody><tr><td>Visium / Visium HD (10x Genomics)</td><td>Sequencing</td><td>55 µm spots; HD uses 2 × 2 µm squares</td><td>Whole transcriptome probes (human, mouse)</td><td>FFPE and frozen</td></tr><tr><td>Xenium (10x Genomics)</td><td>Imaging</td><td>Subcellular</td><td>Targeted; Prime 5K is about 5,000 genes</td><td>FFPE and fresh frozen</td></tr><tr><td>CosMx SMI (Bruker)</td><td>Imaging</td><td>Single cell to subcellular</td><td>Up to whole transcriptome (more than 18,000 human targets)</td><td>FFPE and fresh frozen</td></tr><tr><td>GeoMx DSP (Bruker)</td><td>Region of interest</td><td>Chosen regions</td><td>Whole transcriptome (18,000+ human protein coding genes)</td><td>FFPE and fresh frozen</td></tr><tr><td>MERSCOPE (Vizgen, MERFISH)</td><td>Imaging</td><td>Subcellular</td><td>Up to 1,000 genes</td><td>FFPE and fresh frozen</td></tr><tr><td>Stereo-seq (STOmics)</td><td>Sequencing</td><td>500 nm spacing</td><td>Whole transcriptome</td><td>Fresh frozen; FFPE with the OMNI solution</td></tr></tbody></table></div>
+<p>Sources: <a href="https://cdn.10xgenomics.com/image/upload/v1722285090/support/documents/CG000686_VisiumHDSpatialGeneExpressionPerformance_TechnicalNote_RevA.pdf" rel="noopener">Visium HD technical note</a>, <a href="https://cdn.10xgenomics.com/image/upload/v1775667719/support-documents/CG001679_VisiumHD_GeneExpression_2.0_UG_Rev_A.pdf" rel="noopener">Visium HD user guide</a>, <a href="https://cdn.10xgenomics.com/image/upload/v1754601291/support-documents/CG000775_Prime5K_DataHighlightsTN_RevB.pdf" rel="noopener">Xenium Prime 5K note</a>, <a href="https://brukerspatialbiology.com/products/cosmx-spatial-molecular-imager/assays/whole-transcriptome-panel/" rel="noopener">CosMx whole transcriptome panel</a>, <a href="https://brukerspatialbiology.com/products/geomx-digital-spatial-profiler/geomx-rna-assays/geomx-human-whole-transcriptome-atlas/" rel="noopener">GeoMx human WTA</a>, <a href="https://vizgen.com/merscope-ultra/" rel="noopener">MERSCOPE Ultra</a>, <a href="https://en.stomics.tech/cn" rel="noopener">STOmics</a>.</p>
+<h2>New in 2026</h2>
+<ul>
+<li>10x Genomics announced <a href="https://www.prnewswire.com/news-releases/10x-genomics-introduces-atera-a-new-platform-to-redefine-how-biology-is-measured-and-understood-302746542.html" rel="noopener">Atera</a>, an in situ whole transcriptome platform, with <a href="https://www.prnewswire.com/news-releases/10x-genomics-begins-global-shipments-of-atera-putting-unprecedented-spatial-biology-capabilities-in-researchers-hands-302892198.html" rel="noopener">shipments from September 2026</a>.</li>
+<li>Illumina announced <a href="https://www.illumina.com/company/news-center/press-releases/2026/582e652d-8a03-475c-87da-db84a18b0b1a.html" rel="noopener">StrataMap</a>, a sequencing based whole transcriptome assay for fresh frozen tissue.</li>
+</ul>
+<h2>Which platforms have public data</h2>
+<p>Counts below are studies in this atlas that generated their own data with each platform, and how many of them deposited spatial data that can be downloaded. A study using two platforms is counted in both.</p>
+<div class="scroll"><table><thead><tr><th>Platform</th><th>Studies</th><th>With downloadable data</th><th>Share</th></tr></thead><tbody><tr><td><a href="/platform/visium">Visium</a></td><td>1,557</td><td>840</td><td>54%</td></tr><tr><td><a href="/platform/visium-hd">Visium HD</a></td><td>180</td><td>65</td><td>36%</td></tr><tr><td><a href="/platform/xenium">Xenium</a></td><td>528</td><td>264</td><td>50%</td></tr><tr><td><a href="/platform/geomx">GeoMx</a></td><td>687</td><td>285</td><td>41%</td></tr><tr><td><a href="/platform/cosmx">CosMx</a></td><td>188</td><td>84</td><td>45%</td></tr><tr><td><a href="/platform/merfish">MERFISH</a></td><td>247</td><td>126</td><td>51%</td></tr><tr><td><a href="/platform/stereo-seq">Stereo-seq</a></td><td>215</td><td>93</td><td>43%</td></tr><tr><td><a href="/platform/slide-seq">Slide-seq</a></td><td>65</td><td>35</td><td>54%</td></tr></tbody></table></div>
+<h2>How to choose</h2>
+<ul>
+<li>Discovery across all genes on many samples: a sequencing based assay.</li>
+<li>Single cell position of a known gene set: an imaging platform with a suitable panel.</li>
+<li>Specific structures across many archival blocks: a region of interest approach.</li>
+<li>Before ordering, open a few public datasets of your tissue on the candidate platform and check transcripts per cell or per spot.</li>
+</ul>
+
+<h2>More guides</h2>
+<ul class="items"><li><a class="ttl" href="/guides/what-is-spatial-transcriptomics">What is spatial transcriptomics?</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-datasets">Public spatial transcriptomics datasets: where to find and download them</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-analysis-tools">Spatial transcriptomics analysis tools</a></li><li><a class="ttl" href="/guides/ffpe-spatial-transcriptomics">Spatial transcriptomics on FFPE tissue</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-in-numbers">Spatial transcriptomics in numbers: platforms, tissues and data availability</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-mcp">Spatial transcriptomics MCP server for AI assistants</a></li></ul>
+</main>
+<footer class="wrap foot">
+  <p>Built by <a href="https://kilianmaire.com"><strong>Kilian Maire</strong></a>. Studies were found in Europe PMC full text and NCBI GEO, then each paper was read by a language-model agent, which recorded the tissue, platform and samples and checked the repositories for deposited spatial data.</p>
+  <p><strong>Verify before use.</strong> "Raw" means instrument-level spatial files were seen in the repository; "processed" means only matrices or objects (h5ad, RDS). Snapshot: 2026-12-18. Annotations licensed CC BY 4.0, KIMA Holding.</p>
+  <p class="legal-links"><a href="/mentions-legales.html">Mentions légales (FR)</a> · <a href="/cgu.html">Conditions d'utilisation (FR)</a> · <a href="/confidentialite.html">Confidentialité (FR)</a> · <a href="/cookies.html">Cookies (FR)</a></p>
+</footer>
+</body>
+</html>

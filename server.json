@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.kilianmaire.spatial/atlas",
+  "title": "Spatial Transcriptomics Data Atlas",
+  "description": "Search published spatial transcriptomics studies and their public data by tissue and platform.",
+  "version": "1.3.0",
+  "websiteUrl": "https://spatial.kilianmaire.com",
+  "remotes": [{ "type": "streamable-http", "url": "https://spatial.kilianmaire.com/mcp" }]
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Public spatial transcriptomics datasets: where to find and download them</title>
+<meta name="description" content="Find public Visium, Xenium, MERFISH, CosMx and Stereo-seq datasets by tissue, the repositories authors use and how to download them.">
+<link rel="canonical" href="https://spatial.kilianmaire.com/guides/spatial-transcriptomics-datasets">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spatial Transcriptomics Data Atlas">
+<meta property="og:url" content="https://spatial.kilianmaire.com/guides/spatial-transcriptomics-datasets">
+<meta property="og:title" content="Public spatial transcriptomics datasets: where to find and download them">
+<meta property="og:description" content="Find public Visium, Xenium, MERFISH, CosMx and Stereo-seq datasets by tissue, the repositories authors use and how to download them.">
+<meta name="author" content="Kilian Maire">
+<meta property="og:image" content="https://spatial.kilianmaire.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/icon-512.png" type="image/png" sizes="512x512">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Spatial Transcriptomics Data Atlas", "item": "https://spatial.kilianmaire.com/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://spatial.kilianmaire.com/guides/"}, {"@type": "ListItem", "position": 3, "name": "Public spatial transcriptomics datasets: where to find and download them", "item": "https://spatial.kilianmaire.com/guides/spatial-transcriptomics-datasets"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "TechArticle", "headline": "Public spatial transcriptomics datasets: where to find and download them", "description": "Find public Visium, Xenium, MERFISH, CosMx and Stereo-seq datasets by tissue, the repositories authors use and how to download them.", "url": "https://spatial.kilianmaire.com/guides/spatial-transcriptomics-datasets", "image": "https://spatial.kilianmaire.com/og.png", "author": {"@type": "Person", "name": "Kilian Maire", "url": "https://kilianmaire.com"}, "datePublished": "2026-12-28", "dateModified": "2026-12-28", "isPartOf": "https://spatial.kilianmaire.com/"}</script>
+
+</head>
+<body>
+<header class="top"><div class="wrap">
+<p class="crumb"><a href="/"><img class="logo" src="/icon-512.png" alt="" width="20" height="20">Spatial Transcriptomics Data Atlas</a> · <a href="/guides/">Guides</a> · <a href="/#api">API &amp; MCP</a></p>
+<h1>Public spatial transcriptomics datasets: where to find and download them</h1>
+<p class="lede">By <a href="https://kilianmaire.com">Kilian Maire</a> · atlas data as of 2026-12-18</p>
+</div></header>
+<main class="wrap page article">
+
+<p>1,816 studies in this atlas deposited their own spatial transcriptomics data, 1,402 of them with raw instrument level files. This page explains how to find the one you need and download it.</p>
+<h2>Search the atlas</h2>
+<ol>
+<li>Open the <a href="/">interactive atlas</a> and filter by tissue, platform, species and condition.</li>
+<li>Keep "Raw data" and "Processed only" under data availability.</li>
+<li>Follow the repository link of each study, or export the list as CSV.</li>
+</ol>
+<p>The same filters work in the <a href="/#api">API</a>: <code>/api/studies?tissue=lung&amp;platform=Xenium&amp;status=raw,processed</code>.</p>
+<h2>Where authors deposit spatial data</h2>
+<div class="scroll"><table><thead><tr><th>Repository</th><th>Studies with data</th></tr></thead><tbody><tr><td>GEO</td><td>1,331</td></tr><tr><td>Zenodo</td><td>219</td></tr><tr><td>SRA</td><td>46</td></tr><tr><td>ArrayExpress</td><td>44</td></tr><tr><td>figshare</td><td>41</td></tr><tr><td>Mendeley Data</td><td>25</td></tr><tr><td>Dryad</td><td>23</td></tr><tr><td>GSA</td><td>14</td></tr></tbody></table></div>
+<h2>Tissues with the most downloadable studies</h2>
+<div class="scroll"><table><thead><tr><th>Tissue</th><th>Studies</th></tr></thead><tbody><tr><td><a href="/tissue/brain">Brain</a></td><td>462</td></tr><tr><td><a href="/tissue/lung">Lung</a></td><td>177</td></tr><tr><td><a href="/tissue/skin">Skin</a></td><td>152</td></tr><tr><td><a href="/tissue/liver">Liver</a></td><td>143</td></tr><tr><td><a href="/tissue/colon">Colon</a></td><td>102</td></tr><tr><td><a href="/tissue/kidney">Kidney</a></td><td>93</td></tr><tr><td><a href="/tissue/heart">Heart</a></td><td>90</td></tr><tr><td><a href="/tissue/breast">Breast</a></td><td>73</td></tr><tr><td><a href="/tissue/pancreas">Pancreas</a></td><td>67</td></tr><tr><td><a href="/tissue/lymph-node">Lymph node</a></td><td>53</td></tr><tr><td><a href="/tissue/embryo-whole">Whole embryo</a></td><td>50</td></tr><tr><td><a href="/tissue/ovary">Ovary</a></td><td>48</td></tr></tbody></table></div>
+<h2>Downloading from GEO</h2>
+<p>A GEO series (GSE accession) lists supplementary files at the bottom of its page. Count matrices alone are not enough for spatial analysis: look for spot or cell coordinates, the tissue image and its scale factors, and for imaging platforms the transcript table.</p>
+<h2>Other resources</h2>
+<ul>
+<li><a href="https://github.com/mahmoodlab/HEST" rel="noopener">HEST-1k</a>: paired spatial transcriptomics and H&amp;E samples (gated access, CC BY-NC-SA 4.0).</li>
+<li><a href="https://genomics.virus.kyoto-u.ac.jp/deepspacedb/" rel="noopener">DeepSpaceDB</a>: interactive exploration of Visium and Xenium samples.</li>
+<li><a href="https://db.genomics.cn/stomics/" rel="noopener">STOmicsDB</a>: datasets with a focus on Stereo-seq.</li>
+<li><a href="https://soar.fsm.northwestern.edu/" rel="noopener">SOAR</a>: a uniformly processed spatial transcriptomics resource.</li>
+<li><a href="https://cellxgene.cziscience.com/" rel="noopener">CELLxGENE Discover</a>: mostly single cell, with some spatial collections.</li>
+<li><a href="https://www.ncbi.nlm.nih.gov/geo/" rel="noopener">NCBI GEO</a> and <a href="https://zenodo.org/" rel="noopener">Zenodo</a>: the general repositories.</li>
+</ul>
+
+<h2>More guides</h2>
+<ul class="items"><li><a class="ttl" href="/guides/what-is-spatial-transcriptomics">What is spatial transcriptomics?</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-platforms">Spatial transcriptomics platforms compared: Visium, Xenium, CosMx, MERSCOPE, GeoMx, Stereo-seq</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-analysis-tools">Spatial transcriptomics analysis tools</a></li><li><a class="ttl" href="/guides/ffpe-spatial-transcriptomics">Spatial transcriptomics on FFPE tissue</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-in-numbers">Spatial transcriptomics in numbers: platforms, tissues and data availability</a></li><li><a class="ttl" href="/guides/spatial-transcriptomics-mcp">Spatial transcriptomics MCP server for AI assistants</a></li></ul>
+</main>
+<footer class="wrap foot">
+  <p>Built by <a href="https://kilianmaire.com"><strong>Kilian Maire</strong></a>. Studies were found in Europe PMC full text and NCBI GEO, then each paper was read by a language-model agent, which recorded the tissue, platform and samples and checked the repositories for deposited spatial data.</p>
+  <p><strong>Verify before use.</strong> "Raw" means instrument-level spatial files were seen in the repository; "processed" means only matrices or objects (h5ad, RDS). Snapshot: 2026-12-18. Annotations licensed CC BY 4.0, KIMA Holding.</p>
+  <p class="legal-links"><a href="/mentions-legales.html">Mentions légales (FR)</a> · <a href="/cgu.html">Conditions d'utilisation (FR)</a> · <a href="/confidentialite.html">Confidentialité (FR)</a> · <a href="/cookies.html">Cookies (FR)</a></p>
+</footer>
+</body>
+</html>
